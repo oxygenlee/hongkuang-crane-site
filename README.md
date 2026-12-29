@@ -32,6 +32,15 @@ Cloudflare 已连接该 GitHub 仓库，推送到 `main` 分支后会自动重�
 - 原“案例展示”调整为“设备与现场展示”，避免把设备素材直接声明为自有项目业绩。
 - 产品筛选、产品详情弹窗、图片预览、移动导航、电话拨打和微信复制均可在前端操作。
 
+## 标志方案预览（尚未替换正式标志）
+
+- 新增独立预览页：`logo-concepts/index.html`，在线地址：`https://oxygenlee.github.io/hongkuang-crane-site/logo-concepts/`
+- 提供三套方向：A「宏矿红 · 门头牌」、B「远洋蓝 · 工程图」、C「黑钢金 · 重工徽章」。
+- 三套均按同一核心设计：左右对称的行车、梁上“南通宏矿”、吊钩下方被吊起的地球；地球可自转、吊钩会轻摆，可一键暂停。
+- 每套包含完整主标志与缩小版图标；主标志保留细节和英文落款，小图标去掉梁上文字与细节，适合页头、favicon 和社交头像。
+- 方案页支持直接下载主标志和小图标的独立 SVG；三案总览图为 `logo-concepts/overview.png`。
+- 当前只是提案，官网首页、页头与 favicon 均未替换；英文品牌 `NANTONG HONGKUANG` 与口号 `LIFTING THE WORLD WITH EASE` 仍沿用站内暂译，需最终确认。
+
 ## 尚未接入
 
 - 正式域名、产品管理后台、数据库、在线留言投递、备案及服务器。
@@ -44,6 +53,7 @@ Cloudflare 已连接该 GitHub 仓库，推送到 `main` 分支后会自动重�
 - `styles.css`：响应式视觉样式
 - `script.js`：筛选、弹窗、导航和复制交互
 - `assets/`：本地图片与图标
+- `logo-concepts/`：三套标志方案预览页、动画 SVG 生成脚本、样式文件与总览图
 - `preview-desktop.png`：桌面端完整预览图
 - `preview-mobile.png`：手机端首屏预览图
 - `preview-desktop-en.png`：英文桌面端完整预览图
