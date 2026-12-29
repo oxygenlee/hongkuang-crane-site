@@ -1,0 +1,9 @@
+# Files that are not part of the published website
+.git/
+.gitignore
+.assetsignore
+.wrangler/
+README.md
+wrangler.jsonc
+preview-*.png
+node_modules/

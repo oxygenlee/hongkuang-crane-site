@@ -9,3 +9,4 @@ desktop.ini
 # Local dependencies or build output (not currently required by this static site)
 node_modules/
 dist/
+.wrangler/
