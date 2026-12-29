@@ -2,6 +2,17 @@
 
 这是一个无需构建工具的静态响应式预览站，直接用浏览器打开 `index.html` 即可查看。
 
+## 免费在线预览
+
+- GitHub Pages 中文：`https://oxygenlee.github.io/hongkuang-crane-site/`
+- GitHub Pages 英文：`https://oxygenlee.github.io/hongkuang-crane-site/en/`
+- Cloudflare Workers 中文：`https://hongkuang-crane-site.895861830.workers.dev/`
+- Cloudflare Workers 英文：`https://hongkuang-crane-site.895861830.workers.dev/en/`
+
+GitHub 仓库：`https://github.com/oxygenlee/hongkuang-crane-site`
+
+Cloudflare 已连接该 GitHub 仓库，推送到 `main` 分支后会自动重新部署。暂未购买或绑定正式域名。
+
 当前本地预览地址：
 
 - 中文：`http://127.0.0.1:8080/`
@@ -21,7 +32,7 @@
 
 ## 尚未接入
 
-- 产品管理后台、数据库、在线留言投递、域名、备案、服务器及部署。
+- 正式域名、产品管理后台、数据库、在线留言投递、备案及服务器。
 - 产品完整参数、真实项目案例、企业介绍及资质仍可由用户继续补充。
 
 ## 文件
@@ -35,3 +46,5 @@
 - `preview-mobile.png`：手机端首屏预览图
 - `preview-desktop-en.png`：英文桌面端完整预览图
 - `preview-mobile-en.png`：英文手机端首屏预览图
+- `wrangler.jsonc`：Cloudflare Workers 静态资源部署配置
+- `.assetsignore`：Cloudflare 部署时不上传的开发和文档文件
