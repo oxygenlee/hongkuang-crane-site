@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" class="hk-mark hk-mark-e" role="img" aria-labelledby="hk-mark-e-10-title"><title id="hk-mark-e-10-title">宏矿标志 V3.4 方案 E 缩小版：朱砂红底上的骨白线刻切角 H 形门架、阶梯小车、半圆轮靴、双绳吊钩组与深蓝地球。</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" class="hk-mark hk-mark-e" role="img" aria-labelledby="hk-mark-e-10-title"><title id="hk-mark-e-10-title">宏矿标志 V3.5 方案 E 缩小版：朱砂红底上的骨白线刻切角 H 形门架、阶梯小车、半圆轮靴、双绳吊钩组与深蓝地球。</title>
       <rect x="2" y="2" width="124" height="124" rx="28" fill="#A62B20"/>
       <g fill="#A62B20" stroke="#F3EFE6" stroke-linecap="round" stroke-linejoin="miter">
         <path d="M15 14 H37 L39 16 V20 H34 V94 H44 V102 H8 L6 100 V96 L8 94 H18 V20 H13 V16 Z" stroke-width="6"/>
         <g transform="translate(128 0) scale(-1 1)"><path d="M15 14 H37 L39 16 V20 H34 V94 H44 V102 H8 L6 100 V96 L8 94 H18 V20 H13 V16 Z" stroke-width="6"/></g>
         <path d="M10 104 A6 6 0 0 0 22 104 Z M30 104 A6 6 0 0 0 42 104 Z" stroke-width="4.5"/>
         <g transform="translate(128 0) scale(-1 1)"><path d="M10 104 A6 6 0 0 0 22 104 Z M30 104 A6 6 0 0 0 42 104 Z" stroke-width="4.5"/></g>
-        <path d="M37 35 H91 L94 38 V56 L91 59 H37 L34 56 V38 Z" stroke-width="4.5"/>
-        <path d="M48 36 V31 L52 27 H58 V20 L61 17 H67 L70 20 V27 H76 L80 31 V36 Z" stroke-width="5"/>
+        <path d="M37 37 H91 L94 40 V56 L91 59 H37 L34 56 V40 Z" stroke-width="4.5"/>
+        <path d="M48 38 V33 L52 29 H58 V22 L61 19 H67 L70 22 V29 H76 L80 33 V38 Z" stroke-width="5"/>
       </g>
       <g fill="none" stroke="#F3EFE6" stroke-linecap="round">
-        <path d="M40 39 H88 M40 55 H88" stroke-width="1.7"/>
-        <path d="M61 20 V26 M64 20 V26 M67 20 V26" stroke-width="1.5"/>
+        <path d="M40 41 H88 M40 55 H88" stroke-width="1.7"/>
+        <path d="M61 22 V28 M64 22 V28 M67 22 V28" stroke-width="1.5"/>
       </g>
       <g transform="translate(64 94) scale(0.1857)">
       <defs><clipPath id="hk-mark-e-10-clip"><circle r="70"/></clipPath></defs>
