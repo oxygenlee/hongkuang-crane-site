@@ -21,14 +21,14 @@
     </header>
 
     <section class="hero" aria-labelledby="page-title">
-      <p class="kicker">Rollout preview <span>/</span> 只读预览 · 不改正式官网</p>
+      <p class="kicker">Rollout record <span>/</span> 已执行：方案二 + A（本地，未上线）</p>
       <h1 id="page-title">标志已经就位，<br>官网上站走<em>哪条路</em>？</h1>
-      <p class="hero-lead">上一轮的五套 V3.8 标志都已经有完整版、缩小版和矢量文件；正式官网的页头、页脚和浏览器图标目前还都是旧标志。下面把三条上站路线直接套进官网真实的页头、页脚与首屏样式来做预览——先看哪种气质适合，再决定用哪一款配色。</p>
+      <p class="hero-lead">用户已要求直接执行，正式官网现已在本地按「方案二 + A」完成接入：页头与 favicon 使用缩小版、页脚使用完整版，整站配色统一为朱砂红 / 骨白 / 深蓝（未推送上线）。下面保留三条上站路线的对比预览，供后续调整参考。</p>
       <ul class="status" aria-label="当前状态">
         <li><span>提案</span><strong>V3.8 五案已定稿</strong><small>A–E，每案含完整版与缩小版</small></li>
-        <li><span>正式官网</span><strong>仍是旧线稿标</strong><small>页头 / 页脚 / favicon 尚未替换</small></li>
-        <li><span>现成资产</span><strong>10 个 SVG</strong><small>logo-concepts/svg/，可随时取用</small></li>
-        <li><span>上线前</span><strong>还需 3 项制作</strong><small>文字转曲 · 反白版 · favicon 规格</small></li>
+        <li><span>正式官网</span><strong>已接入 A 方案</strong><small>本地完成，未上线</small></li>
+        <li><span>生产资产</span><strong>A 已转曲</strong><small>完整版 + 缩小版 + favicon 规格已出</small></li>
+        <li><span>上线</span><strong>等待明确指示</strong><small>远程仍未推送，线上仍为旧版</small></li>
       </ul>
     </section>
 
@@ -279,25 +279,25 @@
           <li><span class="tag">D</span><strong>朱砂红 · 纸上线稿</strong><p>骨白纸面 ＋ 朱砂描线，红色只走线，白底页头最通透轻盈；缩小后线条比 A 细，适合想要克制感的方案。</p></li>
           <li><span class="tag">E</span><strong>朱砂红 · 红底骨线</strong><p>与 A 一样有红色分量，但内部用骨白线刻分件更精致；缩小后细线辨识度略弱于 A，适合中大型展示。</p></li>
         </ul>
-        <p class="guide-note">本轮不替您做最终选择：先点上面的配色按钮查看效果，再把“配色 ＋ 方案”一起告诉我即可；选定后只对那一款做转曲和正式接入。</p>
+        <p class="guide-note">方案与配色已定：A「宏矿红 · H 形门头」+ 方案二，并已在本地接入；本页仍保留 A–E 切换作对比参考，不再据此改动正式站点。</p>
       </section>
 
       <section class="checklist" id="production" aria-labelledby="check-title">
         <header class="sec-head">
-          <p class="kicker">Production <span>/</span> 选定之后</p>
-          <h2 id="check-title">真正上站前还要补的 4 件事</h2>
+          <p class="kicker">Production <span>/</span> 执行结果</p>
+          <h2 id="check-title">已完成的制作与仍待处理的事项</h2>
         </header>
         <ol class="steps">
-          <li><b>01</b><div><strong>横梁文字转曲</strong><p>完整版的“南通宏矿”目前还是 SVG 文字（系统字体）。定稿要转成轮廓，避免 Windows / macOS / 手机上的字体差异。</p></div></li>
-          <li><b>02</b><div><strong>补齐反白版与单色版</strong><p>页脚深底、印刷或单色场景需要专用版本，不能只靠当前配色硬套。</p></div></li>
-          <li><b>03</b><div><strong>favicon 与触屏图标规格</strong><p>从缩小版输出 16 / 32 / 48px 与 180px 触屏图标，并检查 16px 下 H 形门架与地球是否仍能辨认。</p></div></li>
-          <li><b>04</b><div><strong>中英文接入 ＋ 全尺寸验收</strong><p>中文页头保留单行全称；英文页仍用已确认的短品牌名 HONGKUANG / INTELLIGENT CRANE。上线前在 1440 / 1200 / 390 / 320 宽度验收无溢出，再提交。</p></div></li>
+          <li><b>01</b><div><strong>横梁文字转曲</strong><p>已完成：完整版横梁“南通宏矿”已由 Noto Sans SC Black 转为轮廓路径，用于 <code>assets/brand/hongkuang-logo-a-full.svg</code>，避免不同系统的字体差异。</p></div></li>
+          <li><b>02</b><div><strong>反白版与单色版</strong><p>本次站内页脚使用自带朱砂红底的完整版，不需要单独反白版；若后续做印刷或单色场景，再按需补单色和反白文件。</p></div></li>
+          <li><b>03</b><div><strong>favicon 与触屏图标规格</strong><p>已完成：<code>assets/favicon.svg</code>、<code>favicon.ico</code>（16 / 32 / 48）、<code>favicon-32.png</code>、<code>apple-touch-icon.png</code>（180）。</p></div></li>
+          <li><b>04</b><div><strong>中英文接入 ＋ 全尺寸验收</strong><p>已完成：中文页头保留单行全称；英文页仍用 HONGKUANG / INTELLIGENT CRANE。1440 / 1200 / 390 / 320 中英文验收无横向滚动，控制台 0 错误。<strong>未推送上线，等用户明确说上线。</strong></p></div></li>
         </ol>
       </section>
     </main>
 
     <footer class="foot">
-      <p>说明：本页是 V3.8 标志的“上站接入预案”，只做只读预览，不修改正式官网的 logo、页头、页脚、favicon 或任何页面样式。预览里的页头、页脚、首屏是按官网现有样式做的示意，真实接入还需要先选定配色与方案，并完成上方四项制作。当前正式官网仍是旧线稿标志。配色按钮只切换本页预览的内联 SVG 配色，对应提案页的 A–E；地球旋转只在本页示意与方案三中出现，正式页头、页脚、图标默认静态。</p>
+      <p>说明：本页是 V3.8 标志“上站接入预案”的对比记录。2026-12-30 已按「方案二 + A」在本地完成正式接入（页头缩小版、页脚完整版、favicon 与全站配色统一；未上线，远程仍为旧版）。本页不修改正式官网；配色按钮只切换本页示意 SVG 的配色，地球旋转只在本页与方案三示意中出现，正式页头、页脚、图标默认静态。</p>
       <p class="foot-links"><a href="./">← 返回 V3.8 五案提案</a><a href="../">宏矿官网首页</a></p>
     </footer>
   </div>

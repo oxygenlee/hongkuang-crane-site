@@ -33,10 +33,17 @@ Cloudflare 已连接该 GitHub 仓库，推送到 `main` 分支后会自动重�
 - 原“案例展示”调整为“设备与现场展示”，避免把设备素材直接声明为自有项目业绩。
 - 产品筛选、产品详情弹窗、图片预览、移动导航、电话拨打和微信复制均可在前端操作。
 
-## 标志方案预览 V3.8（尚未替换正式标志）
+## 标志 V3.8 与正式接入（方案二 + A，本地完成，未上线）
+
+- 2026-12-30 正式接入（仅本地，未上线）：用户指出“logo 和网站太割裂”，要求直接选一个方案执行，因此采用 **方案二 + A「宏矿红 · H 形门头」**：
+  - 标志资产：`assets/brand/hongkuang-mark-a.svg`（缩小版）、`assets/brand/hongkuang-logo-a-full.svg`（完整版；横梁“南通宏矿”已转为轮廓路径，字体 Noto Sans SC Black，SIL OFL 1.1，许可见 `logo-concepts/fonts/OFL.txt`）；favicon 输出 `assets/favicon.svg`、`assets/favicon.ico`（16 / 32 / 48）、`assets/favicon-32.png`、`assets/apple-touch-icon.png`（180）。
+  - 页面：`index.html` 与 `en/index.html` 页头改用 A 缩小版；页脚改用完整版主标，旁边保留公司全称 / 英文短名与业务关键词；补齐 favicon 与 apple-touch-icon 引用；`theme-color` 改为 `#173a56`；样式版本参数更新。中文页头保持单行全称、≤560px 仍隐藏图形；英文页保持 HONGKUANG / INTELLIGENT CRANE，不动法定全称与口号。
+  - 视觉：`styles.css` 以标志取色，新增 `--brand-red: #a62b20`、`--brand-blue: #173a56`、`--brand-bone: #f3efe6`、`--brand-red-dark`、`--brand-red-bright`，移除旧蓝金变量；主按钮改朱砂红底骨白字，导航 / 眉题 / 箭头 / 分隔线改朱砂红，深色区强调改骨白，浅色底、卡片与页脚链接配色统一为暖骨白，联系名片与页脚完整版保持同一红。首屏结构与右侧联系卡不重排。
+  - 验证（2026-12-30，本地）：中英文 1440 / 1200 / 390 / 320 无横向滚动；页头缩小版、页脚完整版、favicon 全部加载成功；控制台 0 错误；产品弹窗、移动菜单、页脚锚点正常；关键文字对比度：朱砂红 / 骨白 6.12:1，朱砂红 / 白 7.03:1，深蓝 / 骨白 10.30:1。
+  - **未上线**：只做本地提交，远程仍为 `f533381`；等用户明确说“上线”再推送；线上官网目前仍是旧线稿标。
 
 - 独立预览页：`logo-concepts/index.html`，在线地址：`https://oxygenlee.github.io/hongkuang-crane-site/logo-concepts/`
-- 上站接入预案（只读预览）：`logo-concepts/embed.html`（配套 `embed.css`、`embed.js`），把三条换装路线直接套入真实页头 / 页脚 / 首屏样式展示，支持 A–E 配色切换与旋转地球暂停 / 继续；提案页底部有入口。2026-12-30 验证桌面 1440、手机 390 / 320 无横向溢出，控制台 0 错误；正式官网标志、页头、页脚、favicon 均未替换。**未上线**（用户要求等其明确说上线再推送；本地预览 `http://127.0.0.1:8080/logo-concepts/embed.html?v=3`，推送后在线地址才是 `https://oxygenlee.github.io/hongkuang-crane-site/logo-concepts/embed.html`）
+- 上站接入预案（对比预览，保留）：`logo-concepts/embed.html`（配套 `embed.css`、`embed.js`），把三条换装路线直接套入真实页头 / 页脚 / 首屏样式展示，支持 A–E 配色切换与旋转地球暂停 / 继续；提案页底部有入口。接入前在 1440 / 390 / 320 验证无横向溢出、控制台 0 错误；正式官网随后已在本地按「方案二 + A」接入（见上）。**未上线**（用户要求等其明确说上线再推送；本地预览 `http://127.0.0.1:8080/logo-concepts/embed.html?v=3`，推送后在线地址才是 `https://oxygenlee.github.io/hongkuang-crane-site/logo-concepts/embed.html`）
 - 2026-12-30 标志提案 V3.4（在 V3.3 切角机械行车基础上）：客户明确更喜欢 A 的朱砂红，也认可 B 的描边更清楚；V3.4 保留 A 的实心块面并补上留白分隔，同时新增 D / E 两种红色描边模式。五案共用一体式切角 H 形门架、鱼腹收分箱梁、阶梯卷扬小车、无轮心半圆轮靴、双股起升绳、切角吊钩组与地球，每案含完整版（横梁“南通宏矿”）与缩小版（省略文字）。
 - 2026-12-30 标志提案 V3.5：按客户反馈“横梁往下一点，顶部太近，或者把横梁 shrink 一下”，把鱼腹箱梁整体下移 10px 并略微收薄（顶 108→118、底 218→219，梁深 110→101，端部 190→192），顶部阶梯小车随梁下移 10px 并保持贴合；吊钩与地球位置不变，横梁文字基线下移 3px；缩小版横梁同步下移 2px（顶 35→37），保持同一比例。五案、10 个 SVG 与总览图同步更新。
 - 2026-12-30 标志提案 V3.6：客户指出 V3.5 的问题——A 的梁柱之间出现明显红线，柱子像被挖掉一块；B 的牛腿与下移后的梁顶之间留了一条窄缝。修正：① 顶部牛腿下移 10px，直接落在梁顶（y=94..118，梁顶 y=118），所有描边版的牛腿与梁不再留缝；② A / C 删除梁顶、梁端与柱脚的背景色切缝（`KEY_*` 几何全部移除），实心门架回到一体成形，不出现红线或柱子缺口；③ 横梁高度、位置、收薄程度与 V3.5 相同，小车仍贴合梁顶，吊钩与地球不动。五案、10 个 SVG 与总览图同步更新。
@@ -49,8 +56,8 @@ Cloudflare 已连接该 GitHub 仓库，推送到 `main` 分支后会自动重�
   - E「朱砂红 · 红底骨线」：新增；朱砂红圆角底、骨白线刻、深蓝地球配骨白轮廓，内部留红，用线宽与底色间距分件。
 - 提案页五案完整版的地球慢速旋转（22 秒/圈，线性无缝循环），每案有暂停/继续按钮；尊重 `prefers-reduced-motion`（减少动态偏好下默认静止）。下载的 SVG、正式页头/页脚/favicon 均默认静态。
 - 每案可下载完整版与缩小版静态 SVG；`logo-concepts/svg/` 另存 10 个默认文件（`hongkuang-v3-{a,b,c,d,e}-{full,mark}.svg`）；总览图为 `logo-concepts/overview.png`。
-- 标志本体为纯色平涂，无渐变、无投影、无金属高光；横梁“南通宏矿”在提案阶段使用系统中文字体栈（Noto Sans SC / Microsoft YaHei / PingFang SC），最终选定方案在下一阶段转曲并补单色版、反白版与 favicon。
-- 本阶段只提交提案供用户选择，官网首页、页头、页脚与 favicon 均未替换；V2 的 A「宏印」官网接入改动已全部撤销，V1/V2 提案保留在 Git 历史中。
+- 标志本体为纯色平涂，无渐变、无投影、无金属高光；提案阶段横梁“南通宏矿”使用系统中文字体栈（Noto Sans SC / Microsoft YaHei / PingFang SC）；正式接入选定的 A 已在 `assets/brand/hongkuang-logo-a-full.svg` 中将横梁转为轮廓路径（Noto Sans SC Black，SIL OFL 1.1，许可见 `logo-concepts/fonts/OFL.txt`）。B–E 仍为提案状态。
+- V2 的 A「宏印」官网接入改动已全部撤销，V1/V2 提案保留在 Git 历史中。2026-12-30 的正式接入只使用 V3.8 A，B–E 与旧提案不参与本次生产资产。
 - 提案页展示字体仍为 Noto Sans SC 900 子集（`logo-concepts/fonts/hk-display-900.woff2`，SIL OFL 1.1，许可与版权说明见 `logo-concepts/fonts/OFL.txt`）。
 
 ## 尚未接入
@@ -64,7 +71,7 @@ Cloudflare 已连接该 GitHub 仓库，推送到 `main` 分支后会自动重�
 - `en/index.html`：英文页面与文案
 - `styles.css`：响应式视觉样式
 - `script.js`：筛选、弹窗、导航和复制交互
-- `assets/`：本地图片与图标
+- `assets/`：本地图片与图标；生产标志 `brand/hongkuang-mark-a.svg`、`brand/hongkuang-logo-a-full.svg`，以及 `favicon.svg`、`favicon.ico`、`favicon-32.png`、`apple-touch-icon.png`
 - `logo-concepts/`：V3.8 标志提案页与上站接入预览（`index.html`、`embed.html`、`embed.css`、`embed.js`）、矢量标志构建脚本 `logos.js`、展示字体子集与 OFL 许可 `fonts/`、10 个独立 SVG `svg/`（五案完整版＋缩小版）与总览图
 - `preview-desktop.png`：桌面端完整预览图
 - `preview-mobile.png`：手机端首屏预览图
