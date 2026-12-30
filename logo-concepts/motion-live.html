@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>宏矿官网 · 旋转标志落位实页</title>
+  <link rel="icon" href="../assets/favicon.svg?v=20261230b" type="image/svg+xml">
+  <style>
+    html, body { height: 100%; margin: 0; overflow: hidden; background: #f5f1e8; font-family: "Microsoft YaHei", "PingFang SC", Arial, sans-serif; }
+    #live-site { display: block; width: 100%; height: 100%; border: 0; background: #fff; }
+    .live-tools { position: fixed; right: 16px; bottom: 16px; z-index: 20; display: flex; align-items: center; gap: 8px; }
+    .live-tools a, .live-tools span { display: inline-flex; align-items: center; min-height: 36px; padding: 6px 14px; border-radius: 999px; box-shadow: 0 8px 24px rgba(18, 28, 38, 0.24); font-size: 12px; font-weight: 700; line-height: 1.4; text-decoration: none; white-space: nowrap; }
+    .live-tools a { color: #f3efe6; background: #132c3d; }
+    .live-tools a:hover { background: #173a56; }
+    .live-tools span { color: #f3efe6; background: #a62b20; }
+    .live-tools a:focus-visible { outline: 3px solid #a62b20; outline-offset: 3px; }
+    @media (max-width: 720px) { .live-tools { right: 10px; bottom: 74px; } }
+  </style>
+</head>
+<body>
+  <iframe id="live-site" src="../index.html" title="宏矿官网旋转标志落位实页"></iframe>
+  <div class="live-tools">
+    <span id="live-place">落点 01 · 口号组合</span>
+    <a href="motion.html">← 返回落位提案</a>
+  </div>
+  <script src="motion-runtime.js?v=20261230"></script>
+  <script>
+    (function () {
+      "use strict";
+      var places = {
+        slogan: ["落点 01", "口号组合"],
+        card: ["落点 02", "联系卡抬头"],
+        headline: ["落点 03", "首屏主标"],
+        band: ["落点 04", "品牌展示带"],
+        footer: ["落点 05", "页脚原位"]
+      };
+      var requested = new URLSearchParams(window.location.search).get("place") || "slogan";
+      var place = Object.prototype.hasOwnProperty.call(places, requested) ? requested : "slogan";
+      var runtime = window.HKPlacement;
+      var frame = document.getElementById("live-site");
+      var label = document.getElementById("live-place");
+      var spinning = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      label.textContent = places[place][0] + " · " + places[place][1];
+      document.title = "宏矿官网 · " + places[place][1] + "（旋转标志实页）";
+
+      function bind() {
+        try {
+          var doc = frame.contentDocument;
+          if (!doc || doc.__hkLiveBound) return;
+          doc.addEventListener("hk-motion-state", function (event) {
+            spinning = !!(event.detail && event.detail.spinning);
+          });
+          doc.__hkLiveBound = true;
+        } catch (error) {
+          /* 忽略 */
+        }
+      }
+
+      function applyPlacement() {
+        bind();
+        runtime.apply(frame, place, spinning).then(function (ok) {
+          if (ok) runtime.reveal(frame, place);
+        }).catch(function (error) {
+          if (window.console && console.error) console.error(error);
+        });
+      }
+
+      frame.addEventListener("load", applyPlacement);
+      applyPlacement();
+    })();
+  </script>
+</body>
+</html>

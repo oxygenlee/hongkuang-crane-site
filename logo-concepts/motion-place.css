@@ -1,0 +1,117 @@
+/* 宏矿官网 · 旋转完整版标志落位预览（仅由 logo-concepts 预览页注入，不改正式首页） */
+
+.motion-logo {
+  position: relative;
+  display: inline-block;
+  width: 148px;
+  max-width: 100%;
+  line-height: 0;
+  vertical-align: middle;
+}
+.motion-logo-art { display: block; width: 100%; line-height: 0; }
+.motion-logo-art > svg { display: block; width: 100%; height: auto; overflow: visible; }
+
+.motion-logo .hk-rotor { transform: translateX(0); }
+.motion-logo .hk-full.is-spinning .hk-rotor { animation: hk-place-globe-spin 22s linear infinite; }
+@keyframes hk-place-globe-spin {
+  from { transform: translateX(0); }
+  to { transform: translateX(-140px); }
+}
+
+.motion-toggle {
+  position: absolute;
+  right: 2%;
+  bottom: 2%;
+  z-index: 2;
+  display: grid;
+  width: 29px;
+  height: 29px;
+  place-items: center;
+  padding: 0;
+  border: 1px solid rgba(243, 239, 230, 0.72);
+  border-radius: 50%;
+  color: #f3efe6;
+  background: rgba(19, 44, 61, 0.94);
+  box-shadow: 0 5px 14px rgba(0, 0, 0, 0.25);
+  line-height: 1;
+  cursor: pointer;
+  transition: background-color 160ms ease, transform 160ms ease;
+}
+.motion-toggle:hover { background: #a62b20; transform: scale(1.06); }
+.motion-toggle:focus-visible { outline: 3px solid #f3efe6; outline-offset: 2px; }
+.motion-toggle::before { position: absolute; inset: -8px; border-radius: 50%; content: ""; }
+.motion-toggle svg { display: block; width: 11px; height: 11px; }
+
+/* 01 · 首屏口号组合：标志与口号并排，作为文案末端的品牌落款 */
+.hero-copy .motion-lockup {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  margin-top: 24px;
+  padding-top: 21px;
+  border-top: 1px solid rgba(255, 255, 255, 0.17);
+}
+.motion-lockup > .motion-logo { flex: 0 0 142px; width: 142px; }
+.motion-lockup .hero-slogan {
+  flex: 1 1 auto;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+/* 02 · 联系卡抬头：完整版放进右侧业务咨询卡片顶部 */
+.hero-contact > .motion-logo.motion-card-logo { display: block; width: 152px; margin: 0 0 18px; }
+
+/* 03 · 首屏主标：放在文案最上方 */
+.hero-copy > .motion-logo.motion-headline-logo { display: block; width: 172px; margin: 0 0 16px; }
+
+/* 04 · 品牌展示带：在“关于我们”与“联系区”之间新增一条骨白品牌带 */
+.motion-band {
+  padding: 54px 0;
+  border-top: 1px solid #e1d6c5;
+  border-bottom: 1px solid #e1d6c5;
+  background: #f3efe6;
+}
+.motion-band-inner { display: flex; align-items: center; gap: 36px; }
+.motion-band .motion-logo { flex: 0 0 176px; width: 176px; }
+.motion-band-copy { min-width: 0; }
+.motion-band-copy .eyebrow { margin-bottom: 10px; color: var(--brand-red); }
+.motion-band-copy h2 {
+  margin: 0 0 8px;
+  color: var(--navy-900);
+  font-size: clamp(28px, 2.8vw, 38px);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.3;
+}
+.motion-band-copy p:last-child { margin: 0; color: var(--muted); font-size: 13px; letter-spacing: 0.04em; line-height: 1.8; }
+
+/* 05 · 页脚原位：替换现有静态完整版，尺寸跟随现有页脚品牌区 */
+.footer-logo > .motion-logo { display: block; width: 100%; }
+
+@media (max-width: 720px) {
+  .hero-copy .motion-lockup { gap: 14px; margin-top: 20px; padding-top: 16px; }
+  .motion-lockup > .motion-logo { flex: 0 0 98px; width: 98px; }
+  .motion-lockup .hero-slogan { gap: 7px 10px; font-size: clamp(19px, 5.8vw, 23px); letter-spacing: 0.04em; }
+  .motion-lockup .hero-slogan-rule { width: 22px; }
+  .hero-contact > .motion-logo.motion-card-logo { width: 126px; margin-bottom: 14px; }
+  .hero-copy > .motion-logo.motion-headline-logo { width: 132px; margin-bottom: 14px; }
+  .motion-band { padding: 36px 0; }
+  .motion-band-inner { gap: 18px; }
+  .motion-band .motion-logo { flex: 0 0 112px; width: 112px; }
+  .motion-band-copy .eyebrow { margin-bottom: 7px; font-size: 11px; }
+  .motion-band-copy h2 { margin-bottom: 6px; font-size: 23px; letter-spacing: -0.01em; }
+  .motion-band-copy p:last-child { font-size: 11px; letter-spacing: 0; }
+  .motion-toggle { width: 26px; height: 26px; }
+}
+
+@media (max-width: 360px) {
+  .motion-lockup > .motion-logo { flex-basis: 86px; width: 86px; }
+  .motion-lockup .hero-slogan { font-size: 18px; }
+  .motion-band { padding: 30px 0; }
+  .motion-band-inner { gap: 14px; }
+  .motion-band .motion-logo { flex-basis: 96px; width: 96px; }
+  .motion-band-copy h2 { font-size: 20px; }
+  .motion-band-copy p:last-child { font-size: 10px; }
+}

@@ -1,0 +1,90 @@
+/* 旋转标志落位提案页（沿用 palette.css 的提案页外观） */
+
+.motion-intro-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(240px, 0.42fr);
+  align-items: center;
+  gap: 46px;
+}
+.motion-intro .lead { margin-bottom: 0; }
+.motion-specimen {
+  padding: 24px 24px 20px;
+  border: 1px solid var(--lab-line);
+  border-radius: 16px;
+  background: var(--lab-card);
+  box-shadow: 0 18px 45px rgba(48, 36, 20, 0.08);
+  text-align: center;
+}
+.motion-specimen-logo { display: flex; min-height: 180px; align-items: center; justify-content: center; margin-bottom: 16px; }
+.motion-specimen-logo .motion-logo { width: 210px; }
+.motion-specimen p { display: flex; flex-direction: column; gap: 3px; margin: 0; color: var(--lab-muted); font-size: 12px; line-height: 1.65; }
+.motion-specimen strong { color: var(--lab-ink); font-size: 13px; letter-spacing: 0.03em; }
+
+.motion-controls { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 10px; }
+.motion-pause-btn {
+  display: inline-flex;
+  min-height: 46px;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 16px;
+  border: 1px solid var(--lab-line);
+  border-radius: 999px;
+  color: var(--lab-ink);
+  background: var(--lab-card);
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.4;
+  white-space: nowrap;
+  transition: border-color 160ms ease, color 160ms ease, background-color 160ms ease;
+}
+.motion-pause-btn:hover { border-color: var(--lab-red); color: var(--lab-red); }
+.motion-pause-btn[aria-pressed="true"] { border-color: var(--lab-red); color: var(--lab-red-dark); background: #fff7f1; }
+.motion-pause-btn .glyph { display: inline-block; width: 14px; color: var(--lab-red); font-family: Arial, sans-serif; font-size: 11px; font-weight: 700; line-height: 1; text-align: center; }
+
+.readout-size {
+  padding: 2px 9px;
+  border-radius: 999px;
+  color: #675c4f;
+  background: #efe7d9;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1.7;
+  white-space: nowrap;
+}
+
+.motion-choices .choice-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.motion-choices .choice { padding: 20px 18px 18px; }
+.motion-choices .choice-letter { font-size: 23px; letter-spacing: 0.02em; }
+.motion-choices .choice h3 { font-size: 18px; }
+.motion-choices .choice-tag { font-size: 11.5px; }
+.motion-choices .choice li { font-size: 12.5px; }
+.motion-choices .choice-best { font-size: 11.5px; }
+
+.verdict-note {
+  margin-top: 14px !important;
+  padding-top: 13px;
+  border-top: 1px solid rgba(243, 239, 230, 0.16);
+  color: #c9c1b5 !important;
+  font-size: 12px !important;
+}
+
+@media (max-width: 1180px) {
+  .motion-choices .choice-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+@media (max-width: 860px) {
+  .motion-intro-grid { grid-template-columns: 1fr; gap: 28px; }
+  .motion-specimen { max-width: 420px; }
+  .motion-specimen-logo { min-height: 150px; }
+  .motion-specimen-logo .motion-logo { width: 180px; }
+  .motion-controls { justify-content: flex-start; }
+  .motion-choices .choice-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 640px) {
+  .motion-specimen { padding: 18px 18px 16px; }
+  .motion-specimen-logo { min-height: 132px; margin-bottom: 12px; }
+  .motion-specimen-logo .motion-logo { width: 158px; }
+  .motion-choices .choice-grid { grid-template-columns: 1fr; }
+}

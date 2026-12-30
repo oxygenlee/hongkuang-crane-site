@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10283a">
+  <title>宏矿官网 · 旋转标志落位提案</title>
+  <link rel="icon" href="../assets/favicon.svg?v=20261230b" type="image/svg+xml">
+  <link rel="stylesheet" href="palette.css?v=20261230">
+  <link rel="stylesheet" href="motion-place.css?v=20261230">
+  <link rel="stylesheet" href="motion.css?v=20261230">
+  <script src="motion-runtime.js?v=20261230" defer></script>
+  <script src="motion.js?v=20261230" defer></script>
+</head>
+<body>
+  <header class="lab-head">
+    <div class="lab-wrap lab-head-inner">
+      <div class="lab-brand">
+        <img src="../assets/brand/hongkuang-mark-a.svg?v=20261230b" width="52" height="52" alt="">
+        <div>
+          <p class="lab-overline">HONGKUANG · MOTION PLACEMENT</p>
+          <h1>宏矿官网 · 旋转标志落位提案</h1>
+        </div>
+      </div>
+      <span class="lab-tag">5 个落点 · 仅预览不改正式页</span>
+    </div>
+  </header>
+
+  <main class="lab-wrap">
+    <section class="intro motion-intro" aria-labelledby="intro-title">
+      <div class="motion-intro-grid">
+        <div class="motion-intro-copy">
+          <p class="kicker">01 / 先定位置</p>
+          <h2 id="intro-title">会转的完整版标志，<br>放在哪里最合适？</h2>
+          <p class="lead">客户想把这枚完整版标志放上首页，位置其实比大小更重要。它自带门架、横梁“南通宏矿”和被吊起的经纬线地球，地球 22 秒转一圈。下面 5 个落点都套在真实首页上，保留现有版式与配色，只移动这一枚标志，方便比较它抢不抢视线、会不会把首屏撑高、手机端好不好看。</p>
+        </div>
+        <aside class="motion-specimen" aria-label="旋转完整版标志实物预览">
+          <div class="motion-specimen-logo" id="intro-logo"></div>
+          <p><strong>完整版 A · 门架抱球</strong><span>地球 22 秒 / 圈 · 门架与文字不动</span></p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="workbench-section" aria-labelledby="preview-title">
+      <div class="section-head">
+        <div>
+          <p class="kicker">02 / 实页预览</p>
+          <h2 id="preview-title">点选落点，直接看真实首页</h2>
+        </div>
+        <div class="motion-controls">
+          <button class="motion-pause-btn" id="motion-pause" type="button" aria-pressed="false"><span class="glyph" aria-hidden="true">Ⅱ</span><span id="motion-pause-label">暂停旋转</span></button>
+          <div class="device-switch" role="group" aria-label="预览设备">
+            <button type="button" data-device="desktop" aria-pressed="true">▭ 桌面 1440</button>
+            <button type="button" data-device="mobile" aria-pressed="false">▯ 手机 390</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="workbench">
+        <nav class="option-list" aria-label="标志落点">
+          <button class="option" type="button" data-place="slogan" aria-pressed="false">
+            <span class="opt-top"><span class="opt-num">01</span><span class="opt-badge opt-badge-red">首推</span></span>
+            <strong>口号组合</strong>
+            <small>首屏左下 · 与口号同行</small>
+          </button>
+          <button class="option" type="button" data-place="card" aria-pressed="false">
+            <span class="opt-top"><span class="opt-num">02</span><span class="opt-badge">名片感</span></span>
+            <strong>联系卡抬头</strong>
+            <small>首屏右侧 · 联系卡顶部</small>
+          </button>
+          <button class="option" type="button" data-place="headline" aria-pressed="false">
+            <span class="opt-top"><span class="opt-num">03</span><span class="opt-badge">最醒目</span></span>
+            <strong>首屏主标</strong>
+            <small>首屏左上 · 标题上方</small>
+          </button>
+          <button class="option" type="button" data-place="band" aria-pressed="false">
+            <span class="opt-top"><span class="opt-num">04</span><span class="opt-badge">专属舞台</span></span>
+            <strong>品牌展示带</strong>
+            <small>关于我们之后 · 独立一段</small>
+          </button>
+          <button class="option" type="button" data-place="footer" aria-pressed="false">
+            <span class="opt-top"><span class="opt-num">05</span><span class="opt-badge">最稳妥</span></span>
+            <strong>页脚原位</strong>
+            <small>页脚品牌区 · 现在的位置</small>
+          </button>
+        </nav>
+
+        <div class="preview-col">
+          <div class="preview-bar">
+            <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="preview-path" id="preview-path">宏矿官网 / 旋转标志落位</span>
+            <a class="open-live" id="open-live" href="motion-live.html?place=slogan" target="_blank" rel="noopener">整页打开 ↗</a>
+          </div>
+          <div class="preview-viewport" id="preview-viewport" data-device="desktop">
+            <div class="preview-scaler" id="preview-scaler">
+              <iframe id="site-preview" src="../index.html" title="宏矿官网旋转标志落位实页预览" loading="eager"></iframe>
+            </div>
+          </div>
+          <div class="readout" aria-live="polite">
+            <div class="readout-head">
+              <span class="readout-code" id="place-code">落点 01</span>
+              <h3 id="place-name">口号组合</h3>
+              <span class="readout-mood" id="place-mood">首推 · 品牌落款</span>
+              <span class="readout-size" id="place-size">桌面 142px · 手机 98px</span>
+            </div>
+            <p id="place-desc">把完整版标志放到首屏文案末端、口号左边，组成“标志 + 口号”的品牌落款。右侧联系卡与标题顺序都不变；标志够醒目，但不抢电话。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="chooser motion-choices" aria-labelledby="chooser-title">
+      <p class="kicker">03 / 怎么选</p>
+      <h2 id="chooser-title">五个落点，各自解决什么问题</h2>
+      <div class="choice-grid">
+        <article class="choice choice-top">
+          <div class="choice-head"><span class="choice-letter">01</span><h3>口号组合</h3><span class="choice-pick">首推</span></div>
+          <p class="choice-tag">品牌感与首屏秩序最平衡</p>
+          <ul>
+            <li>首屏左下，与“让世界轻松”并排</li>
+            <li>完整版约 142px，地球仍看得清</li>
+            <li>标题、按钮、联系卡顺序不变</li>
+          </ul>
+          <p class="choice-best">适合：想第一眼看到，但不想让标志压过联系电话。</p>
+        </article>
+        <article class="choice">
+          <div class="choice-head"><span class="choice-letter">02</span><h3>联系卡抬头</h3><span class="choice-pick choice-pick-quiet">名片感</span></div>
+          <p class="choice-tag">像企业名片的一部分</p>
+          <ul>
+            <li>标志放在“业务咨询”卡片顶部</li>
+            <li>与李经理、电话一起出现</li>
+            <li>联系卡变高；手机端要下滑才见</li>
+          </ul>
+          <p class="choice-best">适合：希望标志与联系方式绑定，强化业务对接感。</p>
+        </article>
+        <article class="choice">
+          <div class="choice-head"><span class="choice-letter">03</span><h3>首屏主标</h3><span class="choice-pick choice-pick-quiet">最醒目</span></div>
+          <p class="choice-tag">品牌海报感最强</p>
+          <ul>
+            <li>放大到主标题上方，约 172px</li>
+            <li>第一眼就知道这是宏矿</li>
+            <li>首屏明显变高，手机推得更长</li>
+          </ul>
+          <p class="choice-best">适合：愿意为品牌展示让出首屏空间，主视觉优先。</p>
+        </article>
+        <article class="choice">
+          <div class="choice-head"><span class="choice-letter">04</span><h3>品牌展示带</h3><span class="choice-pick choice-pick-quiet">专属舞台</span></div>
+          <p class="choice-tag">给动效一个完整章节</p>
+          <ul>
+            <li>“关于我们”后新增一条骨白品牌带</li>
+            <li>标志配口号与业务关键词</li>
+            <li>不抢首屏，但页面多一段</li>
+          </ul>
+          <p class="choice-best">适合：客户坚持要专门展示，希望标志成为独立内容。</p>
+        </article>
+        <article class="choice">
+          <div class="choice-head"><span class="choice-letter">05</span><h3>页脚原位</h3><span class="choice-pick choice-pick-quiet">最稳妥</span></div>
+          <p class="choice-tag">零首屏改动、最低风险</p>
+          <ul>
+            <li>静态完整版直接换成会转版本</li>
+            <li>尺寸与位置保持现状</li>
+            <li>要滑到页面底部才看得到</li>
+          </ul>
+          <p class="choice-best">适合：只想先让动效上线，不想动首屏布局。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="verdict" aria-label="建议">
+      <div class="verdict-label">我的<br>建议</div>
+      <div>
+        <h2>先看 01「口号组合」。</h2>
+        <p>客户要“能转的标志出现在首页”，最自然的落点是首屏文案末端：完整版和已确认的口号并排，成为一句品牌落款。它不用挤走联系电话，也不用新增章节，桌面和手机都能在首屏看到。若客户更喜欢“名片感”，选 02；想把它当主视觉，选 03；坚持专门展示，选 04；只想稳妥上线，先做 05。页头导航不建议放完整版——横梁有“南通宏矿”四字，缩到 44px 左右会糊，放大又会挤压导航和公司全称。</p>
+        <p class="verdict-note">动效口径：只转地球，门架与横梁文字不动；22 秒 / 圈。默认自动播放，标志右下角带暂停 / 继续按钮；系统开启“减少动态偏好”时默认静止。上面五版均为预览，选定后才接入正式首页。</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="lab-foot">
+    <div class="lab-wrap lab-foot-inner">
+      <span>仅落位与动效预览 · 版式、文案、照片与联系方式均未改动</span>
+      <span>南通宏矿智能起重机有限公司 · 2026-12-30</span>
+    </div>
+  </footer>
+</body>
+</html>

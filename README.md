@@ -73,6 +73,15 @@ Cloudflare 已连接该 GitHub 仓库，推送到 `main` 分支后会自动重�
 - 总览图：`logo-concepts/palette-shots/palette-overview.jpg`（桌面四版 2×2）、`palette-mobile-overview.jpg`（手机 390 四版并排）；单版截图 `palette-shots/{cinnabar,ocean,paper,graphite,current}-{desktop,mobile}.jpg`。
 - 等用户选定方向后，再将其落到正式页并复验对比度、中英文与手机端。未经用户明确说“上线”，不要推送。
 
+## 旋转完整版标志落位提案（2026-12-30，仅预览，未上线）
+
+- 用户提出：客户想把能转的完整版标志放上首页，不确定放哪里，先出几个落点方案看看。新增 `logo-concepts/motion.html`（可交互落位提案页）、`motion.css`、`motion.js`、`motion-runtime.js`、`motion-place.css`、`motion-live.html` 与 `motion-shots/`。
+- 五个落点：**01 口号组合**（首屏左下，与“南通宏矿 — 让世界轻松”并排；桌面 142px / 手机 98px；桌面首屏 +39px、手机 +37px；**首推**）；**02 联系卡抬头**（右侧业务咨询卡片顶部；桌面 152px / 手机 126px；桌面 +35px，手机需下滑到联系卡才见）；**03 首屏主标**（标题上方；桌面 172px / 手机 132px；首屏 +121px / 手机 +118px）；**04 品牌展示带**（“关于我们”与“联系区”之间新增骨白品牌带，标志配口号与业务关键词；桌面 176px / 手机 112px；首屏不变但页面多一段）；**05 页脚原位**（把页脚现有静态完整版换成会转版本；桌面 168px / 手机 150px；首屏零改动、滑到底可见）。
+- 动效口径：完整版直接注入生产版 `assets/brand/hongkuang-logo-a-full.svg` 的内联轮廓字标；**只转地球，门架与横梁文字不动，22 秒 / 圈**；标志右下角带暂停 / 继续按钮，顶部工具栏也可统一暂停；系统开启“减少动态偏好”时默认静止。全部只在预览 iframe 注入 DOM 与 `motion-place.css`，**正式 `index.html`、`en/index.html`、`styles.css`、`script.js`、`assets/` 未改动**，未接入生产、未推送、未部署。
+- 本地预览：`http://127.0.0.1:8080/logo-concepts/motion.html?v=20261230`（可切 5 个落点、桌面 1440 / 手机 390、暂停 / 继续、整页打开）；整页预览 `motion-live.html?place=slogan|card|headline|band|footer`。总览图 `logo-concepts/motion-shots/motion-overview.jpg`、`motion-mobile-overview.jpg`；单版截图 `motion-shots/{slogan,card,headline,band,footer}-{desktop,mobile}.jpg`。
+- 验证（2026-12-30，本地）：提案页 1440 / 1200 / 1024 / 860 / 768 / 640 / 390 / 320 八档宽度无横向溢出；中英文首页在 1440 / 1024 / 768 / 390 / 320 五档宽度下切换五个落点均无溢出、每个落点标志都能滚到可见；五落点来回切换无 DOM 残留、原页脚图片可恢复；顶部暂停与标志内暂停状态同步；英文页品牌带文案使用现有 `Lifting the world with ease`；减少动态偏好默认静止；控制台 0 错误。
+- 结论：首推 01「口号组合」；不建议把完整版放进页头导航（横梁“南通宏矿”四字缩到 44px 左右会糊，放大又会挤压导航与公司全称）。等用户选定落点后再落到正式页复验。
+
 ## 尚未接入
 
 - 正式域名、产品管理后台、数据库、在线留言投递、备案及服务器。
@@ -85,7 +94,7 @@ Cloudflare 已连接该 GitHub 仓库，推送到 `main` 分支后会自动重�
 - `styles.css`：响应式视觉样式
 - `script.js`：筛选、弹窗、导航和复制交互
 - `assets/`：本地图片与图标；生产标志 `brand/hongkuang-mark-a.svg`、`brand/hongkuang-logo-a-full.svg`，以及 `favicon.svg`、`favicon.ico`、`favicon-32.png`、`apple-touch-icon.png`
-- `logo-concepts/`：V3.8 标志提案页与上站接入预览（`index.html`、`embed.html`、`embed.css`、`embed.js`）、矢量标志构建脚本 `logos.js`、展示字体子集与 OFL 许可 `fonts/`、10 个独立 SVG `svg/`（五案完整版＋缩小版）与总览图；缩小版候选页 `mark-cases.html` 与 `svg/mark-cases/` 六个候选 SVG（05 已选用，其余为记录）；配色视觉提案 `palette.html`、`palette.css`、`palette.js`、`palette-themes.css`、`palette-live.html` 与截图目录 `palette-shots/`
+- `logo-concepts/`：V3.8 标志提案页与上站接入预览（`index.html`、`embed.html`、`embed.css`、`embed.js`）、矢量标志构建脚本 `logos.js`、展示字体子集与 OFL 许可 `fonts/`、10 个独立 SVG `svg/`（五案完整版＋缩小版）与总览图；缩小版候选页 `mark-cases.html` 与 `svg/mark-cases/` 六个候选 SVG（05 已选用，其余为记录）；配色视觉提案 `palette.html`、`palette.css`、`palette.js`、`palette-themes.css`、`palette-live.html` 与截图目录 `palette-shots/`；旋转完整版标志落位提案 `motion.html`、`motion.css`、`motion.js`、`motion-runtime.js`、`motion-place.css`、`motion-live.html` 与截图目录 `motion-shots/`
 - `preview-desktop.png`：桌面端完整预览图
 - `preview-mobile.png`：手机端首屏预览图
 - `preview-desktop-en.png`：英文桌面端完整预览图
