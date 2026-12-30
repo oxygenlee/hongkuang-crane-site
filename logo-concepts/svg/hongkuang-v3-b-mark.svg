@@ -1,29 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" class="hk-mark hk-mark-b" role="img" aria-labelledby="hk-mark-b-4-title"><title id="hk-mark-b-4-title">宏矿标志 V3.2 方案 B 缩小版：深海军蓝线稿的 H 形箱梁门架，保留小车、端板、翼缘、底部轮组、双绳吊钩组和亮蓝地球。</title>
-      <g fill="none" stroke="#123A5C" stroke-linecap="round" stroke-linejoin="round">
-        <rect x="18" y="21" width="16" height="73" rx="3" stroke-width="6"/>
-        <rect x="94" y="21" width="16" height="73" rx="3" stroke-width="6"/>
-        <rect x="13" y="15" width="26" height="7" rx="2.5" stroke-width="4.5"/>
-        <rect x="89" y="15" width="26" height="7" rx="2.5" stroke-width="4.5"/>
-        <path d="M26 70 V88 M102 70 V88" stroke-width="3"/>
-        <rect x="7" y="94" width="38" height="14" rx="6" fill="#F3EFE6" stroke-width="5.5"/>
-        <rect x="83" y="94" width="38" height="14" rx="6" fill="#F3EFE6" stroke-width="5.5"/>
-        <circle cx="17" cy="108" r="5.5" fill="#F3EFE6" stroke-width="4.5"/>
-        <circle cx="35" cy="108" r="5.5" fill="#F3EFE6" stroke-width="4.5"/>
-        <circle cx="93" cy="108" r="5.5" fill="#F3EFE6" stroke-width="4.5"/>
-        <circle cx="111" cy="108" r="5.5" fill="#F3EFE6" stroke-width="4.5"/>
-        <circle cx="17" cy="108" r="2" fill="#123A5C" stroke="none"/>
-        <circle cx="35" cy="108" r="2" fill="#123A5C" stroke="none"/>
-        <circle cx="93" cy="108" r="2" fill="#123A5C" stroke="none"/>
-        <circle cx="111" cy="108" r="2" fill="#123A5C" stroke="none"/>
-        <rect x="18" y="35" width="92" height="6" rx="2" stroke-width="4.5"/>
-        <rect x="22" y="43" width="84" height="14" rx="2" stroke-width="5"/>
-        <rect x="18" y="59" width="92" height="6" rx="2" stroke-width="4.5"/>
-        <rect x="57" y="11" width="14" height="5" rx="2" stroke-width="4"/>
-        <rect x="48" y="15" width="32" height="14" rx="4" stroke-width="5"/>
-        <rect x="42.5" y="28" width="11" height="7" rx="2.5" fill="#F3EFE6" stroke-width="4"/>
-        <rect x="74.5" y="28" width="11" height="7" rx="2.5" fill="#F3EFE6" stroke-width="4"/>
-        <path d="M56 19.5 V26.5 M60 19.5 V26.5 M64 19.5 V26.5 M68 19.5 V26.5 M72 19.5 V26.5" stroke-width="1.8"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" class="hk-mark hk-mark-b" role="img" aria-labelledby="hk-mark-b-4-title"><title id="hk-mark-b-4-title">宏矿标志 V3.3 方案 B 缩小版：深海军蓝线稿的切角 H 形门架、阶梯小车、半圆轮靴、双绳吊钩组与亮蓝地球。</title>
+      <g fill="#F3EFE6" stroke="#123A5C" stroke-linecap="round" stroke-linejoin="miter">
+        <path d="M15 14 H37 L39 16 V20 H34 V94 H44 V102 H8 L6 100 V96 L8 94 H18 V20 H13 V16 Z" stroke-width="6"/>
+        <g transform="translate(128 0) scale(-1 1)"><path d="M15 14 H37 L39 16 V20 H34 V94 H44 V102 H8 L6 100 V96 L8 94 H18 V20 H13 V16 Z" stroke-width="6"/></g>
+        <path d="M10 104 A6 6 0 0 0 22 104 Z M30 104 A6 6 0 0 0 42 104 Z" stroke-width="4.5"/>
+        <g transform="translate(128 0) scale(-1 1)"><path d="M10 104 A6 6 0 0 0 22 104 Z M30 104 A6 6 0 0 0 42 104 Z" stroke-width="4.5"/></g>
+        <path d="M18 35 H110 L113 38 V56 L110 59 H18 L15 56 V38 Z" stroke-width="4.5"/>
+        <path d="M48 36 V31 L52 27 H58 V20 L61 17 H67 L70 20 V27 H76 L80 31 V36 Z" stroke-width="5"/>
+      </g>
+      <g fill="none" stroke="#123A5C" stroke-linecap="round">
+        <path d="M20 39 H108 M20 55 H108" stroke-width="1.7"/>
+        <path d="M61 20 V26 M64 20 V26 M67 20 V26" stroke-width="1.5"/>
       </g>
       <g transform="translate(64 94) scale(0.1857)">
       <defs><clipPath id="hk-mark-b-4-clip"><circle r="70"/></clipPath></defs>
@@ -35,11 +22,9 @@
       <circle r="70" fill="none" stroke="#123A5C" stroke-width="3.5"/>
     </g>
       <g fill="none" stroke="#123A5C" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M60 65 V68 M68 65 V68" stroke-width="2.4"/>
-      <rect x="54" y="67" width="20" height="9" rx="3.5" fill="#F3EFE6" stroke="#123A5C" stroke-width="3.2"/>
-      <circle cx="64" cy="71.5" r="3" fill="#123A5C" stroke="none"/>
-      <circle cx="64" cy="71.5" r="1.2" fill="#F3EFE6" stroke="none"/>
-      <path d="M64 76 V78 C64 82 60 84 57 82 C55.5 80.5 56.5 79 59 78.5" stroke-width="3.4"/>
-      <path d="M64 82 C59 84 55.5 87 53 91 M64 82 C69 84 72.5 87 75 91" stroke-width="2.8"/>
+      <path d="M60.8 59 V65 M67.2 59 V65" stroke-width="2.4"/>
+      <path d="M54 65 H74 V70 L69.5 75 H58.5 L54 70 Z" fill="#F3EFE6" stroke="#123A5C" stroke-width="3.2" stroke-linejoin="miter"/>
+      <path d="M64 75 V76.5 C64 80.5 59 82 57 80 C55.5 78.2 56.8 76.8 59.2 76.3" stroke-width="3.4"/>
+      <path d="M64 80 C59 82 55.5 85 53 89 M64 80 C69 82 72.5 85 75 89" stroke-width="2.8"/>
     </g>
     </svg>
