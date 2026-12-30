@@ -41,6 +41,7 @@ Cloudflare 已连接该 GitHub 仓库，推送到 `main` 分支后会自动重�
   - 视觉：`styles.css` 以标志取色，新增 `--brand-red: #a62b20`、`--brand-blue: #173a56`、`--brand-bone: #f3efe6`、`--brand-red-dark`、`--brand-red-bright`，移除旧蓝金变量；主按钮改朱砂红底骨白字，导航 / 眉题 / 箭头 / 分隔线改朱砂红，深色区强调改骨白，浅色底、卡片与页脚链接配色统一为暖骨白，联系名片与页脚完整版保持同一红。首屏结构与右侧联系卡不重排。
   - 验证（2026-12-30，本地）：中英文 1440 / 1200 / 390 / 320 无横向滚动；页头缩小版、页脚完整版、favicon 全部加载成功；控制台 0 错误；产品弹窗、移动菜单、页脚锚点正常；关键文字对比度：朱砂红 / 骨白 6.12:1，朱砂红 / 白 7.03:1，深蓝 / 骨白 10.30:1。
   - **未上线**：只做本地提交，远程仍为 `f533381`；等用户明确说“上线”再推送；线上官网目前仍是旧线稿标。
+- 2026-12-30 缩小版候选（6 案，待用户选）：用户要求缩小版改为「H + 只有经纬线的地球」。新增候选页 `logo-concepts/mark-cases.html` 与 `logo-concepts/svg/mark-cases/` 六个独立 SVG：01 双绳门架 / 02 单线悬球 / 03 极简留白 / 04 线框地球 / 05 门架抱球 / 06 门架留白。统一 A 配色；页面按 64 / 44 / 32 / 16px 实际大小展示；本地 1440 / 390 / 320 无横向滚动、控制台 0 错误。**候选不改官网与生产资产，等用户选编号。**
 
 - 独立预览页：`logo-concepts/index.html`，在线地址：`https://oxygenlee.github.io/hongkuang-crane-site/logo-concepts/`
 - 上站接入预案（对比预览，保留）：`logo-concepts/embed.html`（配套 `embed.css`、`embed.js`），把三条换装路线直接套入真实页头 / 页脚 / 首屏样式展示，支持 A–E 配色切换与旋转地球暂停 / 继续；提案页底部有入口。接入前在 1440 / 390 / 320 验证无横向溢出、控制台 0 错误；正式官网随后已在本地按「方案二 + A」接入（见上）。**未上线**（用户要求等其明确说上线再推送；本地预览 `http://127.0.0.1:8080/logo-concepts/embed.html?v=3`，推送后在线地址才是 `https://oxygenlee.github.io/hongkuang-crane-site/logo-concepts/embed.html`）
@@ -72,7 +73,7 @@ Cloudflare 已连接该 GitHub 仓库，推送到 `main` 分支后会自动重�
 - `styles.css`：响应式视觉样式
 - `script.js`：筛选、弹窗、导航和复制交互
 - `assets/`：本地图片与图标；生产标志 `brand/hongkuang-mark-a.svg`、`brand/hongkuang-logo-a-full.svg`，以及 `favicon.svg`、`favicon.ico`、`favicon-32.png`、`apple-touch-icon.png`
-- `logo-concepts/`：V3.8 标志提案页与上站接入预览（`index.html`、`embed.html`、`embed.css`、`embed.js`）、矢量标志构建脚本 `logos.js`、展示字体子集与 OFL 许可 `fonts/`、10 个独立 SVG `svg/`（五案完整版＋缩小版）与总览图
+- `logo-concepts/`：V3.8 标志提案页与上站接入预览（`index.html`、`embed.html`、`embed.css`、`embed.js`）、矢量标志构建脚本 `logos.js`、展示字体子集与 OFL 许可 `fonts/`、10 个独立 SVG `svg/`（五案完整版＋缩小版）与总览图；缩小版候选页 `mark-cases.html` 与 `svg/mark-cases/` 六个候选 SVG（尚未采用）
 - `preview-desktop.png`：桌面端完整预览图
 - `preview-mobile.png`：手机端首屏预览图
 - `preview-desktop-en.png`：英文桌面端完整预览图

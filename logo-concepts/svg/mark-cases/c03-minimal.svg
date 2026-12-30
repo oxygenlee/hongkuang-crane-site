@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 候选稿（不是生产文件）：宏矿缩小版方向 03 · 极简留白。地球只有经纬线。 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="hk-c03-title">
+  <title id="hk-c03-title">宏矿标志缩小版候选 03「极简留白」：朱砂红圆角方底上的骨白 H 深蓝经纬地球。</title>
+  <rect x="2" y="2" width="124" height="124" rx="28" fill="#A62B20"/>
+    <path d="M24 14 H48 V29 H80 V14 H104 V62 H80 V49 H48 V62 H24 Z" fill="#F3EFE6"/>
+    <g>
+      <circle cx="64" cy="93" r="22" fill="#173A56"/>
+      <g fill="none" stroke="#F3EFE6" stroke-width="2.4">
+        <ellipse cx="64" cy="93" rx="11.44" ry="22"/>
+        <ellipse cx="64" cy="93" rx="22" ry="9.68"/>
+        <path d="M42 93 H86 M64 71 V115"/>
+      </g>
+      <circle cx="64" cy="93" r="22" fill="none" stroke="#F3EFE6" stroke-width="4.2"/>
+    </g>
+</svg>

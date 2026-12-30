@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 候选稿（不是生产文件）：宏矿缩小版方向 01 · 双绳门架。地球只有经纬线。 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="hk-c01-title">
+  <title id="hk-c01-title">宏矿标志缩小版候选 01「双绳门架」：朱砂红圆角方底上的骨白 H 深蓝经纬地球。</title>
+  <rect x="2" y="2" width="124" height="124" rx="28" fill="#A62B20"/>
+    <g fill="#F3EFE6">
+      <path d="M18 20 L22 16 H42 V58 H18 Z"/>
+      <g transform="translate(128 0) scale(-1 1)"><path d="M18 20 L22 16 H42 V58 H18 Z"/></g>
+      <rect x="10" y="56" width="36" height="7"/>
+      <g transform="translate(128 0) scale(-1 1)"><rect x="10" y="56" width="36" height="7"/></g>
+      <rect x="32" y="28" width="64" height="20"/>
+    </g>
+    <path d="M56 48 V70" fill="none" stroke="#F3EFE6" stroke-width="3.8" stroke-linecap="round"/>
+    <path d="M72 48 V70" fill="none" stroke="#F3EFE6" stroke-width="3.8" stroke-linecap="round"/>
+    <g>
+      <circle cx="64" cy="91" r="21" fill="#173A56"/>
+      <g fill="none" stroke="#F3EFE6" stroke-width="2.4">
+        <ellipse cx="64" cy="91" rx="10.92" ry="21"/>
+        <ellipse cx="64" cy="91" rx="21" ry="9.24"/>
+        <path d="M43 91 H85 M64 70 V112"/>
+      </g>
+      <circle cx="64" cy="91" r="21" fill="none" stroke="#F3EFE6" stroke-width="4.2"/>
+    </g>
+</svg>
