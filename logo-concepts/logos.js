@@ -1,5 +1,5 @@
 /*
- * 宏矿标志提案 V3.3 — 矢量标志构建器
+ * 宏矿标志提案 V3.4 — 矢量标志构建器
  * 母题：从真实门式/桥式起重机构架抽象出的 H 形行车——
  * 一体式切角立柱与端梁、端部收分的鱼腹箱梁、阶梯卷扬小车、无轮心的半圆轮靴、
  * 双股起升绳、切角滑轮吊钩组；横梁写“南通宏矿”，中央吊起地球。
@@ -20,26 +20,36 @@
     gold: '#C9A45C'
   };
 
-  const SCHEMES = ['a', 'b', 'c'];
+  const SCHEMES = ['a', 'b', 'c', 'd', 'e'];
 
   const NAMES = {
     a: '宏矿红 · H 形门头',
     b: '远洋蓝 · H 形工程图',
-    c: '黑钢金 · H 形重工徽章'
+    c: '黑钢金 · H 形重工徽章',
+    d: '朱砂红 · 纸上线稿',
+    e: '朱砂红 · 红底骨线'
   };
 
   const TITLES = {
     a: {
-      full: '宏矿标志 V3.3 方案 A「宏矿红 · H 形门头」完整版：朱砂红底上，一体式切角 H 形立柱与端梁托住端部收分的鱼腹箱梁，阶梯卷扬小车以三道窄槽示意卷筒，端梁下是无轮心的半圆轮靴；双股钢丝绳经切角滑轮吊钩组与吊钩托起深蓝地球，横梁写着“南通宏矿”。',
-      mark: '宏矿标志 V3.3 方案 A 缩小版：朱砂红底上的骨白切角 H 形门架、阶梯小车、端部收分箱梁、半圆轮靴与双绳吊钩组，中央是深蓝地球。'
+      full: '宏矿标志 V3.4 方案 A「宏矿红 · H 形门头」完整版：朱砂红底上，一体式切角 H 形立柱与端梁托住端部收分的鱼腹箱梁，阶梯卷扬小车以三道窄槽示意卷筒，端梁下是无轮心的半圆轮靴；双股钢丝绳经切角滑轮吊钩组与吊钩托起深蓝地球，横梁写着“南通宏矿”。',
+      mark: '宏矿标志 V3.4 方案 A 缩小版：朱砂红底上的骨白切角 H 形门架、阶梯小车、端部收分箱梁、半圆轮靴与双绳吊钩组，中央是深蓝地球。'
     },
     b: {
-      full: '宏矿标志 V3.3 方案 B「远洋蓝 · H 形工程图」完整版：深海军蓝工程线稿以切角轮廓绘出一体式 H 形立柱与端梁、鱼腹箱梁、阶梯卷扬小车、半圆轮靴、双股起升绳、切角滑轮吊钩组与亮蓝地球，横梁写着“南通宏矿”。',
-      mark: '宏矿标志 V3.3 方案 B 缩小版：深海军蓝线稿的切角 H 形门架、阶梯小车、半圆轮靴、双绳吊钩组与亮蓝地球。'
+      full: '宏矿标志 V3.4 方案 B「远洋蓝 · H 形工程图」完整版：深海军蓝工程线稿以切角轮廓绘出一体式 H 形立柱与端梁、鱼腹箱梁、阶梯卷扬小车、半圆轮靴、双股起升绳、切角滑轮吊钩组与亮蓝地球，横梁写着“南通宏矿”。',
+      mark: '宏矿标志 V3.4 方案 B 缩小版：深海军蓝线稿的切角 H 形门架、阶梯小车、半圆轮靴、双绳吊钩组与亮蓝地球。'
     },
     c: {
-      full: '宏矿标志 V3.3 方案 C「黑钢金 · H 形重工徽章」完整版：墨黑底上，骨白一体式切角 H 形立柱与端梁、收分箱梁和半圆轮靴托起金色阶梯卷扬小车，金色双股绳经切角滑轮吊钩组扣起骨白地球，横梁写着“南通宏矿”。',
-      mark: '宏矿标志 V3.3 方案 C 缩小版：墨黑底上的骨白切角 H 形门架、半圆轮靴与地球，金色阶梯小车、双绳与吊钩组。'
+      full: '宏矿标志 V3.4 方案 C「黑钢金 · H 形重工徽章」完整版：墨黑底上，骨白一体式切角 H 形立柱与端梁、收分箱梁和半圆轮靴托起金色阶梯卷扬小车，金色双股绳经切角滑轮吊钩组扣起骨白地球，横梁写着“南通宏矿”。',
+      mark: '宏矿标志 V3.4 方案 C 缩小版：墨黑底上的骨白切角 H 形门架、半圆轮靴与地球，金色阶梯小车、双绳与吊钩组。'
+    },
+    d: {
+      full: '宏矿标志 V3.4 方案 D「朱砂红 · 纸上线稿」完整版：骨白纸面上以朱砂红 45° 切角描线绘出一体式 H 形立柱端梁、鱼腹收分箱梁、阶梯卷扬小车、无轮心半圆轮靴、双股起升绳、切角滑轮吊钩组与吊钩，中央是深蓝地球，横梁红线写着“南通宏矿”。',
+      mark: '宏矿标志 V3.4 方案 D 缩小版：纸面朱砂红线稿的切角 H 形门架、阶梯小车、半圆轮靴、双绳吊钩组与深蓝地球。'
+    },
+    e: {
+      full: '宏矿标志 V3.4 方案 E「朱砂红 · 红底骨线」完整版：朱砂红圆角底上以骨白 45° 切角线刻出一体式 H 形立柱端梁、鱼腹收分箱梁、阶梯卷扬小车、无轮心半圆轮靴、双股起升绳与切角滑轮吊钩组，深蓝地球配骨白轮廓，横梁骨白写着“南通宏矿”。',
+      mark: '宏矿标志 V3.4 方案 E 缩小版：朱砂红底上的骨白线刻切角 H 形门架、阶梯小车、半圆轮靴、双绳吊钩组与深蓝地球。'
     }
   };
 
@@ -92,7 +102,7 @@
    * 立柱、顶部牛腿与端梁是一个连续路径；箱梁端部收分形成鱼腹轮廓；
    * 走行轮只留下半圆轮靴，不再画圆点轮心；小车为阶梯式卷扬箱体，窄槽代替肋条圆点。
    */
-  const GIRDER_FULL = 'M154 108 H486 L494 116 V190 C444 204 396 218 320 218 C244 218 196 204 146 190 V116 L154 108 Z';
+  const GIRDER_FULL = 'M157 108 H483 L491 116 V190 C440 204 394 218 320 218 C246 218 200 204 149 190 V116 L157 108 Z';
   const GROOVE_TOP_FULL = 'M160 119 H480';
   const GROOVE_BOTTOM_FULL = 'M160 182 C210 195 260 204 320 204 C380 204 430 195 480 182';
   const SIDE_FULL = 'M107 84 H157 L163 90 V108 H149 V400 H202 V426 H72 L62 416 V408 L72 400 H115 V108 H101 V90 Z';
@@ -101,15 +111,22 @@
   const SLOTS_FULL = 'M311 83 V93 M320 83 V93 M329 83 V93';
   const BLOCK_FULL = 'M300 262 H340 V282 L329 296 H311 L300 282 Z';
   const MIRROR_FULL = 'translate(640 0) scale(-1 1)';
+  /* 实心版的留白分隔线：梁顶、梁端与柱脚用背景色切开，避免构件边界糊成一块。 */
+  const KEY_TOP_FULL = 'M149 108 H491';
+  const KEY_ENDS_FULL = 'M149 108 V190 M491 108 V190';
+  const KEY_FEET_FULL = 'M115 400 H149 M491 400 H525';
 
-  const GIRDER_MARK = 'M18 35 H110 L113 38 V56 L110 59 H18 L15 56 V38 Z';
-  const GROOVE_MARK = 'M20 39 H108 M20 55 H108';
+  const GIRDER_MARK = 'M37 35 H91 L94 38 V56 L91 59 H37 L34 56 V38 Z';
+  const GROOVE_MARK = 'M40 39 H88 M40 55 H88';
   const SIDE_MARK = 'M15 14 H37 L39 16 V20 H34 V94 H44 V102 H8 L6 100 V96 L8 94 H18 V20 H13 V16 Z';
   const WHEELS_MARK = 'M10 104 A6 6 0 0 0 22 104 Z M30 104 A6 6 0 0 0 42 104 Z';
   const TROLLEY_MARK = 'M48 36 V31 L52 27 H58 V20 L61 17 H67 L70 20 V27 H76 L80 31 V36 Z';
   const SLOTS_MARK = 'M61 20 V26 M64 20 V26 M67 20 V26';
   const BLOCK_MARK = 'M54 65 H74 V70 L69.5 75 H58.5 L54 70 Z';
   const MIRROR_MARK = 'translate(128 0) scale(-1 1)';
+  const KEY_TOP_MARK = 'M34 35.6 H94';
+  const KEY_ENDS_MARK = 'M34 35.6 V59 M94 35.6 V59';
+  const KEY_FEET_MARK = 'M18 94 H34 M94 94 H110';
 
   /* 双股起升绳 → 切角滑轮吊钩组 → 吊钩与吊索；抽象自门式行车起升机构。 */
   function fullLifting(o) {
@@ -148,6 +165,9 @@
         <path d="${GROOVE_TOP_FULL}" stroke-width="3"/>
         <path d="${GROOVE_BOTTOM_FULL}" stroke-width="3"/>
         <path d="${SLOTS_FULL}" stroke-width="3.2"/>
+        <path d="${KEY_TOP_FULL}" stroke-width="4"/>
+        <path d="${KEY_ENDS_FULL}" stroke-width="4"/>
+        <path d="${KEY_FEET_FULL}" stroke-width="4"/>
       </g>
       ${beamText(C.red)}
       ${globe(320, 386, 62, { fill: C.deepBlue, land: C.bone, outline: 'none', outlineWidth: 0, grid: true, gridColor: C.bone, gridOpacity: 0.22, rotorClass: 'hk-rotor', clipId: `${id}-clip` })}
@@ -169,16 +189,55 @@
       <g fill="none" stroke="${C.red}" stroke-linecap="butt">
         <path d="${GROOVE_MARK}" stroke-width="1.7"/>
         <path d="${SLOTS_MARK}" stroke-width="1.5"/>
+        <path d="${KEY_TOP_MARK}" stroke-width="1.7"/>
+        <path d="${KEY_ENDS_MARK}" stroke-width="1.7"/>
+        <path d="${KEY_FEET_MARK}" stroke-width="1.7"/>
       </g>
       ${globe(64, 94, 13, { fill: C.deepBlue, land: C.bone, outline: 'none', outlineWidth: 0, grid: true, gridColor: C.bone, gridOpacity: 0.22, rotorClass: '', clipId: `${id}-clip` })}
       ${markLifting({ ink: C.bone, blockFill: C.bone, cable: 2.2, hook: 3.2, sling: 2.7 })}
     </svg>`;
   }
 
-  /* ---------- B 远洋蓝 · H 形工程图 ---------- */
-  function buildFullB(id) {
-    return `${svgOpen('0 0 640 500', 'hk-full hk-full-b', id, TITLES.b.full)}
-      <g fill="${C.bone}" stroke="${C.navy}" stroke-linecap="round" stroke-linejoin="miter">
+  /* ---------- 描边绘制模式：B 海军蓝 / D 纸面朱砂红线 / E 红底骨线 ---------- */
+  const OUTLINE = {
+    b: {
+      chip: '', face: C.bone, line: C.navy,
+      globe: { fill: C.ocean, land: C.bone, outline: C.navy, outlineWidth: 5, grid: true, gridColor: C.bone, gridOpacity: 0.28 },
+      lift: { blockFill: C.bone, blockStroke: 6, cable: 3.5, hook: 7, sling: 5 },
+      mark: {
+        chip: '', face: C.bone, line: C.navy,
+        globe: { fill: C.ocean, land: C.bone, outline: C.navy, outlineWidth: 3.5, grid: true, gridColor: C.bone, gridOpacity: 0.3 },
+        lift: { blockFill: C.bone, blockStroke: 3.2, cable: 2.4, hook: 3.4, sling: 2.8 }
+      }
+    },
+    d: {
+      chip: '', face: C.bone, line: C.red,
+      globe: { fill: C.deepBlue, land: C.bone, outline: C.red, outlineWidth: 5, grid: true, gridColor: C.bone, gridOpacity: 0.22 },
+      lift: { blockFill: C.bone, blockStroke: 6, cable: 3.5, hook: 7, sling: 5 },
+      mark: {
+        chip: '', face: C.bone, line: C.red,
+        globe: { fill: C.deepBlue, land: C.bone, outline: C.red, outlineWidth: 3.5, grid: true, gridColor: C.bone, gridOpacity: 0.22 },
+        lift: { blockFill: C.bone, blockStroke: 3.2, cable: 2.4, hook: 3.4, sling: 2.8 }
+      }
+    },
+    e: {
+      chip: `<rect x="16" y="12" width="608" height="476" rx="28" fill="${C.red}"/>`,
+      face: C.red, line: C.bone,
+      globe: { fill: C.deepBlue, land: C.bone, outline: C.bone, outlineWidth: 4.5, grid: true, gridColor: C.bone, gridOpacity: 0.22 },
+      lift: { blockFill: C.red, blockStroke: 6, cable: 3.5, hook: 7, sling: 5 },
+      mark: {
+        chip: `<rect x="2" y="2" width="124" height="124" rx="28" fill="${C.red}"/>`,
+        face: C.red, line: C.bone,
+        globe: { fill: C.deepBlue, land: C.bone, outline: C.bone, outlineWidth: 3.2, grid: true, gridColor: C.bone, gridOpacity: 0.22 },
+        lift: { blockFill: C.red, blockStroke: 3.2, cable: 2.4, hook: 3.4, sling: 2.8 }
+      }
+    }
+  };
+
+  function buildFullOutline(id, scheme) {
+    const s = OUTLINE[scheme];
+    return `${svgOpen('0 0 640 500', `hk-full hk-full-${scheme}`, id, TITLES[scheme].full)}${s.chip ? `\n      ${s.chip}` : ''}
+      <g fill="${s.face}" stroke="${s.line}" stroke-linecap="round" stroke-linejoin="miter">
         <path d="${SIDE_FULL}" stroke-width="8"/>
         <g transform="${MIRROR_FULL}"><path d="${SIDE_FULL}" stroke-width="8"/></g>
         <path d="${WHEELS_FULL}" stroke-width="7"/>
@@ -186,20 +245,22 @@
         <path d="${GIRDER_FULL}" stroke-width="7.5"/>
         <path d="${TROLLEY_FULL}" stroke-width="7"/>
       </g>
-      <g fill="none" stroke="${C.navy}" stroke-linecap="round">
+      <g fill="none" stroke="${s.line}" stroke-linecap="round">
         <path d="${GROOVE_TOP_FULL}" stroke-width="2.6"/>
         <path d="${GROOVE_BOTTOM_FULL}" stroke-width="2.6"/>
         <path d="${SLOTS_FULL}" stroke-width="2.4"/>
       </g>
-      ${beamText(C.navy)}
-      ${globe(320, 386, 62, { fill: C.ocean, land: C.bone, outline: C.navy, outlineWidth: 5, grid: true, gridColor: C.bone, gridOpacity: 0.28, rotorClass: 'hk-rotor', clipId: `${id}-clip` })}
-      ${fullLifting({ ink: C.navy, blockFill: C.bone, hole: C.navy, blockStroke: 6, cable: 3.5, hook: 7, sling: 5 })}
+      ${beamText(s.line)}
+      ${globe(320, 386, 62, { ...s.globe, rotorClass: 'hk-rotor', clipId: `${id}-clip` })}
+      ${fullLifting({ ink: s.line, ...s.lift })}
     </svg>`;
   }
 
-  function buildMarkB(id) {
-    return `${svgOpen('0 0 128 128', 'hk-mark hk-mark-b', id, TITLES.b.mark)}
-      <g fill="${C.bone}" stroke="${C.navy}" stroke-linecap="round" stroke-linejoin="miter">
+  function buildMarkOutline(id, scheme) {
+    const s = OUTLINE[scheme];
+    const m = s.mark;
+    return `${svgOpen('0 0 128 128', `hk-mark hk-mark-${scheme}`, id, TITLES[scheme].mark)}${m.chip ? `\n      ${m.chip}` : ''}
+      <g fill="${m.face}" stroke="${m.line}" stroke-linecap="round" stroke-linejoin="miter">
         <path d="${SIDE_MARK}" stroke-width="6"/>
         <g transform="${MIRROR_MARK}"><path d="${SIDE_MARK}" stroke-width="6"/></g>
         <path d="${WHEELS_MARK}" stroke-width="4.5"/>
@@ -207,12 +268,12 @@
         <path d="${GIRDER_MARK}" stroke-width="4.5"/>
         <path d="${TROLLEY_MARK}" stroke-width="5"/>
       </g>
-      <g fill="none" stroke="${C.navy}" stroke-linecap="round">
+      <g fill="none" stroke="${m.line}" stroke-linecap="round">
         <path d="${GROOVE_MARK}" stroke-width="1.7"/>
         <path d="${SLOTS_MARK}" stroke-width="1.5"/>
       </g>
-      ${globe(64, 94, 13, { fill: C.ocean, land: C.bone, outline: C.navy, outlineWidth: 3.5, grid: true, gridColor: C.bone, gridOpacity: 0.3, rotorClass: '', clipId: `${id}-clip` })}
-      ${markLifting({ ink: C.navy, blockFill: C.bone, hole: C.navy, blockStroke: 3.2, cable: 2.4, hook: 3.4, sling: 2.8 })}
+      ${globe(64, 94, 13, { ...m.globe, rotorClass: '', clipId: `${id}-clip` })}
+      ${markLifting({ ink: m.line, ...m.lift })}
     </svg>`;
   }
 
@@ -232,6 +293,9 @@
         <path d="${GROOVE_TOP_FULL}" stroke-width="3"/>
         <path d="${GROOVE_BOTTOM_FULL}" stroke-width="3"/>
         <path d="${SLOTS_FULL}" stroke-width="3.2"/>
+        <path d="${KEY_TOP_FULL}" stroke-width="4"/>
+        <path d="${KEY_ENDS_FULL}" stroke-width="4"/>
+        <path d="${KEY_FEET_FULL}" stroke-width="4"/>
       </g>
       ${beamText(C.steel)}
       ${globe(320, 386, 62, { fill: C.bone, land: C.steel, outline: C.gold, outlineWidth: 4, grid: true, gridColor: C.gold, gridOpacity: 0.45, rotorClass: 'hk-rotor', clipId: `${id}-clip` })}
@@ -253,6 +317,9 @@
       <g fill="none" stroke="${C.steel}" stroke-linecap="butt">
         <path d="${GROOVE_MARK}" stroke-width="1.7"/>
         <path d="${SLOTS_MARK}" stroke-width="1.5"/>
+        <path d="${KEY_TOP_MARK}" stroke-width="1.7"/>
+        <path d="${KEY_ENDS_MARK}" stroke-width="1.7"/>
+        <path d="${KEY_FEET_MARK}" stroke-width="1.7"/>
       </g>
       ${globe(64, 94, 13, { fill: C.bone, land: C.steel, outline: C.gold, outlineWidth: 3, grid: true, gridColor: C.gold, gridOpacity: 0.45, rotorClass: '', clipId: `${id}-clip` })}
       ${markLifting({ ink: C.gold, blockFill: C.gold, hole: C.steel, cable: 2.3, hook: 3.2, sling: 2.7 })}
@@ -263,16 +330,16 @@
     const s = SCHEMES.indexOf(scheme) >= 0 ? scheme : 'a';
     const id = `hk-${s}-${++uid}`;
     if (s === 'a') return buildFullA(id);
-    if (s === 'b') return buildFullB(id);
-    return buildFullC(id);
+    if (s === 'c') return buildFullC(id);
+    return buildFullOutline(id, s);
   }
 
   function buildMark(scheme) {
     const s = SCHEMES.indexOf(scheme) >= 0 ? scheme : 'a';
     const id = `hk-mark-${s}-${++uid}`;
     if (s === 'a') return buildMarkA(id);
-    if (s === 'b') return buildMarkB(id);
-    return buildMarkC(id);
+    if (s === 'c') return buildMarkC(id);
+    return buildMarkOutline(id, s);
   }
 
   const api = {

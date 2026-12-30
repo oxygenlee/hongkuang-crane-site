@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 500" class="hk-full hk-full-d" role="img" aria-labelledby="hk-d-7-title"><title id="hk-d-7-title">宏矿标志 V3.4 方案 D「朱砂红 · 纸上线稿」完整版：骨白纸面上以朱砂红 45° 切角描线绘出一体式 H 形立柱端梁、鱼腹收分箱梁、阶梯卷扬小车、无轮心半圆轮靴、双股起升绳、切角滑轮吊钩组与吊钩，中央是深蓝地球，横梁红线写着“南通宏矿”。</title>
+      <g fill="#F3EFE6" stroke="#A62B20" stroke-linecap="round" stroke-linejoin="miter">
+        <path d="M107 84 H157 L163 90 V108 H149 V400 H202 V426 H72 L62 416 V408 L72 400 H115 V108 H101 V90 Z" stroke-width="8"/>
+        <g transform="translate(640 0) scale(-1 1)"><path d="M107 84 H157 L163 90 V108 H149 V400 H202 V426 H72 L62 416 V408 L72 400 H115 V108 H101 V90 Z" stroke-width="8"/></g>
+        <path d="M91 432 A15 15 0 0 0 121 432 Z M143 432 A15 15 0 0 0 173 432 Z" stroke-width="7"/>
+        <g transform="translate(640 0) scale(-1 1)"><path d="M91 432 A15 15 0 0 0 121 432 Z M143 432 A15 15 0 0 0 173 432 Z" stroke-width="7"/></g>
+        <path d="M157 108 H483 L491 116 V190 C440 204 394 218 320 218 C246 218 200 204 149 190 V116 L157 108 Z" stroke-width="7.5"/>
+        <path d="M276 108 V102 L286 96 H300 V80 L308 70 H332 L340 80 V96 H354 L364 102 V108 Z" stroke-width="7"/>
+      </g>
+      <g fill="none" stroke="#A62B20" stroke-linecap="round">
+        <path d="M160 119 H480" stroke-width="2.6"/>
+        <path d="M160 182 C210 195 260 204 320 204 C380 204 430 195 480 182" stroke-width="2.6"/>
+        <path d="M311 83 V93 M320 83 V93 M329 83 V93" stroke-width="2.4"/>
+      </g>
+      <text x="320" y="181" text-anchor="middle" font-family="Noto Sans SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, sans-serif" font-size="48" font-weight="900" letter-spacing="6" fill="#A62B20">南通宏矿</text>
+      <g transform="translate(320 386) scale(0.8857)">
+      <defs><clipPath id="hk-d-7-clip"><circle r="70"/></clipPath></defs>
+      <circle r="70" fill="#173A56"/>
+      <g clip-path="url(#hk-d-7-clip)">
+        <g class="hk-rotor" fill="#F3EFE6"><g transform="translate(-140 0)"><path d="M-60-28 L-52-42 L-36-48 L-22-44 L-10-48 L-2-40 L-10-32 L-20-30 L-18-22 L-28-14 L-38-20 L-48-16 L-56-22 Z"/><path d="M-34-56 L-22-60 L-16-52 L-24-46 L-34-50 Z"/><path d="M-28-4 L-14-8 L-6 2 L-10 16 L-16 30 L-22 46 L-30 38 L-28 24 L-34 12 Z"/><path d="M4-44 L16-48 L28-42 L26-32 L16-28 L8-34 Z"/><path d="M8-22 L22-26 L34-18 L38-4 L32 10 L28 26 L20 40 L12 46 L6 36 L10 22 L2 12 L6-2 L0-12 Z"/><path d="M30-48 L48-52 L64-44 L66-32 L58-24 L48-22 L40-16 L32-22 L34-32 L26-38 Z"/><path d="M44 2 L54 0 L58 8 L50 12 L42 8 Z"/><path d="M58 14 L64 12 L66 18 L60 22 Z"/><path d="M36 26 L48 22 L58 28 L56 40 L46 44 L36 38 Z"/></g><g transform="translate(0 0)"><path d="M-60-28 L-52-42 L-36-48 L-22-44 L-10-48 L-2-40 L-10-32 L-20-30 L-18-22 L-28-14 L-38-20 L-48-16 L-56-22 Z"/><path d="M-34-56 L-22-60 L-16-52 L-24-46 L-34-50 Z"/><path d="M-28-4 L-14-8 L-6 2 L-10 16 L-16 30 L-22 46 L-30 38 L-28 24 L-34 12 Z"/><path d="M4-44 L16-48 L28-42 L26-32 L16-28 L8-34 Z"/><path d="M8-22 L22-26 L34-18 L38-4 L32 10 L28 26 L20 40 L12 46 L6 36 L10 22 L2 12 L6-2 L0-12 Z"/><path d="M30-48 L48-52 L64-44 L66-32 L58-24 L48-22 L40-16 L32-22 L34-32 L26-38 Z"/><path d="M44 2 L54 0 L58 8 L50 12 L42 8 Z"/><path d="M58 14 L64 12 L66 18 L60 22 Z"/><path d="M36 26 L48 22 L58 28 L56 40 L46 44 L36 38 Z"/></g><g transform="translate(140 0)"><path d="M-60-28 L-52-42 L-36-48 L-22-44 L-10-48 L-2-40 L-10-32 L-20-30 L-18-22 L-28-14 L-38-20 L-48-16 L-56-22 Z"/><path d="M-34-56 L-22-60 L-16-52 L-24-46 L-34-50 Z"/><path d="M-28-4 L-14-8 L-6 2 L-10 16 L-16 30 L-22 46 L-30 38 L-28 24 L-34 12 Z"/><path d="M4-44 L16-48 L28-42 L26-32 L16-28 L8-34 Z"/><path d="M8-22 L22-26 L34-18 L38-4 L32 10 L28 26 L20 40 L12 46 L6 36 L10 22 L2 12 L6-2 L0-12 Z"/><path d="M30-48 L48-52 L64-44 L66-32 L58-24 L48-22 L40-16 L32-22 L34-32 L26-38 Z"/><path d="M44 2 L54 0 L58 8 L50 12 L42 8 Z"/><path d="M58 14 L64 12 L66 18 L60 22 Z"/><path d="M36 26 L48 22 L58 28 L56 40 L46 44 L36 38 Z"/></g></g>
+        <g fill="none" stroke="#F3EFE6" stroke-width="1.4" opacity="0.22"><path d="M-66-42 Q0-28 66-42"/><path d="M-70-14 Q0 0 70-14"/><path d="M-66 42 Q0 56 66 42"/></g>
+      </g>
+      <circle r="70" fill="none" stroke="#A62B20" stroke-width="5"/>
+    </g>
+      <g fill="none" stroke="#A62B20" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M309 220 V262 M331 220 V262" stroke-width="3.5"/>
+      <path d="M300 262 H340 V282 L329 296 H311 L300 282 Z" fill="#F3EFE6" stroke="#A62B20" stroke-width="6" stroke-linejoin="miter"/>
+      <path d="M320 296 V301 C320 315 309 324 297 318 C287 313 287 301 299 296" stroke-width="7"/>
+      <path d="M320 317 C296 324 278 342 264 362 M320 317 C344 324 362 342 376 362" stroke-width="5"/>
+    </g>
+    </svg>
