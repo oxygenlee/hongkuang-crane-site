@@ -36,6 +36,8 @@ h1 em { font-style: normal; color: var(--red); }
 .facts li::before { display: inline-block; width: 6px; height: 6px; margin-right: 8px; background: var(--red); content: ""; vertical-align: 1px; }
 .cases { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; margin-top: 32px; }
 .case { display: flex; flex-direction: column; min-width: 0; padding: 22px 24px 24px; border: 1px solid var(--line); background: var(--card); }
+.case.is-picked { border-color: var(--red); box-shadow: inset 0 0 0 1px var(--red); }
+.case.is-picked .badge { border-color: var(--red); color: var(--red); }
 .case-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 12px; }
 .case-no { color: var(--red); font-family: var(--micro); font-size: 12px; font-weight: 700; letter-spacing: 0.16em; }
 .case h2 { margin: 0; font-size: 19px; line-height: 1.4; letter-spacing: -0.01em; }
@@ -163,13 +165,13 @@ h1 em { font-style: normal; color: var(--red); }
   </svg>
   <div class="wrap">
     <header>
-      <div class="topline"><span>Hongkuang / Small mark studies</span><span>2026.12 · 候选，不改官网</span></div>
+      <div class="topline"><span>Hongkuang / Small mark studies</span><span>2026.12 · 已选定 05 / 本地接入未上线</span></div>
       <h1>缩小版只留两件事：<br><em>H</em> + <em>经纬地球</em>。</h1>
       <p class="lead">大陆、小车、吊钩组都先收掉。下面六案只比较缩小后的轮廓：H 形门架在上，下面是一枚只用经纬线的地球。统一沿用 A 方案配色——朱砂红 <b>#A62B20</b>、骨白 <b>#F3EFE6</b>、深蓝 <b>#173A56</b>；每案都按真实 64 / 44 / 32 / 16px 显示，方便直接看页头和 favicon 的辨识度。</p>
       <ul class="facts">
         <li>地球只画经纬线，不画大陆</li>
         <li>六案都只用于缩小版</li>
-        <li>正式官网暂不改标</li>
+        <li>已选定 05 门架抱球，本地已接入</li>
       </ul>
     </header>
 
@@ -242,11 +244,11 @@ h1 em { font-style: normal; color: var(--red); }
         </div>
         <p>H 与 03 相同的极简结构，地球改为骨白线框（不填深蓝），只留经纬线。更轻、更克制，但微缩时辨识度弱于实心球。</p>
       </article>
-      <article class="case">
+      <article class="case is-picked">
         <div class="case-head">
           <span class="case-no">05</span>
           <h2>门架抱球</h2>
-          <span class="badge">H 最醒目</span>
+          <span class="badge">已选定</span>
         </div>
         <div class="stage">
           <svg class="hero-mark" viewBox="0 0 128 128" role="img" aria-label="候选 05 门架抱球：H 形门架与深蓝经纬地球"><use href="#case-05"/></svg>
@@ -279,8 +281,8 @@ h1 em { font-style: normal; color: var(--red); }
     </main>
 
     <section class="verdict" aria-labelledby="pick-title">
-      <h2 id="pick-title">先看编号，不用现在就定配色</h2>
-      <p>要保留最直接的行车感觉，看 <strong>01 双绳门架</strong>；如果希望 16px 下最稳，看 <strong>03 极简留白</strong>；想让 H 最大、最像门架，看 <strong>05 门架抱球</strong>；喜欢轻一点，看 <strong>04 线框地球</strong>。回我一个或几个编号，我再只对选中的方向继续精修，做成生产文件后替换正式官网；这一页只是候选，生产文件与现官网都还没有改。</p>
+      <h2 id="pick-title">已选定：05 门架抱球</h2>
+      <p>2026-12-30 用户选定 <strong>05 门架抱球</strong>。它的缩小版已替换本地官网的页头标志与 favicon，完整版页脚仍沿用原 A 方案；其余候选保留为记录。页面上的 64 / 44 / 32 / 16px 仍是各案的实际尺寸对照。本轮未推送上线，等用户明确说“上线”再推送。</p>
     </section>
 
     <footer class="page-foot">
