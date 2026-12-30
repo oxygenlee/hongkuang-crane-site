@@ -3,331 +3,379 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f2efe8">
+  <meta name="theme-color" content="#f2eee5">
   <meta name="robots" content="noindex,nofollow">
-  <meta name="description" content="南通宏矿标志设计提案：以对称行车吊起旋转地球为核心，提供门头红、远洋蓝与黑钢金三个方向，包含完整主标志与简化小标志。">
-  <title>南通宏矿 · 标志设计提案｜三个方向</title>
+  <meta name="description" content="宏矿品牌标志提案 V2：去掉插画式细节，以一枚“宏”字朱砂方印、一个 H 吊钩图形和一套中英字标，给出三个可缩放的重工品牌标志方向。">
+  <title>南通宏矿 · 标志提案 V2｜去掉多余，留下分量</title>
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css">
-  <script src="logos.js" defer></script>
+  <link rel="preload" href="fonts/hk-display-900.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css?v=2">
+  <script src="glyphs.js" defer></script>
+  <script src="logos.js?v=2" defer></script>
 </head>
 <body>
-  <div class="page-shell">
-    <header class="hero">
-      <div class="hero-top">
-        <a class="back-link" href="../"><span aria-hidden="true">←</span> 返回宏矿官网</a>
-        <span class="draft-pill">Logo Concepts · V1 / 2026</span>
-      </div>
-
-      <div class="hero-grid">
-        <div class="hero-title">
-          <p class="kicker">南通宏矿 · 品牌标志提案</p>
-          <h1>把世界，<br><em>轻松吊起。</em></h1>
-        </div>
-
-        <div class="hero-copy">
-          <p>延续门头“宏矿起重机械”的红金气质，把老板的想法做成一套<strong>真正可用、可缩放、可动画</strong>的标志：对称的行车、梁上的“南通宏矿”、吊钩下方一颗转动的地球。</p>
-          <p>“内容多、缩小时看不清”的问题，我用两层结构来解决：<strong>大标志负责完整叙事，小标志负责各种小尺寸</strong>。下面三个方向都按这套方法完成，并附上 SVG 下载。</p>
-
-          <div class="hero-meta" aria-label="提案信息">
-            <div>
-              <span>Proposals / 提案数量</span>
-              <strong>03</strong>
-            </div>
-            <div>
-              <span>Core motif / 核心元素</span>
-              <strong>行车 · 地球 · 红金</strong>
-            </div>
-            <div>
-              <span>Deliverable / 交付形式</span>
-              <strong>SVG 矢量 · 可动画</strong>
-            </div>
-          </div>
-
-          <div class="hero-controls">
-            <button class="motion-button" id="motion-toggle" type="button" aria-pressed="false">
-              <span class="toggle-label">暂停动效</span>
-            </button>
-            <p class="motion-note">地球会自转，吊钩会轻摆；点左侧按钮可切换静止画面。</p>
-          </div>
-        </div>
-      </div>
-
-      <nav class="quick-nav" aria-label="三个标志方向">
-        <a class="quick-card q-a" href="#concept-a">
-          <span class="quick-letter" aria-hidden="true">A</span>
-          <span class="quick-text">
-            <strong>宏矿红 · 门头牌</strong>
-            <span>Signage / 推荐优先看</span>
-          </span>
-          <span class="quick-arrow" aria-hidden="true">↘</span>
-        </a>
-        <a class="quick-card q-b" href="#concept-b">
-          <span class="quick-letter" aria-hidden="true">B</span>
-          <span class="quick-text">
-            <strong>远洋蓝 · 工程图</strong>
-            <span>Blueprint / 更国际化</span>
-          </span>
-          <span class="quick-arrow" aria-hidden="true">↘</span>
-        </a>
-        <a class="quick-card q-c" href="#concept-c">
-          <span class="quick-letter" aria-hidden="true">C</span>
-          <span class="quick-text">
-            <strong>黑钢金 · 重工徽章</strong>
-            <span>Heavy-duty / 重工铭牌</span>
-          </span>
-          <span class="quick-arrow" aria-hidden="true">↘</span>
-        </a>
-      </nav>
+  <div class="shell">
+    <header class="masthead">
+      <a class="back" href="../"><span aria-hidden="true">←</span> 返回宏矿官网</a>
+      <p class="mast-meta"><span>南通宏矿 · 品牌标志提案</span><span>V2 / 2026.12</span></p>
     </header>
 
-    <main>
-      <section class="concept concept-a" id="concept-a" aria-labelledby="title-a">
-        <header class="concept-header">
-          <div class="concept-letter" aria-hidden="true">A</div>
-          <div class="concept-heading">
-            <p class="concept-eyebrow">方案 01 <span>/ Industrial Signage</span></p>
-            <h2 id="title-a">宏矿红 · 门头牌</h2>
-            <p class="concept-lead">直接把线下门头的红底招牌“搬”进标志：米白行车、金色地球，远看也有足够分量。</p>
-          </div>
-          <div class="concept-tags">
-            <span class="tag primary">推荐优先看</span>
-            <span class="tag">识别度高</span>
-            <span class="tag">贴合门头</span>
-          </div>
-        </header>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-main">
+        <p class="kicker">Nantong Hongkuang <span>/</span> Visual Identity</p>
+        <h1 id="hero-title">去掉多余，<br>留下分量<span class="stop">。</span></h1>
+        <p class="hero-lead">上一版把行车、地球、渐变、英文落款都画进了标志，信息很多，结果像一个图标插画。这一版反过来：只留一个记得住的符号，一种红，一套字。</p>
+        <p class="hero-lead">三个方向分别对应三种主张——字形即符号、图形即行业、字标即品牌。它们按同一套标准绘制：纯色平涂、几何构造、全矢量转曲。</p>
+        <dl class="hero-stats">
+          <div><dt>方向</dt><dd>03</dd></div>
+          <div><dt>配色版本</dt><dd>主色 / 单色 / 反白</dd></div>
+          <div><dt>交付</dt><dd>SVG 矢量 · 路径转曲</dd></div>
+        </dl>
+      </div>
 
-        <div class="showcase showcase-a">
-          <span class="stage-tag">Full lockup / 主标志</span>
-          <span class="stage-tag right">26s rotation · hook sway</span>
-          <div class="logo-mount" data-big-logo="a"></div>
+      <aside class="changes" aria-labelledby="changes-title">
+        <h2 id="changes-title">V2 改了什么</h2>
+        <ol>
+          <li>
+            <span class="num">01</span>
+            <div><strong>符号只留一个</strong><p>不再同时画行车、支腿、钢丝绳、地球和英文小字，一个小图形只讲一件事。</p></div>
+          </li>
+          <li>
+            <span class="num">02</span>
+            <div><strong>颜色收到两种</strong><p>朱砂红与墨黑，全部平涂；删掉渐变、投影、内描边和多层高光。</p></div>
+          </li>
+          <li>
+            <span class="num">03</span>
+            <div><strong>字标重新绘制</strong><p>中文“宏矿”用 Noto Sans SC Black 转曲；英文 HONGKUANG 九个字母逐个绘制。</p></div>
+          </li>
+          <li>
+            <span class="num">04</span>
+            <div><strong>版本可以落地</strong><p>每个方向含组合与图形标，可切换主色、单色、反白，并直接下载 SVG。</p></div>
+          </li>
+        </ol>
+      </aside>
+    </section>
+
+    <nav class="routes" aria-label="三个标志方向">
+      <div class="routes-head"><span>三个方向 / Three routes</span><span>点击查看</span></div>
+      <a class="route" href="#a">
+        <span class="route-letter" aria-hidden="true">A</span>
+        <span class="route-thumb" data-index-mark="a" aria-hidden="true"></span>
+        <span class="route-copy"><strong>宏印<small>Hong Yin · 朱砂方印</small></strong><span>把“宏”字重绘成一枚印：宝盖是横梁，厶的收笔是吊钩。</span></span>
+        <span class="route-arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="route" href="#b">
+        <span class="route-letter" aria-hidden="true">B</span>
+        <span class="route-thumb" data-index-mark="b" aria-hidden="true"></span>
+        <span class="route-copy"><strong>悬梁<small>Xuan Liang · 横向 H 标</small></strong><span>加宽的 H 当吊装梁，中间垂下一枚朱砂吊钩，没有印底。</span></span>
+        <span class="route-arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="route" href="#c">
+        <span class="route-letter" aria-hidden="true">C</span>
+        <span class="route-thumb" data-index-mark="c" aria-hidden="true"></span>
+        <span class="route-copy"><strong>字标<small>Wordmark · 中英字标</small></strong><span>不放图形，只做字；朱砂红的 H 是整行唯一的彩色落点。</span></span>
+        <span class="route-arrow" aria-hidden="true">→</span>
+      </a>
+    </nav>
+
+    <section class="refs" aria-labelledby="refs-title">
+      <header class="section-head">
+        <div>
+          <p class="kicker">References <span>/</span> 对标</p>
+          <h2 id="refs-title">先看清别人的长处，<br>再决定自己少画什么。</h2>
         </div>
+        <p class="section-intro">只看与本项目直接相关的四点：符号是不是单一，字标是不是有力，颜色是不是克制，缩小之后是不是还成立。以下均为各品牌公开资料。</p>
+      </header>
 
-        <div class="concept-body">
-          <div class="design-note">
-            <p class="block-label"><b>01</b> 设计说明</p>
-            <p>底版使用宏矿门头与官网底部名片已经在用的深红，行车梁做成米白色“招牌面板”，梁上直接写“南通宏矿”。左右端梁、人字形支腿、吊钩和地球严格对称，形成稳定的“门”形轮廓；被吊起的地球既是“让世界轻松”的图形化表达，也是整套标志的视觉焦点。</p>
-            <ul class="note-points">
-              <li><strong>主标志：</strong>行车、支腿、梁上四字、地球和英文落款全部保留，适合首屏、画册封面和门头。</li>
-              <li><strong>小标志：</strong>去掉梁上文字和支腿连接细节，只留下红色方印、行车梁与地球；缩到 32 px 仍能识别。</li>
-              <li><strong>动效：</strong>地球约 26 秒自转一圈，吊钩约 6.8 秒轻摆一次；小图标保持静止，不抢内容。</li>
-            </ul>
+      <ol class="ref-list">
+        <li class="ref">
+          <div class="ref-name"><strong>卫华</strong><span>Weihua · 中国 · 起重机械</span></div>
+          <div class="ref-copy">
+            <p>W、H 两个首字母合成一台门式起重机，中间留一笔作吊钩；整体收进方形，主色只有红。</p>
+            <p class="take">借鉴：字母、行业符号和印章，可以是同一个图形。</p>
           </div>
+          <a class="ref-src" href="https://www.weihuacranegroup.com/about_us/corporate_culture/" target="_blank" rel="noopener">官方资料 <span aria-hidden="true">↗</span></a>
+        </li>
+        <li class="ref">
+          <div class="ref-name"><strong>三一</strong><span>Sany · 中国 · 工程机械</span></div>
+          <div class="ref-copy">
+            <p>三个“1”首尾相扣，围出圆形，红色方底，几十年沿用至今。</p>
+            <p class="take">借鉴：识别来自最少的笔画和长期一致的使用，而不是细节数量。</p>
+          </div>
+          <a class="ref-src" href="https://www.sanygroup.com/news/2565.html" target="_blank" rel="noopener">官方资料 <span aria-hidden="true">↗</span></a>
+        </li>
+        <li class="ref">
+          <div class="ref-name"><strong>徐工</strong><span>XCMG · 中国 · 工程机械</span></div>
+          <div class="ref-copy">
+            <p>蓝白两色、方中带圆的几何体块，把螺母等工程语汇收进一个方形。</p>
+            <p class="take">借鉴：颜色一旦定下就贯穿所有触点，不靠渐变和特效撑场面。</p>
+          </div>
+          <a class="ref-src" href="https://www.xcmg.com/xgcd/about/pin-pai-li-nian.htm" target="_blank" rel="noopener">官方资料 <span aria-hidden="true">↗</span></a>
+        </li>
+        <li class="ref">
+          <div class="ref-name"><strong>Liebherr</strong><span>利勃海尔 · 德国 · 起重与工程机械</span></div>
+          <div class="ref-copy">
+            <p>2021 年起重做品牌设计：优化字标、重订色彩、开发自有字体，获红点与 iF 设计奖。</p>
+            <p class="take">借鉴：大品牌的高级感来自字标与体系，不是写实插画。</p>
+          </div>
+          <a class="ref-src" href="https://www.liebherr.com/en-za/n/excellent-brand-presence-liebherr-brand-design-wins-if-design-award-2023-27397-6278302" target="_blank" rel="noopener">官方资料 <span aria-hidden="true">↗</span></a>
+        </li>
+        <li class="ref">
+          <div class="ref-name"><strong>Tadano</strong><span>多田野 · 日本 · 起重设备</span></div>
+          <div class="ref-copy">
+            <p>统一旗下品牌后放大字标、加重笔画，用一套更明确的字传达力量。</p>
+            <p class="take">借鉴：字标本身就可以是标志，不必再加一个装饰图形。</p>
+          </div>
+          <a class="ref-src" href="https://www.tadano.com/news/upload/docs/250408.pdf" target="_blank" rel="noopener">官方资料 <span aria-hidden="true">↗</span></a>
+        </li>
+      </ol>
 
-          <aside class="small-system" aria-label="方案 A 缩小版应用">
-            <p class="block-label"><b>02</b> 缩小版系统</p>
-            <div class="header-mock" aria-hidden="true">
-              <div class="header-brand">
-                <span class="header-icon" data-icon-logo="a"></span>
-                <span class="header-name"><strong>南通宏矿</strong><small>智能起重机</small></span>
-              </div>
-              <div class="header-nav">
-                <span>主营业务</span><span>产品中心</span><span>联系我们</span>
-              </div>
-            </div>
-            <div class="size-strip">
-              <div class="size-item"><span class="size-icon sz-64" data-icon-logo="a"></span><span>64 px</span></div>
-              <div class="size-item"><span class="size-icon sz-40" data-icon-logo="a"></span><span>40 px</span></div>
-              <div class="size-item"><span class="size-icon sz-24" data-icon-logo="a"></span><span>24 px</span></div>
-              <span class="size-note">Header<br>Favicon</span>
-            </div>
-            <p class="small-caption">小版把红色直接做成方印底，保留门头的识别色。图形只留下“横梁 + 两侧支腿 + 地球”，不再带文字，适配网站页头、favicon 和社交头像。</p>
-          </aside>
+      <div class="thesis-band">
+        <p class="thesis">一个符号。<br>一套字。<br><span>一层颜色。</span></p>
+        <p class="thesis-note">不画场景，不靠特效。标志只负责被记住，场景交给产品照片与版式。这一版不再用地球和卡通行车表达“让世界轻松”，而是让符号自己站住。</p>
+      </div>
+    </section>
+
+    <!-- ============ 方案 A ============ -->
+    <section class="direction" id="a" data-scheme="a" data-variant="reverse" aria-labelledby="title-a">
+      <header class="dir-head">
+        <div class="dir-letter" aria-hidden="true">A</div>
+        <div class="dir-title">
+          <p class="eyebrow">方案一 <span>/</span> 字形即符号</p>
+          <h2 id="title-a">宏印</h2>
+          <p class="dir-lead">把“宏”字做成一枚印。宝盖像门机的横梁，下面的“厶”收笔成钩——名字和行业是同一个图形。</p>
         </div>
+        <ul class="dir-tags"><li>推荐先看</li><li>中文根性</li><li>小尺寸最稳</li></ul>
+      </header>
 
-        <div class="spec-bar">
-          <div class="palette">
-            <span class="palette-label">Palette / 品牌色</span>
-            <div class="swatches">
-              <span class="swatch"><i style="background:#b3261e"></i><span>宏矿红 #B3261E</span></span>
-              <span class="swatch"><i style="background:#fff2df"></i><span>招牌米白 #FFF2DF</span></span>
-              <span class="swatch"><i style="background:#efb23e"></i><span>吊装金 #EFB23E</span></span>
-              <span class="swatch"><i style="background:#0b2337"></i><span>深海蓝 #0B2337</span></span>
-            </div>
-          </div>
-          <div class="download-buttons">
-            <button class="button" type="button" data-download="a-big" aria-label="下载方案 A 主标志 SVG">下载主标志 SVG</button>
-            <button class="button button-ghost" type="button" data-download="a-icon" aria-label="下载方案 A 小图标 SVG">下载小图标 SVG</button>
-          </div>
-        </div>
-      </section>
-
-      <section class="concept concept-b" id="concept-b" aria-labelledby="title-b">
-        <header class="concept-header">
-          <div class="concept-letter" aria-hidden="true">B</div>
-          <div class="concept-heading">
-            <p class="concept-eyebrow">方案 02 <span>/ Blueprint</span></p>
-            <h2 id="title-b">远洋蓝 · 工程图</h2>
-            <p class="concept-lead">用工程蓝图的逻辑重画这台行车：留白、细线、秩序感，气质更年轻，也更适合英文站。</p>
-          </div>
-          <div class="concept-tags">
-            <span class="tag primary">国际化</span>
-            <span class="tag">工程感</span>
-            <span class="tag">更轻盈</span>
-          </div>
-        </header>
-
-        <div class="showcase showcase-b">
-          <span class="stage-tag">Full lockup / 主标志</span>
-          <span class="stage-tag right">26s rotation · hook sway</span>
-          <div class="logo-mount" data-big-logo="b"></div>
-        </div>
-
-        <div class="concept-body">
-          <div class="design-note">
-            <p class="block-label"><b>01</b> 设计说明</p>
-            <p>如果想让官网摆脱传统广告牌气质，B 用“工程蓝图”的逻辑重画同一台行车：结构线收得更干净，梁体留白，配色收成工程蓝和信号金。梁上的四个字仍然是视觉中心，但整体更接近外贸企业、装备制造和技术型品牌的表达。</p>
-            <ul class="note-points">
-              <li><strong>主标志：</strong>同样保留左右对称、梁上四字和地球，留白让它在网页里更轻、更透气。</li>
-              <li><strong>小标志：</strong>做成蓝色方印，“白色行车梁 + 金蓝地球”构成核心；适合浅色页头、favicon 和英文站。</li>
-              <li><strong>动效：</strong>沿用 26 秒地球自转与轻微吊钩摆动；线条细，建议数字端使用 SVG，避免位图发虚。</li>
-            </ul>
-          </div>
-
-          <aside class="small-system" aria-label="方案 B 缩小版应用">
-            <p class="block-label"><b>02</b> 缩小版系统</p>
-            <div class="header-mock" aria-hidden="true">
-              <div class="header-brand">
-                <span class="header-icon" data-icon-logo="b"></span>
-                <span class="header-name"><strong>南通宏矿</strong><small>智能起重机</small></span>
-              </div>
-              <div class="header-nav">
-                <span>主营业务</span><span>产品中心</span><span>联系我们</span>
-              </div>
-            </div>
-            <div class="size-strip">
-              <div class="size-item"><span class="size-icon sz-64" data-icon-logo="b"></span><span>64 px</span></div>
-              <div class="size-item"><span class="size-icon sz-40" data-icon-logo="b"></span><span>40 px</span></div>
-              <div class="size-item"><span class="size-icon sz-24" data-icon-logo="b"></span><span>24 px</span></div>
-              <span class="size-note">Header<br>Favicon</span>
-            </div>
-            <p class="small-caption">小版改为蓝色方印，保留白色横梁、金蓝地球和吊车轮廓，视觉更轻，适合放在浅色官网页头、英文站与手机桌面。</p>
-          </aside>
-        </div>
-
-        <div class="spec-bar">
-          <div class="palette">
-            <span class="palette-label">Palette / 品牌色</span>
-            <div class="swatches">
-              <span class="swatch"><i style="background:#12354f"></i><span>工程蓝 #12354F</span></span>
-              <span class="swatch"><i style="background:#0e65a5"></i><span>远洋蓝 #0E65A5</span></span>
-              <span class="swatch"><i style="background:#f4fafd"></i><span>图纸白 #F4FAFD</span></span>
-              <span class="swatch"><i style="background:#efb23e"></i><span>信号金 #EFB23E</span></span>
-            </div>
-          </div>
-          <div class="download-buttons">
-            <button class="button" type="button" data-download="b-big" aria-label="下载方案 B 主标志 SVG">下载主标志 SVG</button>
-            <button class="button button-ghost" type="button" data-download="b-icon" aria-label="下载方案 B 小图标 SVG">下载小图标 SVG</button>
+      <div class="stage" data-field="red">
+        <div class="stage-head">
+          <span class="stage-label">横版组合 <i>/</i> Horizontal lockup</span>
+          <div class="variants" role="group" aria-label="方案 A 配色版本">
+            <button type="button" data-variant="main" aria-pressed="false">朱砂</button>
+            <button type="button" data-variant="mono" aria-pressed="false">墨色</button>
+            <button type="button" data-variant="reverse" aria-pressed="true">反白</button>
           </div>
         </div>
-      </section>
+        <div class="logo-stage" data-big-logo="a"></div>
+        <p class="stage-foot"><span>当前版本：<b data-variant-name>反白</b></span><span>纯矢量 · 无渐变 · 无描边特效</span></p>
+      </div>
 
-      <section class="concept concept-c" id="concept-c" aria-labelledby="title-c">
-        <header class="concept-header">
-          <div class="concept-letter" aria-hidden="true">C</div>
-          <div class="concept-heading">
-            <p class="concept-eyebrow">方案 03 <span>/ Heavy-Duty</span></p>
-            <h2 id="title-c">黑钢金 · 重工徽章</h2>
-            <p class="concept-lead">把整套图形做成一块黑钢铭牌，用金属金和层次感传达“能接大项目”的可信分量。</p>
-          </div>
-          <div class="concept-tags">
-            <span class="tag primary">重工质感</span>
-            <span class="tag">铭牌感</span>
-            <span class="tag">稳重大气</span>
-          </div>
-        </header>
-
-        <div class="showcase showcase-c">
-          <span class="stage-tag">Full lockup / 主标志</span>
-          <span class="stage-tag right">26s rotation · hook sway</span>
-          <div class="logo-mount" data-big-logo="c"></div>
+      <div class="dir-body">
+        <div class="note">
+          <h3><span>01</span>设计说明</h3>
+          <p>“宏”字不是现成字体：宝盖的横梁、两端短柱和下方折笔都按同一粗细重新绘制，底部“厶”的折撇收成一段钩弧，右上的点留作独立字素。整枚印只用朱砂红与骨白两色，没有渐变、投影和第二层描边。<strong>远看是一枚红印，近看才认出是“宏”。</strong></p>
+          <dl class="facts">
+            <div><dt>构造</dt><dd>宝盖 = 横梁与支腿；厶 = 吊钩；点为独立字素</dd></div>
+            <div><dt>比例</dt><dd>印面 100 × 100，笔画 9.4，四周留白 18</dd></div>
+            <div><dt>字标</dt><dd>中文用 Noto Sans SC Black 转曲；英文 HONGKUANG 逐字绘制</dd></div>
+            <div><dt>用法</dt><dd>方印用于门头、头像、工牌；横版组合用于页头与文件封面</dd></div>
+          </dl>
         </div>
-
-        <div class="concept-body">
-          <div class="design-note">
-            <p class="block-label"><b>01</b> 设计说明</p>
-            <p>如果品牌要更稳、更有分量，C 把整套图形做成一块黑钢铭牌：倒角边框、金属金行车和金属渐变的梁体，像一块装在现场设备上的厂牌。它不追求远看最抢眼，而是通过材质和层次，传达重工装备与“总经销”背书带来的可信感。</p>
-            <ul class="note-points">
-              <li><strong>主标志：</strong>黑钢底加金属金浮雕，完整保留行车、地球、梁上四字；适合深色首屏、画册封面和门头铭牌。</li>
-              <li><strong>小标志：</strong>去掉倒角边框与金属细节，只留黑底、金行车与蓝地球；深色页头和手机应用图标更稳。24 px 以下建议改用纯金单色版。</li>
-              <li><strong>动效：</strong>地球 26 秒自转，吊钩轻摆；因为使用多层金属渐变，高清屏上应优先使用 SVG，不要用截图或位图替代。</li>
-            </ul>
+        <aside class="system" aria-label="方案 A 的小尺寸与页头应用">
+          <h3><span>02</span>缩小之后</h3>
+          <div class="mock" aria-hidden="true">
+            <div class="mock-brand"><span class="mock-mark" data-mark-logo="a"></span><span class="mock-name"><strong>宏矿</strong><small>智能起重机 · 制造与服务</small></span></div>
+            <div class="mock-nav"><span>产品中心</span><span>主营业务</span><span>联系我们</span></div>
           </div>
+          <div class="sizes" aria-label="方案 A 图形标 48、28、16 像素显示效果">
+            <div class="size"><span class="size-icon sz-48" data-mark-logo="a"></span><span>48 px</span></div>
+            <div class="size"><span class="size-icon sz-28" data-mark-logo="a"></span><span>28 px</span></div>
+            <div class="size"><span class="size-icon sz-16" data-mark-logo="a"></span><span>16 px</span></div>
+          </div>
+          <p class="sys-note">图形标不依赖文字，16 px 仍是一枚清楚的方印；横版组合用于有充足宽度的位置，页头空间不足时只留方印。</p>
+        </aside>
+      </div>
 
-          <aside class="small-system" aria-label="方案 C 缩小版应用">
-            <p class="block-label"><b>02</b> 缩小版系统</p>
-            <div class="header-mock" aria-hidden="true">
-              <div class="header-brand">
-                <span class="header-icon" data-icon-logo="c"></span>
-                <span class="header-name"><strong>南通宏矿</strong><small>智能起重机</small></span>
-              </div>
-              <div class="header-nav">
-                <span>主营业务</span><span>产品中心</span><span>联系我们</span>
-              </div>
-            </div>
-            <div class="size-strip">
-              <div class="size-item"><span class="size-icon sz-64" data-icon-logo="c"></span><span>64 px</span></div>
-              <div class="size-item"><span class="size-icon sz-40" data-icon-logo="c"></span><span>40 px</span></div>
-              <div class="size-item"><span class="size-icon sz-24" data-icon-logo="c"></span><span>24 px</span></div>
-              <span class="size-note">Header<br>Favicon</span>
-            </div>
-            <p class="small-caption">小版保留黑金配色和金色轮廓，用深色底保证它在浅色页头、深色页头都不失识别度。若未来要做丝印、刺绣或单色文件，可以在这个方向下另出纯金线条版。</p>
-          </aside>
+      <div class="dir-foot">
+        <div class="palette" aria-label="方案 A 品牌色">
+          <span class="palette-label">Palette</span>
+          <span class="swatch"><i style="background:#a62b20"></i>朱砂红 #A62B20</span>
+          <span class="swatch"><i style="background:#171b1f"></i>墨黑 #171B1F</span>
+          <span class="swatch"><i style="background:#f3efe6"></i>骨白 #F3EFE6</span>
         </div>
+        <div class="downloads">
+          <button class="button" type="button" data-download="a-lockup">下载组合 SVG</button>
+          <button class="button button-ghost" type="button" data-download="a-mark">下载图形 SVG</button>
+        </div>
+      </div>
+    </section>
 
-        <div class="spec-bar">
-          <div class="palette">
-            <span class="palette-label">Palette / 品牌色</span>
-            <div class="swatches">
-              <span class="swatch"><i style="background:#10171f"></i><span>钢印黑 #10171F</span></span>
-              <span class="swatch"><i style="background:#d7b25f"></i><span>金属金 #D7B25F</span></span>
-              <span class="swatch"><i style="background:#0e425c"></i><span>深海蓝 #0E425C</span></span>
-              <span class="swatch"><i style="background:#f2d28b"></i><span>高光金 #F2D28B</span></span>
-            </div>
-          </div>
-          <div class="download-buttons">
-            <button class="button" type="button" data-download="c-big" aria-label="下载方案 C 主标志 SVG">下载主标志 SVG</button>
-            <button class="button button-ghost" type="button" data-download="c-icon" aria-label="下载方案 C 小图标 SVG">下载小图标 SVG</button>
+    <!-- ============ 方案 B ============ -->
+    <section class="direction" id="b" data-scheme="b" data-variant="main" aria-labelledby="title-b">
+      <header class="dir-head">
+        <div class="dir-letter" aria-hidden="true">B</div>
+        <div class="dir-title">
+          <p class="eyebrow">方案二 <span>/</span> 图形即行业</p>
+          <h2 id="title-b">悬梁</h2>
+          <p class="dir-lead">一个加宽的 H：两根立柱是支腿，横笔是吊装梁，中间垂下一枚朱砂吊钩。没有印底，直接落在浅色或深色底上。</p>
+        </div>
+        <ul class="dir-tags"><li>工业图形</li><li>深色界面更佳</li><li>适合铭牌与工装</li></ul>
+      </header>
+
+      <div class="stage" data-field="bone">
+        <div class="stage-head">
+          <span class="stage-label">横版组合 <i>/</i> Horizontal lockup</span>
+          <div class="variants" role="group" aria-label="方案 B 配色版本">
+            <button type="button" data-variant="main" aria-pressed="true">主色</button>
+            <button type="button" data-variant="mono" aria-pressed="false">单色</button>
+            <button type="button" data-variant="reverse" aria-pressed="false">反白</button>
           </div>
         </div>
-      </section>
+        <div class="logo-stage" data-big-logo="b"></div>
+        <p class="stage-foot"><span>当前版本：<b data-variant-name>主色</b></span><span>纯矢量 · 无渐变 · 无描边特效</span></p>
+      </div>
 
-      <section class="verdict" aria-labelledby="verdict-title">
-        <div class="verdict-main">
-          <p class="kicker">How to choose</p>
-          <h2 id="verdict-title">如果只选一个，<br><em>建议先看 A。</em></h2>
-          <p>A 延续了线下门头和底部红色联系名片的视觉线索，客户最容易把“见到的门头”和“网上的官网”认成一家；同时它的方印小图标在 32 px 下最醒目。B 更克制、更适合外贸与英文站；C 最有分量，但金属渐变较多，后续做单色印刷时还要多做一版简化。</p>
+      <div class="dir-body">
+        <div class="note">
+          <h3><span>01</span>设计说明</h3>
+          <p>H 取自 HONGKUANG 的首字母，也像一台门式起重机的正面：两根立柱是支腿，横笔是吊装梁，中间垂下一枚钩。横梁比常规的 H 更宽，才给钩留出空间；钩只用一条等宽弧线，与 H 的直角形成整套标志里唯一的对比。主色是墨黑，朱砂只给钩——<strong>远看是一个 H，走近才看见钩。</strong></p>
+          <dl class="facts">
+            <div><dt>构造</dt><dd>H 横向加宽；横梁 = 吊装梁；钩 = 等宽 12 的弧线</dd></div>
+            <div><dt>字样</dt><dd>H 出自定制英文 HONGKUANG，与中文“宏矿”组成横版</dd></div>
+            <div><dt>颜色</dt><dd>墨黑为主体，朱砂只用于吊钩；单色版全部收成墨黑</dd></div>
+            <div><dt>用法</dt><dd>深色界面、设备铭牌、安全帽、工装与钢印</dd></div>
+          </dl>
         </div>
-        <div class="verdict-list" aria-label="三个方向的取舍">
-          <div class="verdict-row v-a recommended">
-            <span class="verdict-letter" aria-hidden="true">A</span>
-            <div>
-              <strong>宏矿红 · 门头牌</strong>
-              <p>线上官网与线下门头最容易统一；远看识别度最好，建议优先推进。</p>
-            </div>
-            <span class="verdict-mark">推荐优先看</span>
+        <aside class="system" aria-label="方案 B 的小尺寸与页头应用">
+          <h3><span>02</span>缩小之后</h3>
+          <div class="mock" aria-hidden="true">
+            <div class="mock-brand"><span class="mock-mark" data-mark-logo="b"></span><span class="mock-name"><strong>宏矿</strong><small>智能起重机 · 制造与服务</small></span></div>
+            <div class="mock-nav"><span>产品中心</span><span>主营业务</span><span>联系我们</span></div>
           </div>
-          <div class="verdict-row v-b">
-            <span class="verdict-letter" aria-hidden="true">B</span>
-            <div>
-              <strong>远洋蓝 · 工程图</strong>
-              <p>更清爽、更国际化；适合要走外贸和英文站、希望减少传统广告感的路线。</p>
-            </div>
-            <span class="verdict-mark">更国际化</span>
+          <div class="sizes" aria-label="方案 B 图形标 48、28、16 像素显示效果">
+            <div class="size"><span class="size-icon sz-48" data-mark-logo="b"></span><span>48 px</span></div>
+            <div class="size"><span class="size-icon sz-28" data-mark-logo="b"></span><span>28 px</span></div>
+            <div class="size"><span class="size-icon sz-16" data-mark-logo="b"></span><span>16 px</span></div>
           </div>
-          <div class="verdict-row v-c">
-            <span class="verdict-letter" aria-hidden="true">C</span>
-            <div>
-              <strong>黑钢金 · 重工徽章</strong>
-              <p>最有重工分量；适合强调总经销背书、深色视觉或高端装备定位。</p>
-            </div>
-            <span class="verdict-mark">更有分量</span>
-          </div>
-        </div>
-      </section>
-    </main>
+          <p class="sys-note">单色版本把钩也收成墨色，适合丝印、激光打标与压印；深色底使用反白版，朱砂钩保持不变。小尺寸下先读到 H，吊钩是第二层细节。</p>
+        </aside>
+      </div>
 
-    <footer class="footer-note">说明：本页是标志方案预览，正式官网的标志还没有替换。英文落款暂用 <b>NANTONG HONGKUANG</b> 和 <b>LIFTING THE WORLD WITH EASE</b>，与现在网站上的暂译保持一致；确认中文口号和英文写法后可以一起定稿。确认方案后，下一步会把主标志接入首屏，把小标志接入页头和 favicon，并补透明底、反白、单色等应用文件。</footer>
+      <div class="dir-foot">
+        <div class="palette" aria-label="方案 B 品牌色">
+          <span class="palette-label">Palette</span>
+          <span class="swatch"><i style="background:#171b1f"></i>墨黑 #171B1F</span>
+          <span class="swatch"><i style="background:#a62b20"></i>朱砂红 #A62B20</span>
+          <span class="swatch"><i style="background:#f3efe6"></i>骨白 #F3EFE6</span>
+        </div>
+        <div class="downloads">
+          <button class="button" type="button" data-download="b-lockup">下载组合 SVG</button>
+          <button class="button button-ghost" type="button" data-download="b-mark">下载图形 SVG</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 方案 C ============ -->
+    <section class="direction" id="c" data-scheme="c" data-variant="reverse" aria-labelledby="title-c">
+      <header class="dir-head">
+        <div class="dir-letter" aria-hidden="true">C</div>
+        <div class="dir-title">
+          <p class="eyebrow">方案三 <span>/</span> 字标即品牌</p>
+          <h2 id="title-c">字标</h2>
+          <p class="dir-lead">不放图形，只做字。“宏矿”用厚重的黑体立住，下面一行 HONGKUANG 逐字绘制；H 换成朱砂，给整套字标一个落点。</p>
+        </div>
+        <ul class="dir-tags"><li>最克制</li><li>国际化</li><li>适合英文站与文件抬头</li></ul>
+      </header>
+
+      <div class="stage" data-field="ink">
+        <div class="stage-head">
+          <span class="stage-label">上下组合 <i>/</i> Stacked wordmark</span>
+          <div class="variants" role="group" aria-label="方案 C 配色版本">
+            <button type="button" data-variant="main" aria-pressed="false">主色</button>
+            <button type="button" data-variant="mono" aria-pressed="false">单色</button>
+            <button type="button" data-variant="reverse" aria-pressed="true">反白</button>
+          </div>
+        </div>
+        <div class="logo-stage" data-big-logo="c"></div>
+        <p class="stage-foot"><span>当前版本：<b data-variant-name>反白</b></span><span>纯矢量 · 无渐变 · 无描边特效</span></p>
+      </div>
+
+      <div class="dir-body">
+        <div class="note">
+          <h3><span>01</span>设计说明</h3>
+          <p>这是最接近 Liebherr 与 Tadano 的做法：字标本身就是标志。中文“宏矿”用 Noto Sans SC Black 转成轮廓，字距略放；英文九个字母按统一高度与笔画宽度逐字绘制：O 是圆角方，G 留平切口，A 保持尖顶。首字母 H 换成朱砂，是整行唯一的彩色落点，其余全为墨黑。</p>
+          <dl class="facts">
+            <div><dt>中文</dt><dd>Noto Sans SC Black，转曲，字距 0.06 em</dd></div>
+            <div><dt>英文</dt><dd>HONGKUANG 逐字绘制，笔画 15.5，字高 100</dd></div>
+            <div><dt>颜色</dt><dd>墨黑为主体，H 用朱砂；单色版全部为墨黑</dd></div>
+            <div><dt>图形</dt><dd>从字标取出 H 做成方印，用于 favicon、头像与印章</dd></div>
+            <div><dt>用法</dt><dd>英文站、报价单、合同抬头、门头字</dd></div>
+          </dl>
+        </div>
+        <aside class="system" aria-label="方案 C 的小尺寸与页头应用">
+          <h3><span>02</span>缩小之后</h3>
+          <div class="mock" aria-hidden="true">
+            <div class="mock-brand"><span class="mock-mark" data-mark-logo="c"></span><span class="mock-name"><strong>宏矿</strong><small>智能起重机 · 制造与服务</small></span></div>
+            <div class="mock-nav"><span>产品中心</span><span>主营业务</span><span>联系我们</span></div>
+          </div>
+          <div class="sizes" aria-label="方案 C 图形标 48、28、16 像素显示效果">
+            <div class="size"><span class="size-icon sz-48" data-mark-logo="c"></span><span>48 px</span></div>
+            <div class="size"><span class="size-icon sz-28" data-mark-logo="c"></span><span>28 px</span></div>
+            <div class="size"><span class="size-icon sz-16" data-mark-logo="c"></span><span>16 px</span></div>
+          </div>
+          <p class="sys-note">主标志保持纯字标，不再另加图形；只有 favicon、头像这类需要方块图标的位置，才使用 H 的方印。方印本身就是从字标里长出来的，不是第二套符号。</p>
+        </aside>
+      </div>
+
+      <div class="dir-foot">
+        <div class="palette" aria-label="方案 C 品牌色">
+          <span class="palette-label">Palette</span>
+          <span class="swatch"><i style="background:#a62b20"></i>朱砂红 #A62B20</span>
+          <span class="swatch"><i style="background:#171b1f"></i>墨黑 #171B1F</span>
+          <span class="swatch"><i style="background:#f3efe6"></i>骨白 #F3EFE6</span>
+        </div>
+        <div class="downloads">
+          <button class="button" type="button" data-download="c-lockup">下载组合 SVG</button>
+          <button class="button button-ghost" type="button" data-download="c-mark">下载图形 SVG</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 结论 ============ -->
+    <section class="verdict" aria-labelledby="verdict-title">
+      <div class="verdict-main">
+        <p class="kicker">Conclusion <span>/</span> 建议</p>
+        <h2 id="verdict-title">建议先定 <em>A</em>，<br>要纯字标就选 <em>C</em>。</h2>
+        <p>A 的优势不在“更传统”，而在它同时解决三件事：中文名、行业属性、小尺寸识别。门头已经是红色，方印接过去不需要重新教育客户；缩到 24 px 仍是一枚清楚的印；同一图形可以原样做头像、工牌和徽章，不必再设计第二套。</p>
+        <p>如果近期重点是英文站、报价单和外贸资料，C 的纯字标更克制，也更容易排版；B 则适合深色界面、设备铭牌、工装与安全帽这类需要图形感的位置。三套共用同一组中文与英文字标，选定后仍可互相替换，不会另起一套系统。</p>
+      </div>
+
+      <ol class="rank" aria-label="三个方向的使用场景">
+        <li class="rank-row is-pick">
+          <span class="rank-letter" aria-hidden="true">A</span>
+          <div class="rank-copy"><strong>宏印<span>首选</span></strong><p>门头、画册、工牌、头像、官网中文版。横版组合已包含中英文字标。</p></div>
+          <span class="rank-fit">最强识别</span>
+        </li>
+        <li class="rank-row">
+          <span class="rank-letter" aria-hidden="true">B</span>
+          <div class="rank-copy"><strong>悬梁</strong><p>设备铭牌、安全帽、工装、深色界面；单色版适合丝印与打标。</p></div>
+          <span class="rank-fit">深色与铭牌</span>
+        </li>
+        <li class="rank-row">
+          <span class="rank-letter" aria-hidden="true">C</span>
+          <div class="rank-copy"><strong>字标</strong><p>英文站、报价单、合同抬头、门头字；没有图形的负担，放大缩小都干净。</p></div>
+          <span class="rank-fit">最容易排版</span>
+        </li>
+      </ol>
+
+      <div class="next">
+        <div>
+          <p class="kicker">Next steps</p>
+          <h3>选定之后</h3>
+        </div>
+        <ol>
+          <li><b>01</b>选定方向，或指定 A / C 的组合</li>
+          <li><b>02</b>替换官网页头、页脚、favicon、首屏与分享图</li>
+          <li><b>03</b>确认英文法定名称与口号写法，再同步英文页</li>
+          <li><b>04</b>补印刷、丝印、刺绣、单色的使用规范与 VI 文件</li>
+        </ol>
+      </div>
+    </section>
+
+    <footer class="foot">
+      <p>说明：本页是标志提案 V2，官网当前使用的标志与页面尚未替换，选定后再统一接入。英文暂以 HONGKUANG 作字标，未使用未确认的法定全称；“让世界轻松 / Lifting the world with ease”暂不写进标志，待英文写法确认后用于版式。中文“宏矿”转曲来自 Noto Sans SC Black（SIL OFL 1.1）；英文 HONGKUANG 与“宏”字印为本提案定制绘制。参考资料见上文各品牌官方链接。</p>
+    </footer>
   </div>
 </body>
 </html>
