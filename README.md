@@ -42,7 +42,7 @@ Cloudflare 已连接该 GitHub 仓库，推送到 `main` 分支后会自动重�
   - C「字标」：中文“宏矿”用 Noto Sans SC Black 转曲，下面是逐字绘制的 HONGKUANG 几何字标，首字母 H 用朱砂。
 - 统一品牌色：朱砂红 `#A62B20`、墨黑 `#171B1F`、骨白 `#F3EFE6`。
 - 每案含组合与图形标，可在页面切换主色 / 单色 / 反白（A 为朱砂 / 墨色 / 反白），并下载当前版本的独立 SVG；`logo-concepts/svg/` 另存 6 个默认版本（每案组合 + 图形标）；总览图为 `logo-concepts/overview.png`。
-- 标志 SVG 全部为路径，不依赖访客字体；页面大标题使用 Noto Sans SC 900 子集（`logo-concepts/fonts/hk-display-900.woff2`，SIL OFL 1.1），中文“宏矿”轮廓同源；英文 HONGKUANG 与“宏”字印为定制绘制。
+- 标志 SVG 全部为路径，不依赖访客字体；页面大标题使用 Noto Sans SC 900 子集（`logo-concepts/fonts/hk-display-900.woff2`，SIL OFL 1.1，许可与版权说明见 `logo-concepts/fonts/OFL.txt`），中文“宏矿”轮廓同源；英文 HONGKUANG 与“宏”字印为定制绘制。
 - 提案页新增对标说明，引用卫华、三一、徐工、Liebherr、Tadano 的官方资料，解释“一个符号、一套字、一层颜色”的取舍。
 - 当前只是提案，官网首页、页头与 favicon 均未替换；英文法定名称与口号未写进标志，待确认后再用于版式。
 
@@ -58,7 +58,7 @@ Cloudflare 已连接该 GitHub 仓库，推送到 `main` 分支后会自动重�
 - `styles.css`：响应式视觉样式
 - `script.js`：筛选、弹窗、导航和复制交互
 - `assets/`：本地图片与图标
-- `logo-concepts/`：V2 标志提案页、矢量标志构建脚本 `logos.js`、转曲字形 `glyphs.js`、展示字体子集 `fonts/`、6 个独立 SVG `svg/` 与总览图
+- `logo-concepts/`：V2 标志提案页、矢量标志构建脚本 `logos.js`、转曲字形 `glyphs.js`、展示字体子集与 OFL 许可 `fonts/`、6 个独立 SVG `svg/` 与总览图
 - `preview-desktop.png`：桌面端完整预览图
 - `preview-mobile.png`：手机端首屏预览图
 - `preview-desktop-en.png`：英文桌面端完整预览图
