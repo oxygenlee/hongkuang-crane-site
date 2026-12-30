@@ -1,6 +1,7 @@
 /*
- * 宏矿标志提案 V3 — 矢量标志构建器
- * 母题：左右对称双支腿行车 + 横梁“南通宏矿” + 中央吊钩吊起地球。
+ * 宏矿标志提案 V3.1 — 矢量标志构建器
+ * 母题：左右对称的 H 形双立柱行车 + 横梁“南通宏矿” + 中央吊钩吊起地球。
+ * 两根立柱上下延伸、横梁作 H 的中间横笔；不使用三角形或斜撑支架。
  * 纯色平涂，无渐变、无投影；提案阶段横梁文字使用系统中文字体栈，选定后再转曲。
  */
 (function (root) {
@@ -20,23 +21,23 @@
   const SCHEMES = ['a', 'b', 'c'];
 
   const NAMES = {
-    a: '宏矿红 · 对称门头',
-    b: '远洋蓝 · 对称工程图',
-    c: '黑钢金 · 对称重工徽章'
+    a: '宏矿红 · H 形门头',
+    b: '远洋蓝 · H 形工程图',
+    c: '黑钢金 · H 形重工徽章'
   };
 
   const TITLES = {
     a: {
-      full: '宏矿标志 V3 方案 A「宏矿红 · 对称门头」完整版：朱砂红底上，左右对称双支腿行车，横梁写着“南通宏矿”，中央吊钩吊起深蓝地球。',
-      mark: '宏矿标志 V3 方案 A 缩小版：朱砂红底上的骨白对称双支腿行车、中央吊点和深蓝地球。'
+      full: '宏矿标志 V3.1 方案 A「宏矿红 · H 形门头」完整版：朱砂红底上，左右立柱与横梁构成 H 形对称行车，横梁写着“南通宏矿”，中央吊钩吊起深蓝地球。',
+      mark: '宏矿标志 V3.1 方案 A 缩小版：朱砂红底上的骨白 H 形立柱行车、中央吊点和深蓝地球。'
     },
     b: {
-      full: '宏矿标志 V3 方案 B「远洋蓝 · 对称工程图」完整版：深海军蓝等宽线稿的对称双支腿行车，横梁写着“南通宏矿”，中央吊钩吊起亮蓝地球。',
-      mark: '宏矿标志 V3 方案 B 缩小版：深海军蓝线稿的对称双支腿行车、中央吊点和亮蓝地球。'
+      full: '宏矿标志 V3.1 方案 B「远洋蓝 · H 形工程图」完整版：深海军蓝等宽线稿的 H 形立柱行车，横梁写着“南通宏矿”，中央吊钩吊起亮蓝地球。',
+      mark: '宏矿标志 V3.1 方案 B 缩小版：深海军蓝线稿的 H 形立柱行车、中央吊点和亮蓝地球。'
     },
     c: {
-      full: '宏矿标志 V3 方案 C「黑钢金 · 对称重工徽章」完整版：墨黑底上，骨白块面对称双支腿行车，横梁写着“南通宏矿”，金色吊钩吊起骨白地球。',
-      mark: '宏矿标志 V3 方案 C 缩小版：墨黑底上的骨白对称双支腿行车、金色中央吊点和骨白地球。'
+      full: '宏矿标志 V3.1 方案 C「黑钢金 · H 形重工徽章」完整版：墨黑底上，骨白块面 H 形立柱行车，横梁写着“南通宏矿”，金色吊钩吊起骨白地球。',
+      mark: '宏矿标志 V3.1 方案 C 缩小版：墨黑底上的骨白 H 形立柱行车、金色中央吊点和骨白地球。'
     }
   };
 
@@ -81,7 +82,7 @@
   }
 
   function beamText(fill) {
-    return `<text x="320" y="159" text-anchor="middle" font-family="${TEXT_FONT}" font-size="52" font-weight="900" letter-spacing="6" fill="${fill}">南通宏矿</text>`;
+    return `<text x="320" y="169" text-anchor="middle" font-family="${TEXT_FONT}" font-size="52" font-weight="900" letter-spacing="6" fill="${fill}">南通宏矿</text>`;
   }
 
   function hookSet(color, startY, w) {
@@ -95,31 +96,27 @@
 
   function markHook(color, startY, w) {
     return `<g fill="none" stroke="${color}" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M64 ${startY} V58" stroke-width="${w.cable}"/>
-      <path d="M64 58 V62 C64 67 58 69 55 65 C53.5 62.5 55 60 57.5 59.5" stroke-width="${w.hook}"/>
-      <path d="M64 66 C57 68 51 73 48 79 M64 66 C71 68 77 73 80 79" stroke-width="${w.sling}"/>
-      <circle cx="64" cy="66" r="2.2" stroke-width="${w.ring}"/>
+      <path d="M64 ${startY} V67" stroke-width="${w.cable}"/>
+      <path d="M64 67 V69 C64 73 59 74.5 57 72.5 C55.5 70.5 56.5 68.5 59.5 68" stroke-width="${w.hook}"/>
+      <path d="M64 72.5 C58 75 53 80 50 85 M64 72.5 C70 75 75 80 78 85" stroke-width="${w.sling}"/>
+      <circle cx="64" cy="72.5" r="2.2" stroke-width="${w.ring}"/>
     </g>`;
   }
 
-  /* ---------- A 宏矿红 · 对称门头 ---------- */
+  /* ---------- A 宏矿红 · H 形门头 ---------- */
   function buildFullA(id) {
     return `${svgOpen('0 0 640 500', 'hk-full hk-full-a', id, TITLES.a.full)}
       <rect x="16" y="12" width="608" height="476" rx="28" fill="${C.red}"/>
       <g fill="${C.bone}">
-        <rect x="132" y="88" width="18" height="104" rx="4"/>
-        <rect x="490" y="88" width="18" height="104" rx="4"/>
-        <rect x="296" y="74" width="48" height="26" rx="5"/>
-        <rect x="64" y="426" width="192" height="20" rx="9"/>
-        <rect x="384" y="426" width="192" height="20" rx="9"/>
-        <rect x="150" y="100" width="340" height="80" rx="6"/>
-      </g>
-      <g fill="none" stroke="${C.bone}" stroke-linecap="butt" stroke-linejoin="miter">
-        <path d="M142 190 L88 432 M172 190 L232 432 M498 190 L552 432 M468 190 L408 432" stroke-width="16"/>
-        <path d="M114 320 H206 M526 320 H434" stroke-width="12"/>
+        <rect x="122" y="78" width="28" height="360" rx="4"/>
+        <rect x="490" y="78" width="28" height="360" rx="4"/>
+        <rect x="292" y="64" width="56" height="26" rx="5"/>
+        <rect x="72" y="428" width="128" height="20" rx="9"/>
+        <rect x="440" y="428" width="128" height="20" rx="9"/>
+        <rect x="150" y="112" width="340" height="76" rx="6"/>
       </g>
       ${beamText(C.red)}
-      ${hookSet(C.bone, 180, { cable: 4.5, hook: 7, sling: 6, ring: 4 })}
+      ${hookSet(C.bone, 188, { cable: 4.5, hook: 7, sling: 6, ring: 4 })}
       ${globe(320, 372, 70, { fill: C.deepBlue, land: C.bone, outline: 'none', outlineWidth: 0, grid: true, gridColor: C.bone, gridOpacity: 0.22, rotorClass: 'hk-rotor', clipId: `${id}-clip` })}
    </svg>`;
  }
@@ -128,36 +125,33 @@
     return `${svgOpen('0 0 128 128', 'hk-mark hk-mark-a', id, TITLES.a.mark)}
       <rect x="2" y="2" width="124" height="124" rx="28" fill="${C.red}"/>
       <g fill="${C.bone}">
-        <rect x="54" y="21" width="20" height="10" rx="2"/>
-        <rect x="18" y="30" width="92" height="24" rx="3"/>
-        <rect x="6" y="101" width="34" height="7" rx="3"/>
-        <rect x="88" y="101" width="34" height="7" rx="3"/>
+        <rect x="18" y="16" width="16" height="90" rx="3"/>
+        <rect x="94" y="16" width="16" height="90" rx="3"/>
+        <rect x="54" y="13" width="20" height="9" rx="2"/>
+        <rect x="8" y="101" width="36" height="7" rx="3.5"/>
+        <rect x="84" y="101" width="36" height="7" rx="3.5"/>
+        <rect x="18" y="38" width="92" height="22" rx="3"/>
       </g>
-      <g fill="none" stroke="${C.bone}" stroke-linecap="butt">
-        <path d="M24 54 L12 104 M40 54 L28 104 M104 54 L116 104 M88 54 L100 104" stroke-width="7"/>
-      </g>
-      ${markHook(C.bone, 54, { cable: 2.6, hook: 3.4, sling: 3.2, ring: 2 })}
-      ${globe(64, 86, 17, { fill: C.deepBlue, land: C.bone, outline: 'none', outlineWidth: 0, grid: true, gridColor: C.bone, gridOpacity: 0.22, rotorClass: '', clipId: `${id}-clip` })}
+      ${markHook(C.bone, 60, { cable: 2.6, hook: 3.4, sling: 3.2, ring: 2 })}
+      ${globe(64, 90, 15, { fill: C.deepBlue, land: C.bone, outline: 'none', outlineWidth: 0, grid: true, gridColor: C.bone, gridOpacity: 0.22, rotorClass: '', clipId: `${id}-clip` })}
     </svg>`;
   }
 
-  /* ---------- B 远洋蓝 · 对称工程图 ---------- */
+  /* ---------- B 远洋蓝 · H 形工程图 ---------- */
   function buildFullB(id) {
     return `${svgOpen('0 0 640 500', 'hk-full hk-full-b', id, TITLES.b.full)}
       <g fill="none" stroke="${C.navy}" stroke-linecap="butt" stroke-linejoin="miter">
-        <rect x="130" y="86" width="20" height="108" rx="3" stroke-width="8"/>
-        <rect x="490" y="86" width="20" height="108" rx="3" stroke-width="8"/>
-        <rect x="150" y="100" width="340" height="80" rx="2" stroke-width="8"/>
-        <path d="M140 194 L88 432 M176 194 L232 432 M500 194 L552 432 M464 194 L408 432" stroke-width="10"/>
-        <path d="M112 320 H206 M528 320 H434" stroke-width="6"/>
-        <rect x="292" y="74" width="56" height="26" rx="4" stroke-width="7"/>
+        <rect x="126" y="78" width="20" height="360" rx="3" stroke-width="8"/>
+        <rect x="494" y="78" width="20" height="360" rx="3" stroke-width="8"/>
+        <rect x="146" y="112" width="348" height="76" rx="2" stroke-width="8"/>
+        <rect x="292" y="64" width="56" height="26" rx="4" stroke-width="7"/>
       </g>
       <g fill="${C.navy}">
-        <rect x="66" y="428" width="190" height="10" rx="5"/>
-        <rect x="384" y="428" width="190" height="10" rx="5"/>
+        <rect x="68" y="430" width="136" height="10" rx="5"/>
+        <rect x="436" y="430" width="136" height="10" rx="5"/>
       </g>
       ${beamText(C.navy)}
-      ${hookSet(C.navy, 180, { cable: 3.5, hook: 6, sling: 5, ring: 3.5 })}
+      ${hookSet(C.navy, 188, { cable: 3.5, hook: 6, sling: 5, ring: 3.5 })}
       ${globe(320, 372, 70, { fill: C.ocean, land: C.bone, outline: C.navy, outlineWidth: 5, grid: true, gridColor: C.bone, gridOpacity: 0.28, rotorClass: 'hk-rotor', clipId: `${id}-clip` })}
     </svg>`;
   }
@@ -165,40 +159,37 @@
   function buildMarkB(id) {
     return `${svgOpen('0 0 128 128', 'hk-mark hk-mark-b', id, TITLES.b.mark)}
       <g fill="none" stroke="${C.navy}" stroke-linecap="butt" stroke-linejoin="miter">
-        <rect x="18" y="30" width="92" height="24" rx="2" stroke-width="6"/>
-        <rect x="54" y="20" width="20" height="10" rx="2" stroke-width="4.5"/>
-        <path d="M24 54 L12 104 M40 54 L28 104 M104 54 L116 104 M88 54 L100 104" stroke-width="7"/>
+        <rect x="18" y="16" width="16" height="90" rx="3" stroke-width="7"/>
+        <rect x="94" y="16" width="16" height="90" rx="3" stroke-width="7"/>
+        <rect x="18" y="38" width="92" height="22" rx="2" stroke-width="7"/>
+        <rect x="54" y="13" width="20" height="9" rx="2" stroke-width="4.5"/>
       </g>
       <g fill="${C.navy}">
-        <rect x="6" y="101" width="34" height="7" rx="3.5"/>
-        <rect x="88" y="101" width="34" height="7" rx="3.5"/>
+        <rect x="8" y="101" width="36" height="7" rx="3.5"/>
+        <rect x="84" y="101" width="36" height="7" rx="3.5"/>
       </g>
-      ${markHook(C.navy, 54, { cable: 2.4, hook: 3.2, sling: 3, ring: 2 })}
-      ${globe(64, 86, 17, { fill: C.ocean, land: C.bone, outline: C.navy, outlineWidth: 3.5, grid: true, gridColor: C.bone, gridOpacity: 0.3, rotorClass: '', clipId: `${id}-clip` })}
+      ${markHook(C.navy, 60, { cable: 2.4, hook: 3.2, sling: 3, ring: 2 })}
+      ${globe(64, 90, 15, { fill: C.ocean, land: C.bone, outline: C.navy, outlineWidth: 3.5, grid: true, gridColor: C.bone, gridOpacity: 0.3, rotorClass: '', clipId: `${id}-clip` })}
     </svg>`;
   }
 
-  /* ---------- C 黑钢金 · 对称重工徽章 ---------- */
+  /* ---------- C 黑钢金 · H 形重工徽章 ---------- */
   function buildFullC(id) {
     return `${svgOpen('0 0 640 500', 'hk-full hk-full-c', id, TITLES.c.full)}
       <rect x="16" y="12" width="608" height="476" rx="26" fill="${C.steel}"/>
       <g fill="${C.bone}">
-        <rect x="126" y="82" width="24" height="116" rx="4"/>
-        <rect x="490" y="82" width="24" height="116" rx="4"/>
-        <rect x="146" y="96" width="348" height="88" rx="4"/>
-        <rect x="62" y="430" width="196" height="22" rx="8"/>
-        <rect x="382" y="430" width="196" height="22" rx="8"/>
-      </g>
-      <g fill="none" stroke="${C.bone}" stroke-linecap="butt" stroke-linejoin="miter">
-        <path d="M140 198 L84 434 M178 198 L236 434 M500 198 L556 434 M462 198 L404 434" stroke-width="20"/>
-        <path d="M108 322 H212 M532 322 H428" stroke-width="14"/>
+        <rect x="122" y="74" width="28" height="362" rx="4"/>
+        <rect x="490" y="74" width="28" height="362" rx="4"/>
+        <rect x="150" y="108" width="340" height="80" rx="4"/>
+        <rect x="72" y="428" width="128" height="22" rx="8"/>
+        <rect x="440" y="428" width="128" height="22" rx="8"/>
       </g>
       ${beamText(C.steel)}
       <g fill="${C.gold}">
         <rect x="292" y="70" width="56" height="26" rx="4"/>
         <rect x="306" y="58" width="28" height="12" rx="3"/>
       </g>
-      ${hookSet(C.gold, 184, { cable: 5, hook: 8, sling: 6.5, ring: 4.5 })}
+      ${hookSet(C.gold, 188, { cable: 5, hook: 8, sling: 6.5, ring: 4.5 })}
       ${globe(320, 372, 70, { fill: C.bone, land: C.steel, outline: C.gold, outlineWidth: 4, grid: true, gridColor: C.gold, gridOpacity: 0.45, rotorClass: 'hk-rotor', clipId: `${id}-clip` })}
    </svg>`;
  }
@@ -207,18 +198,17 @@
     return `${svgOpen('0 0 128 128', 'hk-mark hk-mark-c', id, TITLES.c.mark)}
       <rect x="2" y="2" width="124" height="124" rx="26" fill="${C.steel}"/>
       <g fill="${C.bone}">
-        <rect x="18" y="30" width="92" height="26" rx="3"/>
-        <rect x="6" y="101" width="34" height="8" rx="3"/>
-        <rect x="88" y="101" width="34" height="8" rx="3"/>
-      </g>
-      <g fill="none" stroke="${C.bone}" stroke-linecap="butt">
-        <path d="M24 56 L12 104 M40 56 L28 104 M104 56 L116 104 M88 56 L100 104" stroke-width="9"/>
+        <rect x="18" y="16" width="16" height="90" rx="3"/>
+        <rect x="94" y="16" width="16" height="90" rx="3"/>
+        <rect x="18" y="38" width="92" height="22" rx="3"/>
+        <rect x="8" y="101" width="36" height="8" rx="3.5"/>
+        <rect x="84" y="101" width="36" height="8" rx="3.5"/>
       </g>
       <g fill="${C.gold}">
-        <rect x="54" y="20" width="20" height="10" rx="2"/>
+        <rect x="54" y="13" width="20" height="8" rx="2"/>
       </g>
-      ${markHook(C.gold, 56, { cable: 2.6, hook: 3.4, sling: 3.2, ring: 2 })}
-      ${globe(64, 86, 17, { fill: C.bone, land: C.steel, outline: C.gold, outlineWidth: 3, grid: true, gridColor: C.gold, gridOpacity: 0.45, rotorClass: '', clipId: `${id}-clip` })}
+      ${markHook(C.gold, 60, { cable: 2.6, hook: 3.4, sling: 3.2, ring: 2 })}
+      ${globe(64, 90, 15, { fill: C.bone, land: C.steel, outline: C.gold, outlineWidth: 3, grid: true, gridColor: C.gold, gridOpacity: 0.45, rotorClass: '', clipId: `${id}-clip` })}
     </svg>`;
   }
 

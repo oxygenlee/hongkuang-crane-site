@@ -1,24 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 500" class="hk-full hk-full-c" role="img" aria-labelledby="hk-c-5-title"><title id="hk-c-5-title">宏矿标志 V3 方案 C「黑钢金 · 对称重工徽章」完整版：墨黑底上，骨白块面对称双支腿行车，横梁写着“南通宏矿”，金色吊钩吊起骨白地球。</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 500" class="hk-full hk-full-c" role="img" aria-labelledby="hk-c-5-title"><title id="hk-c-5-title">宏矿标志 V3.1 方案 C「黑钢金 · H 形重工徽章」完整版：墨黑底上，骨白块面 H 形立柱行车，横梁写着“南通宏矿”，金色吊钩吊起骨白地球。</title>
       <rect x="16" y="12" width="608" height="476" rx="26" fill="#10171D"/>
       <g fill="#F3EFE6">
-        <rect x="126" y="82" width="24" height="116" rx="4"/>
-        <rect x="490" y="82" width="24" height="116" rx="4"/>
-        <rect x="146" y="96" width="348" height="88" rx="4"/>
-        <rect x="62" y="430" width="196" height="22" rx="8"/>
-        <rect x="382" y="430" width="196" height="22" rx="8"/>
+        <rect x="122" y="74" width="28" height="362" rx="4"/>
+        <rect x="490" y="74" width="28" height="362" rx="4"/>
+        <rect x="150" y="108" width="340" height="80" rx="4"/>
+        <rect x="72" y="428" width="128" height="22" rx="8"/>
+        <rect x="440" y="428" width="128" height="22" rx="8"/>
       </g>
-      <g fill="none" stroke="#F3EFE6" stroke-linecap="butt" stroke-linejoin="miter">
-        <path d="M140 198 L84 434 M178 198 L236 434 M500 198 L556 434 M462 198 L404 434" stroke-width="20"/>
-        <path d="M108 322 H212 M532 322 H428" stroke-width="14"/>
-      </g>
-      <text x="320" y="159" text-anchor="middle" font-family="Noto Sans SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, sans-serif" font-size="52" font-weight="900" letter-spacing="6" fill="#10171D">南通宏矿</text>
+      <text x="320" y="169" text-anchor="middle" font-family="Noto Sans SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, sans-serif" font-size="52" font-weight="900" letter-spacing="6" fill="#10171D">南通宏矿</text>
       <g fill="#C9A45C">
         <rect x="292" y="70" width="56" height="26" rx="4"/>
         <rect x="306" y="58" width="28" height="12" rx="3"/>
       </g>
       <g fill="none" stroke="#C9A45C" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M320 184 V250" stroke-width="5"/>
+      <path d="M320 188 V250" stroke-width="5"/>
       <path d="M320 250 V264 C320 278 306 286 294 278 C286 272 287 260 297 256" stroke-width="8"/>
       <path d="M320 282 C290 292 268 316 258 350 M320 282 C350 292 372 316 382 350" stroke-width="6.5"/>
       <circle cx="320" cy="282" r="5.5" stroke-width="4.5"/>

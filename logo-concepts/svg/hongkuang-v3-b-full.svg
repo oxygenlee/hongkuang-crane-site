@@ -1,20 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 500" class="hk-full hk-full-b" role="img" aria-labelledby="hk-b-3-title"><title id="hk-b-3-title">宏矿标志 V3 方案 B「远洋蓝 · 对称工程图」完整版：深海军蓝等宽线稿的对称双支腿行车，横梁写着“南通宏矿”，中央吊钩吊起亮蓝地球。</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 500" class="hk-full hk-full-b" role="img" aria-labelledby="hk-b-3-title"><title id="hk-b-3-title">宏矿标志 V3.1 方案 B「远洋蓝 · H 形工程图」完整版：深海军蓝等宽线稿的 H 形立柱行车，横梁写着“南通宏矿”，中央吊钩吊起亮蓝地球。</title>
       <g fill="none" stroke="#123A5C" stroke-linecap="butt" stroke-linejoin="miter">
-        <rect x="130" y="86" width="20" height="108" rx="3" stroke-width="8"/>
-        <rect x="490" y="86" width="20" height="108" rx="3" stroke-width="8"/>
-        <rect x="150" y="100" width="340" height="80" rx="2" stroke-width="8"/>
-        <path d="M140 194 L88 432 M176 194 L232 432 M500 194 L552 432 M464 194 L408 432" stroke-width="10"/>
-        <path d="M112 320 H206 M528 320 H434" stroke-width="6"/>
-        <rect x="292" y="74" width="56" height="26" rx="4" stroke-width="7"/>
+        <rect x="126" y="78" width="20" height="360" rx="3" stroke-width="8"/>
+        <rect x="494" y="78" width="20" height="360" rx="3" stroke-width="8"/>
+        <rect x="146" y="112" width="348" height="76" rx="2" stroke-width="8"/>
+        <rect x="292" y="64" width="56" height="26" rx="4" stroke-width="7"/>
       </g>
       <g fill="#123A5C">
-        <rect x="66" y="428" width="190" height="10" rx="5"/>
-        <rect x="384" y="428" width="190" height="10" rx="5"/>
+        <rect x="68" y="430" width="136" height="10" rx="5"/>
+        <rect x="436" y="430" width="136" height="10" rx="5"/>
       </g>
-      <text x="320" y="159" text-anchor="middle" font-family="Noto Sans SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, sans-serif" font-size="52" font-weight="900" letter-spacing="6" fill="#123A5C">南通宏矿</text>
+      <text x="320" y="169" text-anchor="middle" font-family="Noto Sans SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, sans-serif" font-size="52" font-weight="900" letter-spacing="6" fill="#123A5C">南通宏矿</text>
       <g fill="none" stroke="#123A5C" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M320 180 V250" stroke-width="3.5"/>
+      <path d="M320 188 V250" stroke-width="3.5"/>
       <path d="M320 250 V264 C320 278 306 286 294 278 C286 272 287 260 297 256" stroke-width="6"/>
       <path d="M320 282 C290 292 268 316 258 350 M320 282 C350 292 372 316 382 350" stroke-width="5"/>
       <circle cx="320" cy="282" r="5.5" stroke-width="3.5"/>
