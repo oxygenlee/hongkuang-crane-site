@@ -33,18 +33,18 @@ Cloudflare 已连接该 GitHub 仓库，推送到 `main` 分支后会自动重�
 - 原“案例展示”调整为“设备与现场展示”，避免把设备素材直接声明为自有项目业绩。
 - 产品筛选、产品详情弹窗、图片预览、移动导航、电话拨打和微信复制均可在前端操作。
 
-## 标志方案预览 V2（尚未替换正式标志）
+## 标志方案预览 V3（尚未替换正式标志）
 
 - 独立预览页：`logo-concepts/index.html`，在线地址：`https://oxygenlee.github.io/hongkuang-crane-site/logo-concepts/`
-- 2026-12-30 重做为 V2：放弃“行车 + 地球 + 渐变 + 动画”的插画式做法，改为纯色平涂、几何构造、全矢量转曲的三套方向。
-  - A「宏印」：朱砂方印，印面为重新绘制的“宏”字，宝盖（宀）是横梁、厶的收笔是吊钩；配中文“宏矿”与英文 HONGKUANG 横版组合。
-  - B「悬梁」：加宽的墨色 H，横笔作吊装梁，中间垂一枚朱砂吊钩；无印底，适合浅色和深色界面。
-  - C「字标」：中文“宏矿”用 Noto Sans SC Black 转曲，下面是逐字绘制的 HONGKUANG 几何字标，首字母 H 用朱砂。
-- 统一品牌色：朱砂红 `#A62B20`、墨黑 `#171B1F`、骨白 `#F3EFE6`。
-- 每案含组合与图形标，可在页面切换主色 / 单色 / 反白（A 为朱砂 / 墨色 / 反白），并下载当前版本的独立 SVG；`logo-concepts/svg/` 另存 6 个默认版本（每案组合 + 图形标）；总览图为 `logo-concepts/overview.png`。
-- 标志 SVG 全部为路径，不依赖访客字体；页面大标题使用 Noto Sans SC 900 子集（`logo-concepts/fonts/hk-display-900.woff2`，SIL OFL 1.1，许可与版权说明见 `logo-concepts/fonts/OFL.txt`），中文“宏矿”轮廓同源；英文 HONGKUANG 与“宏”字印为定制绘制。
-- 提案页新增对标说明，引用卫华、三一、徐工、Liebherr、Tadano 的官方资料，解释“一个符号、一套字、一层颜色”的取舍。
-- 当前只是提案，官网首页、页头与 favicon 均未替换；英文法定名称与口号未写进标志，待确认后再用于版式。
+- 2026-12-30 按客户原始理念重做为 V3：不再用 V2 的“宏印 / 悬梁 / 字标”，回到“左右对称双支腿行车 + 横梁‘南通宏矿’ + 中央吊钩吊起地球”的母题；每案含完整版（含横梁四字）与缩小版（省略文字与细碎板块，保留双支腿、横梁、中央吊点和地球）。
+  - A「宏矿红 · 对称门头」：朱砂红底、骨白行车、深蓝地球；粗实几何笔画，延续门头与本地客户熟悉感。
+  - B「远洋蓝 · 对称工程图」：开放式无外框，统一线宽的深海军蓝线稿，亮蓝地球，适合英文资料与浅色网页。
+  - C「黑钢金 · 对称重工徽章」：墨黑底、骨白主体、克制金色点缀；更厚的块面，适合设备铭牌、工装与深色展示。
+- 提案页三案完整版的地球慢速旋转（22 秒/圈，线性无缝循环），每案有暂停/继续按钮；尊重 `prefers-reduced-motion`（减少动态偏好下默认静止）。下载的 SVG、正式页头/页脚/favicon 均默认静态。
+- 每案可下载完整版与缩小版静态 SVG；`logo-concepts/svg/` 另存 6 个默认文件（`hongkuang-v3-{a,b,c}-{full,mark}.svg`）；总览图为 `logo-concepts/overview.png`。
+- 标志本体为纯色平涂，无渐变、无投影、无金属高光；横梁“南通宏矿”在提案阶段使用系统中文字体栈（Noto Sans SC / Microsoft YaHei / PingFang SC），最终选定方案在下一阶段转曲并补单色版、反白版与 favicon。
+- 本阶段只提交提案供用户选择，官网首页、页头、页脚与 favicon 均未替换；V2 的 A「宏印」官网接入改动已全部撤销，V1/V2 提案保留在 Git 历史中。
+- 提案页展示字体仍为 Noto Sans SC 900 子集（`logo-concepts/fonts/hk-display-900.woff2`，SIL OFL 1.1，许可与版权说明见 `logo-concepts/fonts/OFL.txt`）。
 
 ## 尚未接入
 
@@ -58,7 +58,7 @@ Cloudflare 已连接该 GitHub 仓库，推送到 `main` 分支后会自动重�
 - `styles.css`：响应式视觉样式
 - `script.js`：筛选、弹窗、导航和复制交互
 - `assets/`：本地图片与图标
-- `logo-concepts/`：V2 标志提案页、矢量标志构建脚本 `logos.js`、转曲字形 `glyphs.js`、展示字体子集与 OFL 许可 `fonts/`、6 个独立 SVG `svg/` 与总览图
+- `logo-concepts/`：V3 标志提案页、矢量标志构建脚本 `logos.js`、展示字体子集与 OFL 许可 `fonts/`、6 个独立 SVG `svg/` 与总览图
 - `preview-desktop.png`：桌面端完整预览图
 - `preview-mobile.png`：手机端首屏预览图
 - `preview-desktop-en.png`：英文桌面端完整预览图

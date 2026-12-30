@@ -1,4 +1,4 @@
-/* 宏矿标志提案 V2 — 版式：骨白纸面、墨黑细线、朱砂作唯一强调色 */
+/* 宏矿标志提案 V3 — 版式：骨白纸面、墨黑细线、朱砂作唯一强调色 */
 
 @font-face {
   font-family: "HK Display";
@@ -211,7 +211,7 @@ button:focus-visible {
   text-transform: uppercase;
 }
 
-.changes h2::after { content: "V1 → V2"; letter-spacing: 0.1em; }
+  .changes h2::after { content: "V2 → V3"; letter-spacing: 0.1em; }
 
 .changes ol {
   margin: 0;
@@ -471,6 +471,46 @@ button:focus-visible {
   line-height: 1.95;
 }
 
+/* 客户原始要求五项 */
+.brief-list {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 22px;
+  margin: clamp(30px, 4vw, 52px) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.brief-list li {
+  min-width: 0;
+  padding-top: 14px;
+  border-top: 1px solid var(--ink);
+}
+
+.brief-list span {
+  display: block;
+  color: var(--red);
+  font-family: var(--display);
+  font-size: 24px;
+  font-weight: 900;
+  line-height: 1.1;
+}
+
+.brief-list strong {
+  display: block;
+  margin-top: 10px;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.brief-list p {
+  margin: 6px 0 0;
+  color: var(--muted);
+  font-size: 12.5px;
+  line-height: 1.85;
+}
+
 /* ---------- 方案 ---------- */
 
 .direction { margin-top: clamp(80px, 10vw, 140px); }
@@ -575,12 +615,54 @@ button:focus-visible {
   background: var(--ink);
 }
 
+.stage[data-field="paper"] {
+  background: #f6f2e9;
+}
+
 .stage-head {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 14px;
+}
+
+.motion-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 14px;
+  border: 1px solid var(--f-line);
+  color: var(--f-ink);
+  font-size: 11.5px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  transition: background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease;
+}
+
+.motion-btn::before {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  background: currentColor;
+  content: "";
+}
+
+.motion-btn:hover {
+  border-color: var(--f-ink);
+  background: var(--f-ink);
+  color: var(--paper);
+}
+
+.stage[data-field="red"] .motion-btn:hover { color: var(--red); }
+.stage[data-field="ink"] .motion-btn:hover { color: var(--ink); }
+
+/* 地球旋转：只在提案页内联 SVG 上生效；下载文件不含动画。 */
+.hk-full .hk-rotor { transform: translateX(0); }
+.hk-full.is-spinning .hk-rotor { animation: hk-globe-spin 22s linear infinite; }
+@keyframes hk-globe-spin {
+  from { transform: translateX(0); }
+  to { transform: translateX(-140px); }
 }
 
 .stage-label {
@@ -640,13 +722,9 @@ button:focus-visible {
 
 .logo-stage svg {
   width: 100%;
-  max-width: 100%;
+  max-width: 620px;
   height: auto;
 }
-
-.logo-stage[data-big-logo="a"] svg { max-width: 690px; }
-.logo-stage[data-big-logo="b"] svg { max-width: 740px; }
-.logo-stage[data-big-logo="c"] svg { max-width: 420px; }
 
 .stage-foot {
   display: flex;
@@ -1146,6 +1224,8 @@ button:focus-visible {
     gap: 22px;
     align-items: start;
   }
+
+  .brief-list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
 @media (max-width: 760px) {
@@ -1220,6 +1300,22 @@ button:focus-visible {
   .thesis { font-size: 46px; }
   .thesis-note { font-size: 13.5px; }
 
+  .brief-list {
+    grid-template-columns: 1fr;
+    gap: 0;
+    margin-top: 28px;
+  }
+
+  .brief-list li {
+    padding: 14px 0;
+    border-top: 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .brief-list li:first-child { border-top: 1px solid var(--ink); }
+  .brief-list span { font-size: 20px; }
+  .brief-list strong { margin-top: 2px; }
+
   .dir-head {
     grid-template-columns: auto minmax(0, 1fr);
     gap: 14px 16px;
@@ -1258,8 +1354,6 @@ button:focus-visible {
     min-height: 0;
     padding: 26px 0 24px;
   }
-
-  .logo-stage[data-big-logo="c"] svg { max-width: 330px; }
 
   .note { padding: 26px 0 28px; }
   .note > p { font-size: 14px; }

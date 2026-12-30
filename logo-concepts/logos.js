@@ -1,242 +1,298 @@
 /*
- * 宏矿标志提案 V2 — 矢量标志构建器
- * 所有标志均为纯路径/几何图形，不依赖浏览者电脑上的字体。
- * 中文字形轮廓来自 Noto Sans SC Black（SIL OFL 1.1），见 glyphs.js。
+ * 宏矿标志提案 V3 — 矢量标志构建器
+ * 母题：左右对称双支腿行车 + 横梁“南通宏矿” + 中央吊钩吊起地球。
+ * 纯色平涂，无渐变、无投影；提案阶段横梁文字使用系统中文字体栈，选定后再转曲。
  */
 (function (root) {
   'use strict';
 
-  const GLYPHS = root.HK_GLYPHS || null;
-
   const C = {
     red: '#A62B20',
+    bone: '#F3EFE6',
     ink: '#171B1F',
-    bone: '#F3EFE6'
+    deepBlue: '#173A56',
+    navy: '#123A5C',
+    ocean: '#2C7FB0',
+    steel: '#10171D',
+    gold: '#C9A45C'
   };
 
-  const VARIANTS = ['main', 'mono', 'reverse'];
+  const SCHEMES = ['a', 'b', 'c'];
 
-  const SCHEME_NAMES = { a: '宏印', b: '悬梁', c: '字标' };
+  const NAMES = {
+    a: '宏矿红 · 对称门头',
+    b: '远洋蓝 · 对称工程图',
+    c: '黑钢金 · 对称重工徽章'
+  };
 
   const TITLES = {
     a: {
-      lockup: '宏矿标志方案 A「宏印」横版组合：“宏”字重绘为朱砂方印，右侧为中文“宏矿”与英文 HONGKUANG。',
-      mark: '宏矿方案 A 图形标：朱砂方印中的“宏”字，宝盖是横梁，厶的收笔是吊钩。'
+      full: '宏矿标志 V3 方案 A「宏矿红 · 对称门头」完整版：朱砂红底上，左右对称双支腿行车，横梁写着“南通宏矿”，中央吊钩吊起深蓝地球。',
+      mark: '宏矿标志 V3 方案 A 缩小版：朱砂红底上的骨白对称双支腿行车、中央吊点和深蓝地球。'
     },
     b: {
-      lockup: '宏矿标志方案 B「悬梁」横版组合：墨色加宽的 H 中间垂下一枚朱砂吊钩，右侧为中文“宏矿”与英文 HONGKUANG。',
-      mark: '宏矿方案 B 图形标：加宽的墨色 H 与朱砂吊钩。'
+      full: '宏矿标志 V3 方案 B「远洋蓝 · 对称工程图」完整版：深海军蓝等宽线稿的对称双支腿行车，横梁写着“南通宏矿”，中央吊钩吊起亮蓝地球。',
+      mark: '宏矿标志 V3 方案 B 缩小版：深海军蓝线稿的对称双支腿行车、中央吊点和亮蓝地球。'
     },
     c: {
-      lockup: '宏矿标志方案 C「字标」：上方为厚重黑体“宏矿”，下方为几何字标 HONGKUANG，首字母 H 用朱砂红。',
-      mark: '宏矿方案 C 图形标：朱砂方印中的 H，取自字标首字母。'
+      full: '宏矿标志 V3 方案 C「黑钢金 · 对称重工徽章」完整版：墨黑底上，骨白块面对称双支腿行车，横梁写着“南通宏矿”，金色吊钩吊起骨白地球。',
+      mark: '宏矿标志 V3 方案 C 缩小版：墨黑底上的骨白对称双支腿行车、金色中央吊点和骨白地球。'
     }
   };
 
+  const TEXT_FONT = 'Noto Sans SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, sans-serif';
+
+ /* 地球板块：一个 140×140 的横向重复单元，旋转时无缝循环。 */
+ const LAND = [
+    'M-60-28 L-52-42 L-36-48 L-22-44 L-10-48 L-2-40 L-10-32 L-20-30 L-18-22 L-28-14 L-38-20 L-48-16 L-56-22 Z',
+    'M-34-56 L-22-60 L-16-52 L-24-46 L-34-50 Z',
+    'M-28-4 L-14-8 L-6 2 L-10 16 L-16 30 L-22 46 L-30 38 L-28 24 L-34 12 Z',
+    'M4-44 L16-48 L28-42 L26-32 L16-28 L8-34 Z',
+    'M8-22 L22-26 L34-18 L38-4 L32 10 L28 26 L20 40 L12 46 L6 36 L10 22 L2 12 L6-2 L0-12 Z',
+    'M30-48 L48-52 L64-44 L66-32 L58-24 L48-22 L40-16 L32-22 L34-32 L26-38 Z',
+    'M44 2 L54 0 L58 8 L50 12 L42 8 Z',
+    'M58 14 L64 12 L66 18 L60 22 Z',
+    'M36 26 L48 22 L58 28 L56 40 L46 44 L36 38 Z'
+ ].map((d) => `<path d="${d}"/>`).join('');
+
   let uid = 0;
-
-  function palette(scheme, variant) {
-    const v = VARIANTS.indexOf(variant) >= 0 ? variant : 'main';
-    if (scheme === 'a') {
-      return {
-        field: v === 'reverse' ? 'red' : 'bone',
-        seal: v === 'reverse' ? C.bone : (v === 'mono' ? C.ink : C.red),
-        glyph: v === 'reverse' ? C.red : C.bone,
-        text: v === 'reverse' ? C.bone : C.ink
-      };
-    }
-    if (scheme === 'b') {
-      return {
-        field: v === 'reverse' ? 'ink' : 'bone',
-        stem: v === 'reverse' ? C.bone : C.ink,
-        hook: v === 'mono' ? C.ink : C.red,
-        text: v === 'reverse' ? C.bone : C.ink
-      };
-    }
-    return {
-      field: v === 'reverse' ? 'ink' : 'bone',
-      title: v === 'mono' ? C.ink : C.red,
-      rest: v === 'reverse' ? C.bone : C.ink,
-      tile: v === 'reverse' ? C.bone : (v === 'mono' ? C.ink : C.red),
-      tileGlyph: v === 'reverse' ? C.red : C.bone
-    };
-  }
-
-  /* ---------- 中文：转曲字形（仅“宏矿”两字） ---------- */
-  function zhBlock(text, size, tracking, fill, x, baselineY) {
-    if (!GLYPHS || !GLYPHS['900']) return '';
-    const font = GLYPHS['900'];
-    let cx = 0;
-    let paths = '';
-    for (const ch of text) {
-      const glyph = font.glyphs[ch];
-      if (!glyph) continue;
-      paths += `<path transform="translate(${cx} 0)" d="${glyph.d}"/>`;
-      cx += glyph.adv + tracking * 1000;
-    }
-    return `<g transform="translate(${x} ${baselineY}) scale(${size / 1000})" fill="${fill}">${paths}</g>`;
-  }
-
-  /* ---------- 英文：逐字绘制的几何无衬线 HONGKUANG ---------- */
-  const LETTERS = [
-    ['H', '<path d="M0 0 V100 M60 0 V100 M0 50 H60"/>', 0],
-    ['O', '<rect x="8" y="8" width="60" height="84" rx="30"/>', 88],
-    ['N', '<path d="M0 100 V0 L64 100 V0"/>', 188],
-    ['G', '<path d="M66 31 C62 15 50 7 37 7 C21 7 8 25 8 50 C8 75 21 93 37 93 C53 93 66 82 66 63 V52 H43"/>', 282],
-    ['K', '<path d="M0 0 V100 M62 0 L0 58 M20 45 L66 100"/>', 378],
-    ['U', '<path d="M0 0 V62 C0 80 12 92 32 92 C52 92 64 80 64 62 V0"/>', 470],
-    ['A', '<path d="M0 100 L35 0 L70 100 M12 63 H58"/>', 556],
-    ['N', '<path d="M0 100 V0 L64 100 V0"/>', 648],
-    ['G', '<path d="M66 31 C62 15 50 7 37 7 C21 7 8 25 8 50 C8 75 21 93 37 93 C53 93 66 82 66 63 V52 H43"/>', 742]
-  ];
-
-  function wordmark(firstColor, restColor) {
-    const content = LETTERS.map((letter, index) => {
-      const color = index === 0 ? firstColor : restColor;
-      return `<g transform="translate(${letter[2]} 0)" fill="none" stroke="${color}" stroke-width="15.5" stroke-linejoin="miter" stroke-linecap="butt">${letter[1]}</g>`;
-    }).join('');
-    return `<g transform="translate(8 8)">${content}</g>`;
-  }
-
-  /* ---------- A：朱砂方印里的“宏” ---------- */
-  function sealMarkup(squareFill, glyphColor) {
-    return `<rect width="100" height="100" fill="${squareFill}"/>
-    <g fill="none" stroke="${glyphColor}" stroke-width="9.4" stroke-linecap="butt" stroke-linejoin="miter">
-      <path d="M18 32 H82"/>
-      <path d="M18 32 V48"/>
-      <path d="M82 32 V48"/>
-      <path d="M50 42 L34 76 C31 83 33 86 40 86 H53 C62 86 67 81 67 73 V66"/>
-    </g>
-    <path d="M53.5 9 L59.5 11 L52 26 L46 24Z" fill="${glyphColor}"/>`;
-  }
-
-  /* ---------- B：加宽的 H + 吊钩 ---------- */
-  function wideH(stemColor, hookColor) {
-    return `<g fill="${stemColor}">
-      <rect x="10" y="8" width="16" height="84"/>
-      <rect x="94" y="8" width="16" height="84"/>
-      <rect x="26" y="42" width="68" height="16"/>
-    </g>
-    <path d="M60 58 V70 C60 82 54 87 47 87 C40 87 36 82 36 74 V66" fill="none" stroke="${hookColor}" stroke-width="12" stroke-linecap="butt"/>`;
-  }
-
-  /* ---------- C：字标首字母 H 的方印 ---------- */
-  function hTile(tileFill, glyphColor) {
-    return `<rect width="100" height="100" fill="${tileFill}"/>
-    <g transform="translate(28.4 14) scale(0.72)" fill="none" stroke="${glyphColor}" stroke-width="15.5" stroke-linecap="butt" stroke-linejoin="miter">
-      <path d="M0 0 V100 M60 0 V100 M0 50 H60"/>
-    </g>`;
-  }
 
   function svgOpen(viewBox, className, id, title) {
     return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${viewBox}"${className ? ` class="${className}"` : ''} role="img" aria-labelledby="${id}-title"><title id="${id}-title">${title}</title>`;
   }
 
-  function buildLockup(scheme, variant) {
-    const v = VARIANTS.indexOf(variant) >= 0 ? variant : 'main';
-    const p = palette(scheme, v);
-    const id = `hk-${scheme}-${v}-${++uid}`;
-    const title = TITLES[scheme].lockup;
+  function globe(cx, cy, r, o) {
+    const tile = (offset) => `<g transform="translate(${offset} 0)">${LAND}</g>`;
+    const grid = o.grid
+      ? `<g fill="none" stroke="${o.gridColor}" stroke-width="1.4" opacity="${o.gridOpacity}"><path d="M-66-42 Q0-28 66-42"/><path d="M-70-14 Q0 0 70-14"/><path d="M-66 42 Q0 56 66 42"/></g>`
+      : '';
+    const outline = o.outline && o.outline !== 'none'
+      ? `<circle r="70" fill="none" stroke="${o.outline}" stroke-width="${o.outlineWidth}"/>`
+      : '';
+    return `<g transform="translate(${cx} ${cy}) scale(${(r / 70).toFixed(4)})">
+      <defs><clipPath id="${o.clipId}"><circle r="70"/></clipPath></defs>
+      <circle r="70" fill="${o.fill}"/>
+      <g clip-path="url(#${o.clipId})">
+        <g${o.rotorClass ? ` class="${o.rotorClass}"` : ''} fill="${o.land}">${tile(-140)}${tile(0)}${tile(140)}</g>
+        ${grid}
+      </g>
+      ${outline}
+    </g>`;
+  }
 
-    if (scheme === 'a') {
-      return `${svgOpen('0 0 620 260', 'hk-lockup hk-lockup-a', id, title)}
-        <g transform="translate(26 47.7) scale(1.84)">${sealMarkup(p.seal, p.glyph)}</g>
-        ${zhBlock('宏矿', 150, 0.04, p.text, 246.25, 156)}
-        <g transform="translate(250 185.3) scale(0.40)">${wordmark(p.text, p.text)}</g>
-      </svg>`;
-    }
+  function beamText(fill) {
+    return `<text x="320" y="159" text-anchor="middle" font-family="${TEXT_FONT}" font-size="52" font-weight="900" letter-spacing="6" fill="${fill}">南通宏矿</text>`;
+  }
 
-    if (scheme === 'b') {
-      return `${svgOpen('0 0 660 260', 'hk-lockup hk-lockup-b', id, title)}
-        <g transform="translate(26 47.7) scale(1.84)">${wideH(p.stem, p.hook)}</g>
-        ${zhBlock('宏矿', 150, 0.04, p.text, 288.25, 156)}
-        <g transform="translate(292 185.3) scale(0.40)">${wordmark(p.text, p.text)}</g>
-      </svg>`;
-    }
+  function hookSet(color, startY, w) {
+    return `<g fill="none" stroke="${color}" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M320 ${startY} V250" stroke-width="${w.cable}"/>
+      <path d="M320 250 V264 C320 278 306 286 294 278 C286 272 287 260 297 256" stroke-width="${w.hook}"/>
+      <path d="M320 282 C290 292 268 316 258 350 M320 282 C350 292 372 316 382 350" stroke-width="${w.sling}"/>
+      <circle cx="320" cy="282" r="5.5" stroke-width="${w.ring}"/>
+    </g>`;
+  }
 
-    return `${svgOpen('0 0 520 360', 'hk-lockup hk-lockup-c', id, title)}
-      ${zhBlock('宏矿', 220, 0.06, p.rest, 34.17, 220.3)}
-      <g transform="translate(29.28 258.7) scale(0.56)">${wordmark(p.title, p.rest)}</g>
+  function markHook(color, startY, w) {
+    return `<g fill="none" stroke="${color}" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M64 ${startY} V58" stroke-width="${w.cable}"/>
+      <path d="M64 58 V62 C64 67 58 69 55 65 C53.5 62.5 55 60 57.5 59.5" stroke-width="${w.hook}"/>
+      <path d="M64 66 C57 68 51 73 48 79 M64 66 C71 68 77 73 80 79" stroke-width="${w.sling}"/>
+      <circle cx="64" cy="66" r="2.2" stroke-width="${w.ring}"/>
+    </g>`;
+  }
+
+  /* ---------- A 宏矿红 · 对称门头 ---------- */
+  function buildFullA(id) {
+    return `${svgOpen('0 0 640 500', 'hk-full hk-full-a', id, TITLES.a.full)}
+      <rect x="16" y="12" width="608" height="476" rx="28" fill="${C.red}"/>
+      <g fill="${C.bone}">
+        <rect x="132" y="88" width="18" height="104" rx="4"/>
+        <rect x="490" y="88" width="18" height="104" rx="4"/>
+        <rect x="296" y="74" width="48" height="26" rx="5"/>
+        <rect x="64" y="426" width="192" height="20" rx="9"/>
+        <rect x="384" y="426" width="192" height="20" rx="9"/>
+        <rect x="150" y="100" width="340" height="80" rx="6"/>
+      </g>
+      <g fill="none" stroke="${C.bone}" stroke-linecap="butt" stroke-linejoin="miter">
+        <path d="M142 190 L88 432 M172 190 L232 432 M498 190 L552 432 M468 190 L408 432" stroke-width="16"/>
+        <path d="M114 320 H206 M526 320 H434" stroke-width="12"/>
+      </g>
+      ${beamText(C.red)}
+      ${hookSet(C.bone, 180, { cable: 4.5, hook: 7, sling: 6, ring: 4 })}
+      ${globe(320, 372, 70, { fill: C.deepBlue, land: C.bone, outline: 'none', outlineWidth: 0, grid: true, gridColor: C.bone, gridOpacity: 0.22, rotorClass: 'hk-rotor', clipId: `${id}-clip` })}
+   </svg>`;
+ }
+
+ function buildMarkA(id) {
+    return `${svgOpen('0 0 128 128', 'hk-mark hk-mark-a', id, TITLES.a.mark)}
+      <rect x="2" y="2" width="124" height="124" rx="28" fill="${C.red}"/>
+      <g fill="${C.bone}">
+        <rect x="54" y="21" width="20" height="10" rx="2"/>
+        <rect x="18" y="30" width="92" height="24" rx="3"/>
+        <rect x="6" y="101" width="34" height="7" rx="3"/>
+        <rect x="88" y="101" width="34" height="7" rx="3"/>
+      </g>
+      <g fill="none" stroke="${C.bone}" stroke-linecap="butt">
+        <path d="M24 54 L12 104 M40 54 L28 104 M104 54 L116 104 M88 54 L100 104" stroke-width="7"/>
+      </g>
+      ${markHook(C.bone, 54, { cable: 2.6, hook: 3.4, sling: 3.2, ring: 2 })}
+      ${globe(64, 86, 17, { fill: C.deepBlue, land: C.bone, outline: 'none', outlineWidth: 0, grid: true, gridColor: C.bone, gridOpacity: 0.22, rotorClass: '', clipId: `${id}-clip` })}
     </svg>`;
   }
 
-  function buildMark(scheme, variant) {
-    const v = VARIANTS.indexOf(variant) >= 0 ? variant : 'main';
-    const p = palette(scheme, v);
-    const id = `hk-mark-${scheme}-${v}-${++uid}`;
-    const title = TITLES[scheme].mark;
-
-    if (scheme === 'a') {
-      return `${svgOpen('0 0 100 100', 'hk-mark hk-mark-a', id, title)}
-        ${sealMarkup(p.seal, p.glyph)}
-      </svg>`;
-    }
-
-    if (scheme === 'b') {
-      return `${svgOpen('0 0 128 128', 'hk-mark hk-mark-b', id, title)}
-        <g transform="translate(10 19) scale(0.9)">${wideH(p.stem, p.hook)}</g>
-      </svg>`;
-    }
-
-    return `${svgOpen('0 0 100 100', 'hk-mark hk-mark-c', id, title)}
-      ${hTile(p.tile, p.tileGlyph)}
+  /* ---------- B 远洋蓝 · 对称工程图 ---------- */
+  function buildFullB(id) {
+    return `${svgOpen('0 0 640 500', 'hk-full hk-full-b', id, TITLES.b.full)}
+      <g fill="none" stroke="${C.navy}" stroke-linecap="butt" stroke-linejoin="miter">
+        <rect x="130" y="86" width="20" height="108" rx="3" stroke-width="8"/>
+        <rect x="490" y="86" width="20" height="108" rx="3" stroke-width="8"/>
+        <rect x="150" y="100" width="340" height="80" rx="2" stroke-width="8"/>
+        <path d="M140 194 L88 432 M176 194 L232 432 M500 194 L552 432 M464 194 L408 432" stroke-width="10"/>
+        <path d="M112 320 H206 M528 320 H434" stroke-width="6"/>
+        <rect x="292" y="74" width="56" height="26" rx="4" stroke-width="7"/>
+      </g>
+      <g fill="${C.navy}">
+        <rect x="66" y="428" width="190" height="10" rx="5"/>
+        <rect x="384" y="428" width="190" height="10" rx="5"/>
+      </g>
+      ${beamText(C.navy)}
+      ${hookSet(C.navy, 180, { cable: 3.5, hook: 6, sling: 5, ring: 3.5 })}
+      ${globe(320, 372, 70, { fill: C.ocean, land: C.bone, outline: C.navy, outlineWidth: 5, grid: true, gridColor: C.bone, gridOpacity: 0.28, rotorClass: 'hk-rotor', clipId: `${id}-clip` })}
     </svg>`;
+  }
+
+  function buildMarkB(id) {
+    return `${svgOpen('0 0 128 128', 'hk-mark hk-mark-b', id, TITLES.b.mark)}
+      <g fill="none" stroke="${C.navy}" stroke-linecap="butt" stroke-linejoin="miter">
+        <rect x="18" y="30" width="92" height="24" rx="2" stroke-width="6"/>
+        <rect x="54" y="20" width="20" height="10" rx="2" stroke-width="4.5"/>
+        <path d="M24 54 L12 104 M40 54 L28 104 M104 54 L116 104 M88 54 L100 104" stroke-width="7"/>
+      </g>
+      <g fill="${C.navy}">
+        <rect x="6" y="101" width="34" height="7" rx="3.5"/>
+        <rect x="88" y="101" width="34" height="7" rx="3.5"/>
+      </g>
+      ${markHook(C.navy, 54, { cable: 2.4, hook: 3.2, sling: 3, ring: 2 })}
+      ${globe(64, 86, 17, { fill: C.ocean, land: C.bone, outline: C.navy, outlineWidth: 3.5, grid: true, gridColor: C.bone, gridOpacity: 0.3, rotorClass: '', clipId: `${id}-clip` })}
+    </svg>`;
+  }
+
+  /* ---------- C 黑钢金 · 对称重工徽章 ---------- */
+  function buildFullC(id) {
+    return `${svgOpen('0 0 640 500', 'hk-full hk-full-c', id, TITLES.c.full)}
+      <rect x="16" y="12" width="608" height="476" rx="26" fill="${C.steel}"/>
+      <g fill="${C.bone}">
+        <rect x="126" y="82" width="24" height="116" rx="4"/>
+        <rect x="490" y="82" width="24" height="116" rx="4"/>
+        <rect x="146" y="96" width="348" height="88" rx="4"/>
+        <rect x="62" y="430" width="196" height="22" rx="8"/>
+        <rect x="382" y="430" width="196" height="22" rx="8"/>
+      </g>
+      <g fill="none" stroke="${C.bone}" stroke-linecap="butt" stroke-linejoin="miter">
+        <path d="M140 198 L84 434 M178 198 L236 434 M500 198 L556 434 M462 198 L404 434" stroke-width="20"/>
+        <path d="M108 322 H212 M532 322 H428" stroke-width="14"/>
+      </g>
+      ${beamText(C.steel)}
+      <g fill="${C.gold}">
+        <rect x="292" y="70" width="56" height="26" rx="4"/>
+        <rect x="306" y="58" width="28" height="12" rx="3"/>
+      </g>
+      ${hookSet(C.gold, 184, { cable: 5, hook: 8, sling: 6.5, ring: 4.5 })}
+      ${globe(320, 372, 70, { fill: C.bone, land: C.steel, outline: C.gold, outlineWidth: 4, grid: true, gridColor: C.gold, gridOpacity: 0.45, rotorClass: 'hk-rotor', clipId: `${id}-clip` })}
+   </svg>`;
+ }
+
+ function buildMarkC(id) {
+    return `${svgOpen('0 0 128 128', 'hk-mark hk-mark-c', id, TITLES.c.mark)}
+      <rect x="2" y="2" width="124" height="124" rx="26" fill="${C.steel}"/>
+      <g fill="${C.bone}">
+        <rect x="18" y="30" width="92" height="26" rx="3"/>
+        <rect x="6" y="101" width="34" height="8" rx="3"/>
+        <rect x="88" y="101" width="34" height="8" rx="3"/>
+      </g>
+      <g fill="none" stroke="${C.bone}" stroke-linecap="butt">
+        <path d="M24 56 L12 104 M40 56 L28 104 M104 56 L116 104 M88 56 L100 104" stroke-width="9"/>
+      </g>
+      <g fill="${C.gold}">
+        <rect x="54" y="20" width="20" height="10" rx="2"/>
+      </g>
+      ${markHook(C.gold, 56, { cable: 2.6, hook: 3.4, sling: 3.2, ring: 2 })}
+      ${globe(64, 86, 17, { fill: C.bone, land: C.steel, outline: C.gold, outlineWidth: 3, grid: true, gridColor: C.gold, gridOpacity: 0.45, rotorClass: '', clipId: `${id}-clip` })}
+    </svg>`;
+  }
+
+  function buildFull(scheme) {
+    const s = SCHEMES.indexOf(scheme) >= 0 ? scheme : 'a';
+    const id = `hk-${s}-${++uid}`;
+    if (s === 'a') return buildFullA(id);
+    if (s === 'b') return buildFullB(id);
+    return buildFullC(id);
+  }
+
+  function buildMark(scheme) {
+    const s = SCHEMES.indexOf(scheme) >= 0 ? scheme : 'a';
+    const id = `hk-mark-${s}-${++uid}`;
+    if (s === 'a') return buildMarkA(id);
+    if (s === 'b') return buildMarkB(id);
+    return buildMarkC(id);
   }
 
   const api = {
     colors: C,
-    variants: VARIANTS,
-    names: SCHEME_NAMES,
-    palette: palette,
-    buildLockup: buildLockup,
+    schemes: SCHEMES,
+    names: NAMES,
+    buildFull: buildFull,
     buildMark: buildMark
   };
 
   root.HKLogo = api;
-
-  if (typeof module !== 'undefined' && module.exports) {
-    module.exports = api;
-  }
+  if (typeof module !== 'undefined' && module.exports) module.exports = api;
 
   /* ---------- 页面交互 ---------- */
   function initPage() {
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+
     document.querySelectorAll('[data-index-mark]').forEach((node) => {
-      node.innerHTML = buildMark(node.dataset.indexMark, 'main');
+      node.innerHTML = buildMark(node.dataset.indexMark);
     });
 
     document.querySelectorAll('[data-scheme]').forEach((section) => {
       const scheme = section.dataset.scheme;
-      const stage = section.querySelector('.stage');
-      const bigMount = section.querySelector('[data-big-logo]');
+      const fullMount = section.querySelector('[data-full-logo]');
       const markMounts = section.querySelectorAll('[data-mark-logo]');
-      const buttons = Array.from(section.querySelectorAll('[data-variant]'));
-      const state = { variant: section.dataset.variant || 'main' };
+      const motionButton = section.querySelector('[data-motion]');
+      const motionStatus = section.querySelector('[data-motion-status]');
+
+      if (fullMount) fullMount.innerHTML = buildFull(scheme);
+      markMounts.forEach((node) => { node.innerHTML = buildMark(scheme); });
+
+      const svg = fullMount ? fullMount.querySelector('svg') : null;
+      let spinning = !reduce.matches;
 
       const render = () => {
-        const p = palette(scheme, state.variant);
-        if (stage) stage.dataset.field = p.field;
-        if (bigMount) bigMount.innerHTML = buildLockup(scheme, state.variant);
-        markMounts.forEach((node) => { node.innerHTML = buildMark(scheme, 'main'); });
-        buttons.forEach((button) => {
-          button.setAttribute('aria-pressed', String(button.dataset.variant === state.variant));
-        });
-        const note = section.querySelector('[data-variant-name]');
-        if (note) {
-          const labels = scheme === 'a'
-            ? { main: '朱砂', mono: '墨色', reverse: '反白' }
-            : { main: '主色', mono: '单色', reverse: '反白' };
-          note.textContent = labels[state.variant] || '';
+        if (svg) svg.classList.toggle('is-spinning', spinning);
+        if (motionButton) {
+          motionButton.setAttribute('aria-pressed', String(!spinning));
+          motionButton.textContent = spinning ? '暂停旋转' : '继续旋转';
         }
+        if (motionStatus) motionStatus.textContent = spinning ? '旋转中' : '已暂停';
       };
 
-      buttons.forEach((button) => {
-        button.addEventListener('click', () => {
-          state.variant = button.dataset.variant;
+      if (motionButton) {
+        motionButton.addEventListener('click', () => {
+          spinning = !spinning;
           render();
         });
-      });
+      }
 
-      section._logoState = state;
+      if (typeof reduce.addEventListener === 'function') {
+        reduce.addEventListener('change', (event) => {
+          spinning = !event.matches;
+          render();
+        });
+      }
+
       render();
     });
 
@@ -244,15 +300,15 @@
       const trigger = event.target.closest('[data-download]');
       if (!trigger) return;
 
-      const [scheme, type] = trigger.dataset.download.split('-');
-      const section = trigger.closest('[data-scheme]');
-      const variant = section && section._logoState ? section._logoState.variant : 'main';
-      const source = type === 'lockup' ? buildLockup(scheme, variant) : buildMark(scheme, variant);
+      const parts = trigger.dataset.download.split('-');
+      const scheme = parts[0];
+      const type = parts[1];
+      const source = type === 'full' ? buildFull(scheme) : buildMark(scheme);
       const blob = new Blob([`<?xml version="1.0" encoding="UTF-8"?>\n${source}`], { type: 'image/svg+xml;charset=utf-8' });
       const url = URL.createObjectURL(blob);
       const link = document.createElement('a');
       link.href = url;
-      link.download = `hongkuang-logo-${scheme}-${type}-${variant}.svg`;
+      link.download = `hongkuang-v3-${scheme}-${type}.svg`;
       document.body.appendChild(link);
       link.click();
       link.remove();
@@ -260,7 +316,7 @@
     });
   }
 
-  if (typeof document !== 'undefined' && GLYPHS) {
+  if (typeof document !== 'undefined') {
     if (document.readyState === 'loading') {
       document.addEventListener('DOMContentLoaded', initPage);
     } else {

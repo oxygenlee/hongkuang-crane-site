@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 500" class="hk-full hk-full-c" role="img" aria-labelledby="hk-c-5-title"><title id="hk-c-5-title">宏矿标志 V3 方案 C「黑钢金 · 对称重工徽章」完整版：墨黑底上，骨白块面对称双支腿行车，横梁写着“南通宏矿”，金色吊钩吊起骨白地球。</title>
+      <rect x="16" y="12" width="608" height="476" rx="26" fill="#10171D"/>
+      <g fill="#F3EFE6">
+        <rect x="126" y="82" width="24" height="116" rx="4"/>
+        <rect x="490" y="82" width="24" height="116" rx="4"/>
+        <rect x="146" y="96" width="348" height="88" rx="4"/>
+        <rect x="62" y="430" width="196" height="22" rx="8"/>
+        <rect x="382" y="430" width="196" height="22" rx="8"/>
+      </g>
+      <g fill="none" stroke="#F3EFE6" stroke-linecap="butt" stroke-linejoin="miter">
+        <path d="M140 198 L84 434 M178 198 L236 434 M500 198 L556 434 M462 198 L404 434" stroke-width="20"/>
+        <path d="M108 322 H212 M532 322 H428" stroke-width="14"/>
+      </g>
+      <text x="320" y="159" text-anchor="middle" font-family="Noto Sans SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, sans-serif" font-size="52" font-weight="900" letter-spacing="6" fill="#10171D">南通宏矿</text>
+      <g fill="#C9A45C">
+        <rect x="292" y="70" width="56" height="26" rx="4"/>
+        <rect x="306" y="58" width="28" height="12" rx="3"/>
+      </g>
+      <g fill="none" stroke="#C9A45C" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M320 184 V250" stroke-width="5"/>
+      <path d="M320 250 V264 C320 278 306 286 294 278 C286 272 287 260 297 256" stroke-width="8"/>
+      <path d="M320 282 C290 292 268 316 258 350 M320 282 C350 292 372 316 382 350" stroke-width="6.5"/>
+      <circle cx="320" cy="282" r="5.5" stroke-width="4.5"/>
+    </g>
+      <g transform="translate(320 372) scale(1.0000)">
+      <defs><clipPath id="hk-c-5-clip"><circle r="70"/></clipPath></defs>
+      <circle r="70" fill="#F3EFE6"/>
+      <g clip-path="url(#hk-c-5-clip)">
+        <g class="hk-rotor" fill="#10171D"><g transform="translate(-140 0)"><path d="M-60-28 L-52-42 L-36-48 L-22-44 L-10-48 L-2-40 L-10-32 L-20-30 L-18-22 L-28-14 L-38-20 L-48-16 L-56-22 Z"/><path d="M-34-56 L-22-60 L-16-52 L-24-46 L-34-50 Z"/><path d="M-28-4 L-14-8 L-6 2 L-10 16 L-16 30 L-22 46 L-30 38 L-28 24 L-34 12 Z"/><path d="M4-44 L16-48 L28-42 L26-32 L16-28 L8-34 Z"/><path d="M8-22 L22-26 L34-18 L38-4 L32 10 L28 26 L20 40 L12 46 L6 36 L10 22 L2 12 L6-2 L0-12 Z"/><path d="M30-48 L48-52 L64-44 L66-32 L58-24 L48-22 L40-16 L32-22 L34-32 L26-38 Z"/><path d="M44 2 L54 0 L58 8 L50 12 L42 8 Z"/><path d="M58 14 L64 12 L66 18 L60 22 Z"/><path d="M36 26 L48 22 L58 28 L56 40 L46 44 L36 38 Z"/></g><g transform="translate(0 0)"><path d="M-60-28 L-52-42 L-36-48 L-22-44 L-10-48 L-2-40 L-10-32 L-20-30 L-18-22 L-28-14 L-38-20 L-48-16 L-56-22 Z"/><path d="M-34-56 L-22-60 L-16-52 L-24-46 L-34-50 Z"/><path d="M-28-4 L-14-8 L-6 2 L-10 16 L-16 30 L-22 46 L-30 38 L-28 24 L-34 12 Z"/><path d="M4-44 L16-48 L28-42 L26-32 L16-28 L8-34 Z"/><path d="M8-22 L22-26 L34-18 L38-4 L32 10 L28 26 L20 40 L12 46 L6 36 L10 22 L2 12 L6-2 L0-12 Z"/><path d="M30-48 L48-52 L64-44 L66-32 L58-24 L48-22 L40-16 L32-22 L34-32 L26-38 Z"/><path d="M44 2 L54 0 L58 8 L50 12 L42 8 Z"/><path d="M58 14 L64 12 L66 18 L60 22 Z"/><path d="M36 26 L48 22 L58 28 L56 40 L46 44 L36 38 Z"/></g><g transform="translate(140 0)"><path d="M-60-28 L-52-42 L-36-48 L-22-44 L-10-48 L-2-40 L-10-32 L-20-30 L-18-22 L-28-14 L-38-20 L-48-16 L-56-22 Z"/><path d="M-34-56 L-22-60 L-16-52 L-24-46 L-34-50 Z"/><path d="M-28-4 L-14-8 L-6 2 L-10 16 L-16 30 L-22 46 L-30 38 L-28 24 L-34 12 Z"/><path d="M4-44 L16-48 L28-42 L26-32 L16-28 L8-34 Z"/><path d="M8-22 L22-26 L34-18 L38-4 L32 10 L28 26 L20 40 L12 46 L6 36 L10 22 L2 12 L6-2 L0-12 Z"/><path d="M30-48 L48-52 L64-44 L66-32 L58-24 L48-22 L40-16 L32-22 L34-32 L26-38 Z"/><path d="M44 2 L54 0 L58 8 L50 12 L42 8 Z"/><path d="M58 14 L64 12 L66 18 L60 22 Z"/><path d="M36 26 L48 22 L58 28 L56 40 L46 44 L36 38 Z"/></g></g>
+        <g fill="none" stroke="#C9A45C" stroke-width="1.4" opacity="0.45"><path d="M-66-42 Q0-28 66-42"/><path d="M-70-14 Q0 0 70-14"/><path d="M-66 42 Q0 56 66 42"/></g>
+      </g>
+      <circle r="70" fill="none" stroke="#C9A45C" stroke-width="4"/>
+    </g>
+   </svg>
