@@ -1,5 +1,5 @@
 /*
- * 宏矿标志提案 V3.5 — 矢量标志构建器
+ * 宏矿标志提案 V3.6 — 矢量标志构建器
  * 母题：从真实门式/桥式起重机构架抽象出的 H 形行车——
  * 一体式切角立柱与端梁、端部收分的鱼腹箱梁、阶梯卷扬小车、无轮心的半圆轮靴、
  * 双股起升绳、切角滑轮吊钩组；横梁写“南通宏矿”，中央吊起地球。
@@ -32,24 +32,24 @@
 
   const TITLES = {
     a: {
-      full: '宏矿标志 V3.5 方案 A「宏矿红 · H 形门头」完整版：朱砂红底上，一体式切角 H 形立柱与端梁托住端部收分的鱼腹箱梁，阶梯卷扬小车以三道窄槽示意卷筒，端梁下是无轮心的半圆轮靴；双股钢丝绳经切角滑轮吊钩组与吊钩托起深蓝地球，横梁写着“南通宏矿”。',
-      mark: '宏矿标志 V3.5 方案 A 缩小版：朱砂红底上的骨白切角 H 形门架、阶梯小车、端部收分箱梁、半圆轮靴与双绳吊钩组，中央是深蓝地球。'
+      full: '宏矿标志 V3.6 方案 A「宏矿红 · H 形门头」完整版：朱砂红底上，一体式切角 H 形立柱与端梁托住端部收分的鱼腹箱梁，阶梯卷扬小车以三道窄槽示意卷筒，端梁下是无轮心的半圆轮靴；双股钢丝绳经切角滑轮吊钩组与吊钩托起深蓝地球，横梁写着“南通宏矿”。',
+      mark: '宏矿标志 V3.6 方案 A 缩小版：朱砂红底上的骨白切角 H 形门架、阶梯小车、端部收分箱梁、半圆轮靴与双绳吊钩组，中央是深蓝地球。'
     },
     b: {
-      full: '宏矿标志 V3.5 方案 B「远洋蓝 · H 形工程图」完整版：深海军蓝工程线稿以切角轮廓绘出一体式 H 形立柱与端梁、鱼腹箱梁、阶梯卷扬小车、半圆轮靴、双股起升绳、切角滑轮吊钩组与亮蓝地球，横梁写着“南通宏矿”。',
-      mark: '宏矿标志 V3.5 方案 B 缩小版：深海军蓝线稿的切角 H 形门架、阶梯小车、半圆轮靴、双绳吊钩组与亮蓝地球。'
+      full: '宏矿标志 V3.6 方案 B「远洋蓝 · H 形工程图」完整版：深海军蓝工程线稿以切角轮廓绘出一体式 H 形立柱与端梁、鱼腹箱梁、阶梯卷扬小车、半圆轮靴、双股起升绳、切角滑轮吊钩组与亮蓝地球，横梁写着“南通宏矿”。',
+      mark: '宏矿标志 V3.6 方案 B 缩小版：深海军蓝线稿的切角 H 形门架、阶梯小车、半圆轮靴、双绳吊钩组与亮蓝地球。'
     },
     c: {
-      full: '宏矿标志 V3.5 方案 C「黑钢金 · H 形重工徽章」完整版：墨黑底上，骨白一体式切角 H 形立柱与端梁、收分箱梁和半圆轮靴托起金色阶梯卷扬小车，金色双股绳经切角滑轮吊钩组扣起骨白地球，横梁写着“南通宏矿”。',
-      mark: '宏矿标志 V3.5 方案 C 缩小版：墨黑底上的骨白切角 H 形门架、半圆轮靴与地球，金色阶梯小车、双绳与吊钩组。'
+      full: '宏矿标志 V3.6 方案 C「黑钢金 · H 形重工徽章」完整版：墨黑底上，骨白一体式切角 H 形立柱与端梁、收分箱梁和半圆轮靴托起金色阶梯卷扬小车，金色双股绳经切角滑轮吊钩组扣起骨白地球，横梁写着“南通宏矿”。',
+      mark: '宏矿标志 V3.6 方案 C 缩小版：墨黑底上的骨白切角 H 形门架、半圆轮靴与地球，金色阶梯小车、双绳与吊钩组。'
     },
     d: {
-      full: '宏矿标志 V3.5 方案 D「朱砂红 · 纸上线稿」完整版：骨白纸面上以朱砂红 45° 切角描线绘出一体式 H 形立柱端梁、鱼腹收分箱梁、阶梯卷扬小车、无轮心半圆轮靴、双股起升绳、切角滑轮吊钩组与吊钩，中央是深蓝地球，横梁红线写着“南通宏矿”。',
-      mark: '宏矿标志 V3.5 方案 D 缩小版：纸面朱砂红线稿的切角 H 形门架、阶梯小车、半圆轮靴、双绳吊钩组与深蓝地球。'
+      full: '宏矿标志 V3.6 方案 D「朱砂红 · 纸上线稿」完整版：骨白纸面上以朱砂红 45° 切角描线绘出一体式 H 形立柱端梁、鱼腹收分箱梁、阶梯卷扬小车、无轮心半圆轮靴、双股起升绳、切角滑轮吊钩组与吊钩，中央是深蓝地球，横梁红线写着“南通宏矿”。',
+      mark: '宏矿标志 V3.6 方案 D 缩小版：纸面朱砂红线稿的切角 H 形门架、阶梯小车、半圆轮靴、双绳吊钩组与深蓝地球。'
     },
     e: {
-      full: '宏矿标志 V3.5 方案 E「朱砂红 · 红底骨线」完整版：朱砂红圆角底上以骨白 45° 切角线刻出一体式 H 形立柱端梁、鱼腹收分箱梁、阶梯卷扬小车、无轮心半圆轮靴、双股起升绳与切角滑轮吊钩组，深蓝地球配骨白轮廓，横梁骨白写着“南通宏矿”。',
-      mark: '宏矿标志 V3.5 方案 E 缩小版：朱砂红底上的骨白线刻切角 H 形门架、阶梯小车、半圆轮靴、双绳吊钩组与深蓝地球。'
+      full: '宏矿标志 V3.6 方案 E「朱砂红 · 红底骨线」完整版：朱砂红圆角底上以骨白 45° 切角线刻出一体式 H 形立柱端梁、鱼腹收分箱梁、阶梯卷扬小车、无轮心半圆轮靴、双股起升绳与切角滑轮吊钩组，深蓝地球配骨白轮廓，横梁骨白写着“南通宏矿”。',
+      mark: '宏矿标志 V3.6 方案 E 缩小版：朱砂红底上的骨白线刻切角 H 形门架、阶梯小车、半圆轮靴、双绳吊钩组与深蓝地球。'
     }
   };
 
@@ -105,16 +105,12 @@
   const GIRDER_FULL = 'M157 118 H483 L491 126 V192 C440 206 394 219 320 219 C246 219 200 206 149 192 V126 L157 118 Z';
   const GROOVE_TOP_FULL = 'M160 129 H480';
   const GROOVE_BOTTOM_FULL = 'M160 184 C210 197 260 205 320 205 C380 205 430 197 480 184';
-  const SIDE_FULL = 'M107 84 H157 L163 90 V108 H149 V400 H202 V426 H72 L62 416 V408 L72 400 H115 V108 H101 V90 Z';
+  const SIDE_FULL = 'M107 94 H157 L163 100 V118 H149 V400 H202 V426 H72 L62 416 V408 L72 400 H115 V118 H101 V100 Z';
   const WHEELS_FULL = 'M91 432 A15 15 0 0 0 121 432 Z M143 432 A15 15 0 0 0 173 432 Z';
   const TROLLEY_FULL = 'M276 118 V112 L286 106 H300 V90 L308 80 H332 L340 90 V106 H354 L364 112 V118 Z';
   const SLOTS_FULL = 'M311 93 V103 M320 93 V103 M329 93 V103';
   const BLOCK_FULL = 'M300 262 H340 V282 L329 296 H311 L300 282 Z';
   const MIRROR_FULL = 'translate(640 0) scale(-1 1)';
-  /* 实心版的留白分隔线：梁顶、梁端与柱脚用背景色切开，避免构件边界糊成一块。 */
-  const KEY_TOP_FULL = 'M149 118 H491';
-  const KEY_ENDS_FULL = 'M149 118 V192 M491 118 V192';
-  const KEY_FEET_FULL = 'M115 400 H149 M491 400 H525';
 
   const GIRDER_MARK = 'M37 37 H91 L94 40 V56 L91 59 H37 L34 56 V40 Z';
   const GROOVE_MARK = 'M40 41 H88 M40 55 H88';
@@ -124,9 +120,6 @@
   const SLOTS_MARK = 'M61 22 V28 M64 22 V28 M67 22 V28';
   const BLOCK_MARK = 'M54 65 H74 V70 L69.5 75 H58.5 L54 70 Z';
   const MIRROR_MARK = 'translate(128 0) scale(-1 1)';
-  const KEY_TOP_MARK = 'M34 37.6 H94';
-  const KEY_ENDS_MARK = 'M34 37.6 V59 M94 37.6 V59';
-  const KEY_FEET_MARK = 'M18 94 H34 M94 94 H110';
 
   /* 双股起升绳 → 切角滑轮吊钩组 → 吊钩与吊索；抽象自门式行车起升机构。 */
   function fullLifting(o) {
@@ -165,9 +158,6 @@
         <path d="${GROOVE_TOP_FULL}" stroke-width="3"/>
         <path d="${GROOVE_BOTTOM_FULL}" stroke-width="3"/>
         <path d="${SLOTS_FULL}" stroke-width="3.2"/>
-        <path d="${KEY_TOP_FULL}" stroke-width="4"/>
-        <path d="${KEY_ENDS_FULL}" stroke-width="4"/>
-        <path d="${KEY_FEET_FULL}" stroke-width="4"/>
       </g>
       ${beamText(C.red)}
       ${globe(320, 386, 62, { fill: C.deepBlue, land: C.bone, outline: 'none', outlineWidth: 0, grid: true, gridColor: C.bone, gridOpacity: 0.22, rotorClass: 'hk-rotor', clipId: `${id}-clip` })}
@@ -189,9 +179,6 @@
       <g fill="none" stroke="${C.red}" stroke-linecap="butt">
         <path d="${GROOVE_MARK}" stroke-width="1.7"/>
         <path d="${SLOTS_MARK}" stroke-width="1.5"/>
-        <path d="${KEY_TOP_MARK}" stroke-width="1.7"/>
-        <path d="${KEY_ENDS_MARK}" stroke-width="1.7"/>
-        <path d="${KEY_FEET_MARK}" stroke-width="1.7"/>
       </g>
       ${globe(64, 94, 13, { fill: C.deepBlue, land: C.bone, outline: 'none', outlineWidth: 0, grid: true, gridColor: C.bone, gridOpacity: 0.22, rotorClass: '', clipId: `${id}-clip` })}
       ${markLifting({ ink: C.bone, blockFill: C.bone, cable: 2.2, hook: 3.2, sling: 2.7 })}
@@ -293,9 +280,6 @@
         <path d="${GROOVE_TOP_FULL}" stroke-width="3"/>
         <path d="${GROOVE_BOTTOM_FULL}" stroke-width="3"/>
         <path d="${SLOTS_FULL}" stroke-width="3.2"/>
-        <path d="${KEY_TOP_FULL}" stroke-width="4"/>
-        <path d="${KEY_ENDS_FULL}" stroke-width="4"/>
-        <path d="${KEY_FEET_FULL}" stroke-width="4"/>
       </g>
       ${beamText(C.steel)}
       ${globe(320, 386, 62, { fill: C.bone, land: C.steel, outline: C.gold, outlineWidth: 4, grid: true, gridColor: C.gold, gridOpacity: 0.45, rotorClass: 'hk-rotor', clipId: `${id}-clip` })}
@@ -317,9 +301,6 @@
       <g fill="none" stroke="${C.steel}" stroke-linecap="butt">
         <path d="${GROOVE_MARK}" stroke-width="1.7"/>
         <path d="${SLOTS_MARK}" stroke-width="1.5"/>
-        <path d="${KEY_TOP_MARK}" stroke-width="1.7"/>
-        <path d="${KEY_ENDS_MARK}" stroke-width="1.7"/>
-        <path d="${KEY_FEET_MARK}" stroke-width="1.7"/>
       </g>
       ${globe(64, 94, 13, { fill: C.bone, land: C.steel, outline: C.gold, outlineWidth: 3, grid: true, gridColor: C.gold, gridOpacity: 0.45, rotorClass: '', clipId: `${id}-clip` })}
       ${markLifting({ ink: C.gold, blockFill: C.gold, hole: C.steel, cable: 2.3, hook: 3.2, sling: 2.7 })}
