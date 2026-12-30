@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" class="hk-mark hk-mark-a" role="img" aria-labelledby="hk-mark-a-2-title"><title id="hk-mark-a-2-title">宏矿标志 V3.7 方案 A 缩小版：朱砂红底上的骨白切角 H 形门架、阶梯小车、端部收分箱梁、半圆轮靴与双绳吊钩组，中央是深蓝地球。</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" class="hk-mark hk-mark-a" role="img" aria-labelledby="hk-mark-a-2-title"><title id="hk-mark-a-2-title">宏矿标志 V3.8 方案 A 缩小版：朱砂红底上的骨白切角 H 形门架、阶梯小车、端部收分箱梁、半圆轮靴与双绳吊钩组，中央是深蓝地球。</title>
       <rect x="2" y="2" width="124" height="124" rx="28" fill="#A62B20"/>
       <g fill="#F3EFE6">
         <path d="M15 14 H37 L39 16 V20 H34 V94 H44 V102 H8 L6 100 V96 L8 94 H18 V20 H13 V16 Z"/>
         <g transform="translate(128 0) scale(-1 1)"><path d="M15 14 H37 L39 16 V20 H34 V94 H44 V102 H8 L6 100 V96 L8 94 H18 V20 H13 V16 Z"/></g>
         <path d="M10 104 A6 6 0 0 0 22 104 Z M30 104 A6 6 0 0 0 42 104 Z"/>
         <g transform="translate(128 0) scale(-1 1)"><path d="M10 104 A6 6 0 0 0 22 104 Z M30 104 A6 6 0 0 0 42 104 Z"/></g>
-        <path d="M37 37 H91 L94 40 V56 L91 59 H37 L34 56 V40 Z"/>
+        <path d="M37 37 H91 L94 40 V56 L91 59 H37 L34 56 V40 Z M32 41 H37 V55 H32 Z M91 41 H96 V55 H91 Z"/>
         <path d="M48 38 V33 L52 29 H58 V22 L61 19 H67 L70 22 V29 H76 L80 33 V38 Z"/>
       </g>
       <g fill="none" stroke="#A62B20" stroke-linecap="butt">

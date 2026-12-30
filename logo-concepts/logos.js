@@ -1,5 +1,5 @@
 /*
- * 宏矿标志提案 V3.7 — 矢量标志构建器
+ * 宏矿标志提案 V3.8 — 矢量标志构建器
  * 母题：从真实门式/桥式起重机构架抽象出的 H 形行车——
  * 一体式切角立柱与端梁、端部收分的鱼腹箱梁、阶梯卷扬小车、无轮心的半圆轮靴、
  * 双股起升绳、切角滑轮吊钩组；横梁写“南通宏矿”，中央吊起地球。
@@ -32,24 +32,24 @@
 
   const TITLES = {
     a: {
-      full: '宏矿标志 V3.7 方案 A「宏矿红 · H 形门头」完整版：朱砂红底上，一体式切角 H 形立柱与端梁托住端部收分的鱼腹箱梁，阶梯卷扬小车以三道窄槽示意卷筒，端梁下是无轮心的半圆轮靴；双股钢丝绳经切角滑轮吊钩组与吊钩托起深蓝地球，横梁写着“南通宏矿”。',
-      mark: '宏矿标志 V3.7 方案 A 缩小版：朱砂红底上的骨白切角 H 形门架、阶梯小车、端部收分箱梁、半圆轮靴与双绳吊钩组，中央是深蓝地球。'
+      full: '宏矿标志 V3.8 方案 A「宏矿红 · H 形门头」完整版：朱砂红底上，一体式切角 H 形立柱与端梁托住端部收分的鱼腹箱梁，阶梯卷扬小车以三道窄槽示意卷筒，端梁下是无轮心的半圆轮靴；双股钢丝绳经切角滑轮吊钩组与吊钩托起深蓝地球，横梁写着“南通宏矿”。',
+      mark: '宏矿标志 V3.8 方案 A 缩小版：朱砂红底上的骨白切角 H 形门架、阶梯小车、端部收分箱梁、半圆轮靴与双绳吊钩组，中央是深蓝地球。'
     },
     b: {
-      full: '宏矿标志 V3.7 方案 B「远洋蓝 · H 形工程图」完整版：深海军蓝工程线稿以切角轮廓绘出一体式 H 形立柱与端梁、鱼腹箱梁、阶梯卷扬小车、半圆轮靴、双股起升绳、切角滑轮吊钩组与亮蓝地球，横梁写着“南通宏矿”。',
-      mark: '宏矿标志 V3.7 方案 B 缩小版：深海军蓝线稿的切角 H 形门架、阶梯小车、半圆轮靴、双绳吊钩组与亮蓝地球。'
+      full: '宏矿标志 V3.8 方案 B「远洋蓝 · H 形工程图」完整版：深海军蓝工程线稿以切角轮廓绘出一体式 H 形立柱与端梁、鱼腹箱梁、阶梯卷扬小车、半圆轮靴、双股起升绳、切角滑轮吊钩组与亮蓝地球，横梁写着“南通宏矿”。',
+      mark: '宏矿标志 V3.8 方案 B 缩小版：深海军蓝线稿的切角 H 形门架、阶梯小车、半圆轮靴、双绳吊钩组与亮蓝地球。'
     },
     c: {
-      full: '宏矿标志 V3.7 方案 C「黑钢金 · H 形重工徽章」完整版：墨黑底上，骨白一体式切角 H 形立柱与端梁、收分箱梁和半圆轮靴托起金色阶梯卷扬小车，金色双股绳经切角滑轮吊钩组扣起骨白地球，横梁写着“南通宏矿”。',
-      mark: '宏矿标志 V3.7 方案 C 缩小版：墨黑底上的骨白切角 H 形门架、半圆轮靴与地球，金色阶梯小车、双绳与吊钩组。'
+      full: '宏矿标志 V3.8 方案 C「黑钢金 · H 形重工徽章」完整版：墨黑底上，骨白一体式切角 H 形立柱与端梁、收分箱梁和半圆轮靴托起金色阶梯卷扬小车，金色双股绳经切角滑轮吊钩组扣起骨白地球，横梁写着“南通宏矿”。',
+      mark: '宏矿标志 V3.8 方案 C 缩小版：墨黑底上的骨白切角 H 形门架、半圆轮靴与地球，金色阶梯小车、双绳与吊钩组。'
     },
     d: {
-      full: '宏矿标志 V3.7 方案 D「朱砂红 · 纸上线稿」完整版：骨白纸面上以朱砂红 45° 切角描线绘出一体式 H 形立柱端梁、鱼腹收分箱梁、阶梯卷扬小车、无轮心半圆轮靴、双股起升绳、切角滑轮吊钩组与吊钩，中央是深蓝地球，横梁红线写着“南通宏矿”。',
-      mark: '宏矿标志 V3.7 方案 D 缩小版：纸面朱砂红线稿的切角 H 形门架、阶梯小车、半圆轮靴、双绳吊钩组与深蓝地球。'
+      full: '宏矿标志 V3.8 方案 D「朱砂红 · 纸上线稿」完整版：骨白纸面上以朱砂红 45° 切角描线绘出一体式 H 形立柱端梁、鱼腹收分箱梁、阶梯卷扬小车、无轮心半圆轮靴、双股起升绳、切角滑轮吊钩组与吊钩，中央是深蓝地球，横梁红线写着“南通宏矿”。',
+      mark: '宏矿标志 V3.8 方案 D 缩小版：纸面朱砂红线稿的切角 H 形门架、阶梯小车、半圆轮靴、双绳吊钩组与深蓝地球。'
     },
     e: {
-      full: '宏矿标志 V3.7 方案 E「朱砂红 · 红底骨线」完整版：朱砂红圆角底上以骨白 45° 切角线刻出一体式 H 形立柱端梁、鱼腹收分箱梁、阶梯卷扬小车、无轮心半圆轮靴、双股起升绳与切角滑轮吊钩组，深蓝地球配骨白轮廓，横梁骨白写着“南通宏矿”。',
-      mark: '宏矿标志 V3.7 方案 E 缩小版：朱砂红底上的骨白线刻切角 H 形门架、阶梯小车、半圆轮靴、双绳吊钩组与深蓝地球。'
+      full: '宏矿标志 V3.8 方案 E「朱砂红 · 红底骨线」完整版：朱砂红圆角底上以骨白 45° 切角线刻出一体式 H 形立柱端梁、鱼腹收分箱梁、阶梯卷扬小车、无轮心半圆轮靴、双股起升绳与切角滑轮吊钩组，深蓝地球配骨白轮廓，横梁骨白写着“南通宏矿”。',
+      mark: '宏矿标志 V3.8 方案 E 缩小版：朱砂红底上的骨白线刻切角 H 形门架、阶梯小车、半圆轮靴、双绳吊钩组与深蓝地球。'
     }
   };
 
@@ -103,17 +103,22 @@
    * 走行轮只留下半圆轮靴，不再画圆点轮心；小车为阶梯式卷扬箱体，窄槽代替肋条圆点。
    */
   const GIRDER_FULL = 'M157 128 H483 L491 136 V202 C440 216 394 229 320 229 C246 229 200 216 149 202 V136 L157 128 Z';
+  /* 实心版专用：梁端向立柱内伸入并叠合，消除两个同色形状贴边时的抗锯齿 1px 细缝。 */
+  const GIRDER_SOLID_FULL = `${GIRDER_FULL} M146 137 H153 V201 H146 Z M487 137 H494 V201 H487 Z`;
   const GROOVE_TOP_FULL = 'M160 139 H480';
   const GROOVE_BOTTOM_FULL = 'M160 194 C210 207 260 215 320 215 C380 215 430 207 480 194';
   /* 顶部牛腿留在上方（y=74..98），与梁顶 y=128 之间露出 30px 完整立柱，H 的两个上角清楚可读。 */
   const SIDE_FULL = 'M107 74 H157 L163 80 V98 H149 V400 H202 V426 H72 L62 416 V408 L72 400 H115 V98 H101 V80 Z';
   const WHEELS_FULL = 'M91 432 A15 15 0 0 0 121 432 Z M143 432 A15 15 0 0 0 173 432 Z';
   const TROLLEY_FULL = 'M276 128 V122 L286 116 H300 V100 L308 90 H332 L340 100 V116 H354 L364 122 V128 Z';
+  /* A 的小车与横梁同为骨白：底座下压 2px 与梁顶重叠，避免贴边出现 1px 红缝。 */
+  const TROLLEY_SOLID_FULL = 'M276 130 V122 L286 116 H300 V100 L308 90 H332 L340 100 V116 H354 L364 122 V130 Z';
   const SLOTS_FULL = 'M311 103 V113 M320 103 V113 M329 103 V113';
   const BLOCK_FULL = 'M300 262 H340 V282 L329 296 H311 L300 282 Z';
   const MIRROR_FULL = 'translate(640 0) scale(-1 1)';
 
   const GIRDER_MARK = 'M37 37 H91 L94 40 V56 L91 59 H37 L34 56 V40 Z';
+  const GIRDER_SOLID_MARK = `${GIRDER_MARK} M32 41 H37 V55 H32 Z M91 41 H96 V55 H91 Z`;
   const GROOVE_MARK = 'M40 41 H88 M40 55 H88';
   const SIDE_MARK = 'M15 14 H37 L39 16 V20 H34 V94 H44 V102 H8 L6 100 V96 L8 94 H18 V20 H13 V16 Z';
   const WHEELS_MARK = 'M10 104 A6 6 0 0 0 22 104 Z M30 104 A6 6 0 0 0 42 104 Z';
@@ -152,9 +157,9 @@
         <g transform="${MIRROR_FULL}"><path d="${SIDE_FULL}"/></g>
         <path d="${WHEELS_FULL}"/>
         <g transform="${MIRROR_FULL}"><path d="${WHEELS_FULL}"/></g>
-        <path d="${GIRDER_FULL}"/>
+        <path d="${GIRDER_SOLID_FULL}"/>
       </g>
-      <path d="${TROLLEY_FULL}" fill="${C.bone}"/>
+      <path d="${TROLLEY_SOLID_FULL}" fill="${C.bone}"/>
       <g fill="none" stroke="${C.red}" stroke-linecap="butt">
         <path d="${GROOVE_TOP_FULL}" stroke-width="3"/>
         <path d="${GROOVE_BOTTOM_FULL}" stroke-width="3"/>
@@ -174,7 +179,7 @@
         <g transform="${MIRROR_MARK}"><path d="${SIDE_MARK}"/></g>
         <path d="${WHEELS_MARK}"/>
         <g transform="${MIRROR_MARK}"><path d="${WHEELS_MARK}"/></g>
-        <path d="${GIRDER_MARK}"/>
+        <path d="${GIRDER_SOLID_MARK}"/>
         <path d="${TROLLEY_MARK}"/>
       </g>
       <g fill="none" stroke="${C.red}" stroke-linecap="butt">
@@ -274,7 +279,7 @@
         <g transform="${MIRROR_FULL}"><path d="${SIDE_FULL}"/></g>
         <path d="${WHEELS_FULL}"/>
         <g transform="${MIRROR_FULL}"><path d="${WHEELS_FULL}"/></g>
-        <path d="${GIRDER_FULL}"/>
+        <path d="${GIRDER_SOLID_FULL}"/>
       </g>
       <path d="${TROLLEY_FULL}" fill="${C.gold}"/>
       <g fill="none" stroke="${C.steel}" stroke-linecap="butt">
@@ -296,7 +301,7 @@
         <g transform="${MIRROR_MARK}"><path d="${SIDE_MARK}"/></g>
         <path d="${WHEELS_MARK}"/>
         <g transform="${MIRROR_MARK}"><path d="${WHEELS_MARK}"/></g>
-        <path d="${GIRDER_MARK}"/>
+        <path d="${GIRDER_SOLID_MARK}"/>
       </g>
       <path d="${TROLLEY_MARK}" fill="${C.gold}"/>
       <g fill="none" stroke="${C.steel}" stroke-linecap="butt">

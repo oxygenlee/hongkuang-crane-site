@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 500" class="hk-full hk-full-a" role="img" aria-labelledby="hk-a-1-title"><title id="hk-a-1-title">宏矿标志 V3.7 方案 A「宏矿红 · H 形门头」完整版：朱砂红底上，一体式切角 H 形立柱与端梁托住端部收分的鱼腹箱梁，阶梯卷扬小车以三道窄槽示意卷筒，端梁下是无轮心的半圆轮靴；双股钢丝绳经切角滑轮吊钩组与吊钩托起深蓝地球，横梁写着“南通宏矿”。</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 500" class="hk-full hk-full-a" role="img" aria-labelledby="hk-a-1-title"><title id="hk-a-1-title">宏矿标志 V3.8 方案 A「宏矿红 · H 形门头」完整版：朱砂红底上，一体式切角 H 形立柱与端梁托住端部收分的鱼腹箱梁，阶梯卷扬小车以三道窄槽示意卷筒，端梁下是无轮心的半圆轮靴；双股钢丝绳经切角滑轮吊钩组与吊钩托起深蓝地球，横梁写着“南通宏矿”。</title>
       <rect x="16" y="12" width="608" height="476" rx="28" fill="#A62B20"/>
       <g fill="#F3EFE6">
         <path d="M107 74 H157 L163 80 V98 H149 V400 H202 V426 H72 L62 416 V408 L72 400 H115 V98 H101 V80 Z"/>
         <g transform="translate(640 0) scale(-1 1)"><path d="M107 74 H157 L163 80 V98 H149 V400 H202 V426 H72 L62 416 V408 L72 400 H115 V98 H101 V80 Z"/></g>
         <path d="M91 432 A15 15 0 0 0 121 432 Z M143 432 A15 15 0 0 0 173 432 Z"/>
         <g transform="translate(640 0) scale(-1 1)"><path d="M91 432 A15 15 0 0 0 121 432 Z M143 432 A15 15 0 0 0 173 432 Z"/></g>
-        <path d="M157 128 H483 L491 136 V202 C440 216 394 229 320 229 C246 229 200 216 149 202 V136 L157 128 Z"/>
+        <path d="M157 128 H483 L491 136 V202 C440 216 394 229 320 229 C246 229 200 216 149 202 V136 L157 128 Z M146 137 H153 V201 H146 Z M487 137 H494 V201 H487 Z"/>
       </g>
-      <path d="M276 128 V122 L286 116 H300 V100 L308 90 H332 L340 100 V116 H354 L364 122 V128 Z" fill="#F3EFE6"/>
+      <path d="M276 130 V122 L286 116 H300 V100 L308 90 H332 L340 100 V116 H354 L364 122 V130 Z" fill="#F3EFE6"/>
       <g fill="none" stroke="#A62B20" stroke-linecap="butt">
         <path d="M160 139 H480" stroke-width="3"/>
         <path d="M160 194 C210 207 260 215 320 215 C380 215 430 207 480 194" stroke-width="3"/>
