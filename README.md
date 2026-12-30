@@ -63,6 +63,16 @@ Cloudflare 已连接该 GitHub 仓库，推送到 `main` 分支后会自动重�
 - V2 的 A「宏印」官网接入改动已全部撤销，V1/V2 提案保留在 Git 历史中。2026-12-30 的正式接入只使用 V3.8 A，B–E 与旧提案不参与本次生产资产。
 - 提案页展示字体仍为 Noto Sans SC 900 子集（`logo-concepts/fonts/hk-display-900.woff2`，SIL OFL 1.1，许可与版权说明见 `logo-concepts/fonts/OFL.txt`）。
 
+## 配色视觉提案（2026-12-30，仅预览，未上线）
+
+- 用户提出：既然标志（红底、骨白 H、深蓝经纬线地球）已经是官网门面，网页的颜色视觉也要有对应改观，先做几版看看。新增只读配色提案：`logo-concepts/palette.html`（可交互实页预览页）、`palette.css`、`palette.js`、`palette-themes.css`（四套色板覆盖样式）、`palette-live.html`（整页预览）与 `palette-shots/`（桌面 / 手机截图及两张总览图）。
+- 四套方向 + 当前稿对照：**A 朱砂主调**（首屏酒红接住红底标志，主按钮反白骨白，深蓝退到联系区与页脚，推荐）；**B 远洋蓝**（冷调工程蓝与冷灰纸面，朱砂只留给标志 / 按钮 / 名片章，改动最稳）；**C 骨白纸本**（暖骨白首屏与浅色联系区，沟通优势区整块朱砂，最轻盈出挑）；**D 墨钢**（海军蓝压成炭黑墨钢，骨白提亮、朱砂保温，最重工硬朗）。也可切换回 **00 当前稿**作尺度。
+- 全部方案只通过 `html[data-hk-palette="…"]` 作用域覆盖预览；**正式 `index.html`、`en/index.html`、`styles.css`、`script.js`、`assets/` 未改动**，未接入生产页、未推送、未部署。
+- 本地预览：`http://127.0.0.1:8080/logo-concepts/palette.html?v=20261230`（可切方案、切桌面 1440 / 手机 390、整页打开；默认显示当前稿）。注意本地 8080 预览服务需保持运行。
+- 验证（2026-12-30，本地）：提案页 1440 / 1200 / 1024 / 860 / 768 / 640 / 390 / 320 八档宽度无横向溢出，方案切换与设备切换正常；中英文首页在 1440 / 1024 / 768 / 390 / 320 五档宽度下叠加 A–D / 当前稿均无横向溢出；控制台 0 错误；关键配色对比度均 ≥4.5:1（多数 ≥6:1，详见提案页与总览图）。
+- 总览图：`logo-concepts/palette-shots/palette-overview.jpg`（桌面四版 2×2）、`palette-mobile-overview.jpg`（手机 390 四版并排）；单版截图 `palette-shots/{cinnabar,ocean,paper,graphite,current}-{desktop,mobile}.jpg`。
+- 等用户选定方向后，再将其落到正式页并复验对比度、中英文与手机端。未经用户明确说“上线”，不要推送。
+
 ## 尚未接入
 
 - 正式域名、产品管理后台、数据库、在线留言投递、备案及服务器。
@@ -75,7 +85,7 @@ Cloudflare 已连接该 GitHub 仓库，推送到 `main` 分支后会自动重�
 - `styles.css`：响应式视觉样式
 - `script.js`：筛选、弹窗、导航和复制交互
 - `assets/`：本地图片与图标；生产标志 `brand/hongkuang-mark-a.svg`、`brand/hongkuang-logo-a-full.svg`，以及 `favicon.svg`、`favicon.ico`、`favicon-32.png`、`apple-touch-icon.png`
-- `logo-concepts/`：V3.8 标志提案页与上站接入预览（`index.html`、`embed.html`、`embed.css`、`embed.js`）、矢量标志构建脚本 `logos.js`、展示字体子集与 OFL 许可 `fonts/`、10 个独立 SVG `svg/`（五案完整版＋缩小版）与总览图；缩小版候选页 `mark-cases.html` 与 `svg/mark-cases/` 六个候选 SVG（05 已选用，其余为记录）
+- `logo-concepts/`：V3.8 标志提案页与上站接入预览（`index.html`、`embed.html`、`embed.css`、`embed.js`）、矢量标志构建脚本 `logos.js`、展示字体子集与 OFL 许可 `fonts/`、10 个独立 SVG `svg/`（五案完整版＋缩小版）与总览图；缩小版候选页 `mark-cases.html` 与 `svg/mark-cases/` 六个候选 SVG（05 已选用，其余为记录）；配色视觉提案 `palette.html`、`palette.css`、`palette.js`、`palette-themes.css`、`palette-live.html` 与截图目录 `palette-shots/`
 - `preview-desktop.png`：桌面端完整预览图
 - `preview-mobile.png`：手机端首屏预览图
 - `preview-desktop-en.png`：英文桌面端完整预览图

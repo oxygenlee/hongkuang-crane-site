@@ -1,0 +1,172 @@
+/* 宏矿官网 · 配色提案色板（仅用于 logo-concepts 预览，不接入正式首页）
+   规则以 html[data-hk-palette] 作用域开头，不改版式、文案、图片与交互。 */
+
+/* A · 朱砂主调 — 首屏进入品牌红，骨白按钮反白，深蓝退到联系区与页脚 */
+html[data-hk-palette="cinnabar"] {
+  --brand-red: #a62b20;
+  --brand-red-dark: #7c1e16;
+  --brand-red-bright: #bf4637;
+  --brand-blue: #173a56;
+  --brand-bone: #f3efe6;
+  --navy-950: #071726;
+  --navy-900: #0b1f33;
+  --surface: #f5f0e7;
+  --line: #e4dacb;
+  --white: #fffdf9;
+}
+html[data-hk-palette="cinnabar"] .topbar { color: #f1d9cf; background: #591711; }
+html[data-hk-palette="cinnabar"] .topbar-divider { background: rgba(243, 239, 230, 0.28); }
+html[data-hk-palette="cinnabar"] .site-header { background: rgba(253, 250, 244, 0.98); border-bottom-color: rgba(124, 30, 22, 0.12); }
+html[data-hk-palette="cinnabar"] .site-header.scrolled { box-shadow: 0 8px 30px rgba(60, 16, 11, 0.12); }
+html[data-hk-palette="cinnabar"] .hero {
+  background-color: #4a140f;
+  background-image: linear-gradient(90deg, rgba(45, 10, 7, 0.97) 0%, rgba(78, 19, 13, 0.92) 37%, rgba(103, 26, 18, 0.56) 72%, rgba(124, 30, 22, 0.34) 100%), url("../assets/hero-port.webp");
+}
+html[data-hk-palette="cinnabar"] .hero::before { background: linear-gradient(0deg, rgba(35, 7, 5, 0.68), transparent 42%); }
+html[data-hk-palette="cinnabar"] .hero .button-primary { color: var(--brand-red-dark); background: var(--brand-bone); }
+html[data-hk-palette="cinnabar"] .hero .button-primary:hover { background: var(--white); }
+html[data-hk-palette="cinnabar"] .hero-slogan-rule { background: #e4b29c; }
+html[data-hk-palette="cinnabar"] .hero-contact { border-top-color: var(--brand-bone); background: rgba(251, 247, 240, 0.98); }
+html[data-hk-palette="cinnabar"] .contact-section { background: #132f47; }
+
+/* B · 远洋蓝 — 冷调工程蓝与冷灰纸面，朱砂只留给识别与行动 */
+html[data-hk-palette="ocean"] {
+  --navy-950: #04121f;
+  --navy-900: #0a2135;
+  --navy-800: #11344f;
+  --brand-blue: #1a527a;
+  --brand-red: #b12f23;
+  --brand-red-dark: #7d1e16;
+  --brand-red-bright: #cb4a3a;
+  --brand-bone: #f4f0e7;
+  --ink: #102534;
+  --muted: #5f6a74;
+  --line: #dbe4eb;
+  --surface: #edf3f7;
+  --white: #fefeff;
+}
+html[data-hk-palette="ocean"] .topbar { color: #c4d3de; background: #061626; }
+html[data-hk-palette="ocean"] .topbar-divider { background: rgba(196, 211, 222, 0.26); }
+html[data-hk-palette="ocean"] .site-header { background: rgba(249, 252, 255, 0.98); border-bottom-color: rgba(10, 33, 53, 0.1); }
+html[data-hk-palette="ocean"] .site-header.scrolled { box-shadow: 0 8px 30px rgba(4, 25, 43, 0.11); }
+html[data-hk-palette="ocean"] .hero {
+  background-color: #071b2e;
+  background-image: linear-gradient(90deg, rgba(4, 18, 31, 0.97) 0%, rgba(7, 31, 51, 0.9) 37%, rgba(10, 40, 64, 0.46) 72%, rgba(13, 48, 77, 0.3) 100%), url("../assets/hero-port.webp");
+}
+html[data-hk-palette="ocean"] .hero::before { background: linear-gradient(0deg, rgba(4, 18, 31, 0.62), transparent 40%); }
+html[data-hk-palette="ocean"] .hero-contact { background: rgba(248, 251, 254, 0.98); }
+html[data-hk-palette="ocean"] .contact-section { background: linear-gradient(135deg, #0a2238 0%, #12405f 100%); }
+html[data-hk-palette="ocean"] .about-visual-card { background: #12405f; }
+html[data-hk-palette="ocean"] .business-icon { color: #174c73; background: #e4eef5; }
+html[data-hk-palette="ocean"] .step-number { color: #d5e2ec; }
+html[data-hk-palette="ocean"] .contact-card-sign { background: linear-gradient(125deg, #b12f23 0%, #7d1e16 100%); }
+
+/* C · 骨白纸本 — 暖纸面成为主舞台，朱砂做章节，深蓝做字与压轴 */
+html[data-hk-palette="paper"] {
+  --navy-950: #0b1d2b;
+  --navy-900: #132c3d;
+  --navy-800: #1a3d53;
+  --brand-blue: #173a56;
+  --brand-red: #a62b20;
+  --brand-red-dark: #7c1e16;
+  --brand-red-bright: #b53a2d;
+  --brand-bone: #f3efe6;
+  --ink: #1b2a34;
+  --muted: #655c50;
+  --line: #ddd2c0;
+  --surface: #f1eade;
+  --white: #fffdf8;
+}
+html[data-hk-palette="paper"] .topbar { color: #6a5f51; background: #e9e1d2; }
+html[data-hk-palette="paper"] .topbar-divider { background: #c9bca8; }
+html[data-hk-palette="paper"] .site-header { background: rgba(255, 253, 248, 0.98); border-bottom-color: rgba(124, 30, 22, 0.12); }
+html[data-hk-palette="paper"] .site-header.scrolled { box-shadow: 0 8px 30px rgba(80, 55, 30, 0.1); }
+html[data-hk-palette="paper"] .hero {
+  color: var(--ink);
+  background-color: #f3ede2;
+  background-image: linear-gradient(90deg, rgba(251, 248, 242, 0.985) 0%, rgba(249, 245, 237, 0.95) 37%, rgba(245, 239, 228, 0.76) 64%, rgba(240, 232, 218, 0.22) 100%), url("../assets/hero-port.webp");
+}
+html[data-hk-palette="paper"] .hero::before { background: linear-gradient(0deg, rgba(243, 237, 226, 0.42), transparent 38%); }
+html[data-hk-palette="paper"] .hero .eyebrow.light { color: var(--brand-red); }
+html[data-hk-palette="paper"] .hero-copy h1 { color: var(--navy-900); }
+html[data-hk-palette="paper"] .hero-copy h1 em { color: var(--brand-red); }
+html[data-hk-palette="paper"] .hero-lead { color: #554d44; }
+html[data-hk-palette="paper"] .hero-points { color: #554d44; }
+html[data-hk-palette="paper"] .hero-points span { color: var(--brand-red); }
+html[data-hk-palette="paper"] .hero-slogan { color: var(--navy-900); border-top-color: rgba(23, 58, 86, 0.2); }
+html[data-hk-palette="paper"] .hero-slogan-brand { color: var(--navy-900); }
+html[data-hk-palette="paper"] .hero-slogan-phrase { color: var(--brand-red); }
+html[data-hk-palette="paper"] .hero-slogan-rule { background: var(--brand-red); }
+html[data-hk-palette="paper"] .hero .button-ghost { color: var(--brand-blue); border-color: rgba(23, 58, 86, 0.38); background: rgba(255, 255, 255, 0.5); }
+html[data-hk-palette="paper"] .hero .button-ghost:hover { color: var(--brand-blue); border-color: var(--brand-blue); background: rgba(255, 255, 255, 0.92); }
+html[data-hk-palette="paper"] .hero-contact { border-top-color: var(--brand-red); background: rgba(255, 253, 248, 0.98); box-shadow: 0 26px 70px rgba(82, 53, 29, 0.2); }
+html[data-hk-palette="paper"] .hero-caption { color: rgba(255, 255, 255, 0.82); text-shadow: 0 1px 4px rgba(0, 0, 0, 0.35); }
+html[data-hk-palette="paper"] .business-icon { background: var(--surface); }
+html[data-hk-palette="paper"] .card-index { color: #c2b29d; }
+html[data-hk-palette="paper"] .product-card { border-color: #e6dbcb; }
+html[data-hk-palette="paper"] .product-image { background: #ece3d4; }
+html[data-hk-palette="paper"] .advantage-section { background: linear-gradient(125deg, #7a1d15 0%, #5d1610 100%); }
+html[data-hk-palette="paper"] .advantage-section::after { border-color: rgba(255, 255, 255, 0.08); box-shadow: 0 0 0 90px rgba(255, 255, 255, 0.025), 0 0 0 180px rgba(255, 255, 255, 0.018); }
+html[data-hk-palette="paper"] .advantage-intro > p:not(.eyebrow) { color: #efdad0; }
+html[data-hk-palette="paper"] .advantage-list article { border-bottom-color: rgba(243, 239, 230, 0.17); }
+html[data-hk-palette="paper"] .advantage-list article:nth-child(odd) { border-right-color: rgba(243, 239, 230, 0.17); }
+html[data-hk-palette="paper"] .advantage-list article > span { color: #f0d9c4; }
+html[data-hk-palette="paper"] .advantage-list p { color: #e7cabe; }
+html[data-hk-palette="paper"] .advantage-intro .button-outline-light { color: var(--brand-bone); border-color: rgba(243, 239, 230, 0.55); }
+html[data-hk-palette="paper"] .advantage-intro .button-outline-light:hover { color: var(--brand-red-dark); background: var(--brand-bone); border-color: var(--brand-bone); }
+html[data-hk-palette="paper"] .step-number { color: rgba(166, 43, 32, 0.13); }
+html[data-hk-palette="paper"] .contact-section { color: var(--ink); background: #efe7d9; }
+html[data-hk-palette="paper"] .contact-section::before { border-color: rgba(166, 43, 32, 0.055); }
+html[data-hk-palette="paper"] .contact-copy .eyebrow.light { color: var(--brand-red); }
+html[data-hk-palette="paper"] .contact-copy h2 { color: var(--navy-900); }
+html[data-hk-palette="paper"] .contact-copy > p:not(.eyebrow) { color: #5f564a; }
+html[data-hk-palette="paper"] .contact-section .button-primary { color: var(--brand-bone); background: var(--navy-900); }
+html[data-hk-palette="paper"] .contact-section .button-primary:hover { background: var(--brand-blue); }
+html[data-hk-palette="paper"] .contact-section .button-outline-light { color: var(--brand-blue); border-color: rgba(23, 58, 86, 0.38); }
+html[data-hk-palette="paper"] .contact-section .button-outline-light:hover { color: var(--brand-blue); background: var(--white); border-color: var(--brand-blue); }
+html[data-hk-palette="paper"] .contact-card { background: var(--white); box-shadow: 0 26px 70px rgba(82, 53, 29, 0.18); }
+@media (max-width: 720px) {
+  html[data-hk-palette="paper"] .hero {
+    background-image: linear-gradient(rgba(249, 245, 237, 0.94), rgba(249, 245, 237, 0.94)), url("../assets/hero-port.webp");
+    background-position: center;
+  }
+  html[data-hk-palette="paper"] .hero::before { display: none; }
+  html[data-hk-palette="paper"] .hero-contact { background: var(--white); }
+}
+
+/* D · 墨钢 — 海军蓝压成炭黑墨钢，骨白与朱砂负责温度 */
+html[data-hk-palette="graphite"] {
+  --navy-950: #0b0d10;
+  --navy-900: #14171b;
+  --navy-800: #1e2328;
+  --brand-blue: #2f3d49;
+  --brand-red: #b02f23;
+  --brand-red-dark: #7e1d15;
+  --brand-red-bright: #cb4d3c;
+  --brand-bone: #f0eadf;
+  --ink: #1c2329;
+  --muted: #696158;
+  --line: #e0d8cc;
+  --surface: #f2eee7;
+  --white: #fdfcf9;
+}
+html[data-hk-palette="graphite"] .topbar { color: #bfb5a6; background: #0c0e11; }
+html[data-hk-palette="graphite"] .topbar-divider { background: #3b3a37; }
+html[data-hk-palette="graphite"] .site-header { background: rgba(251, 249, 245, 0.98); border-bottom-color: rgba(20, 23, 27, 0.12); }
+html[data-hk-palette="graphite"] .site-header.scrolled { box-shadow: 0 8px 30px rgba(10, 12, 14, 0.12); }
+html[data-hk-palette="graphite"] .hero {
+  background-color: #14171b;
+  background-image: linear-gradient(90deg, rgba(11, 13, 16, 0.975) 0%, rgba(17, 20, 24, 0.9) 37%, rgba(24, 28, 33, 0.5) 72%, rgba(30, 34, 39, 0.3) 100%), url("../assets/hero-port.webp");
+}
+html[data-hk-palette="graphite"] .hero::before { background: linear-gradient(0deg, rgba(7, 8, 10, 0.6), transparent 40%); }
+html[data-hk-palette="graphite"] .hero-contact { border-top-color: var(--brand-red); background: rgba(252, 250, 245, 0.98); }
+html[data-hk-palette="graphite"] .advantage-section { background: #15181c; }
+html[data-hk-palette="graphite"] .advantage-section::after { border-color: rgba(240, 234, 223, 0.07); box-shadow: 0 0 0 90px rgba(240, 234, 223, 0.02), 0 0 0 180px rgba(240, 234, 223, 0.013); }
+html[data-hk-palette="graphite"] .advantage-intro > p:not(.eyebrow) { color: #c6bbad; }
+html[data-hk-palette="graphite"] .advantage-list article { border-bottom-color: rgba(240, 234, 223, 0.15); }
+html[data-hk-palette="graphite"] .advantage-list article:nth-child(odd) { border-right-color: rgba(240, 234, 223, 0.15); }
+html[data-hk-palette="graphite"] .advantage-list article > span { color: #ddc9b4; }
+html[data-hk-palette="graphite"] .advantage-list p { color: #b9aea0; }
+html[data-hk-palette="graphite"] .contact-section { background: linear-gradient(125deg, #171b20 0%, #232a31 100%); }
+html[data-hk-palette="graphite"] .contact-copy > p:not(.eyebrow) { color: #d0c5b6; }
+html[data-hk-palette="graphite"] .about-visual-card { background: #242c33; }

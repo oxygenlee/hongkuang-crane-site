@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>宏矿官网 · 配色实页预览</title>
+  <link rel="icon" href="../assets/favicon.svg?v=20261230b" type="image/svg+xml">
+  <style>
+    html, body { height: 100%; margin: 0; overflow: hidden; background: #f5f1e8; font-family: "Microsoft YaHei", "PingFang SC", Arial, sans-serif; }
+    #live-site { display: block; width: 100%; height: 100%; border: 0; background: #fff; }
+    .live-tools { position: fixed; right: 16px; bottom: 16px; z-index: 20; display: flex; align-items: center; gap: 8px; }
+    .live-tools a, .live-tools span { display: inline-flex; align-items: center; min-height: 36px; padding: 6px 14px; border-radius: 999px; box-shadow: 0 8px 24px rgba(18, 28, 38, 0.24); font-size: 12px; font-weight: 700; line-height: 1.4; text-decoration: none; white-space: nowrap; }
+    .live-tools a { color: #f3efe6; background: #132c3d; }
+    .live-tools a:hover { background: #173a56; }
+    .live-tools span { color: #f3efe6; background: #a62b20; }
+    .live-tools a:focus-visible { outline: 3px solid #a62b20; outline-offset: 3px; }
+    @media (max-width: 720px) {
+      .live-tools { right: 10px; bottom: 74px; }
+    }
+  </style>
+</head>
+<body>
+  <iframe id="live-site" src="../index.html" title="宏矿官网配色实页"></iframe>
+  <div class="live-tools">
+    <span id="live-theme">方案 A · 朱砂主调</span>
+    <a href="palette.html">← 返回配色提案</a>
+  </div>
+  <script>
+    (function () {
+      "use strict";
+      var names = { current: "当前稿", cinnabar: "朱砂主调", ocean: "远洋蓝", paper: "骨白纸本", graphite: "墨钢" };
+      var codes = { current: "对照", cinnabar: "方案 A", ocean: "方案 B", paper: "方案 C", graphite: "方案 D" };
+      var requested = new URLSearchParams(window.location.search).get("theme") || "cinnabar";
+      var theme = Object.prototype.hasOwnProperty.call(names, requested) ? requested : "cinnabar";
+      var frame = document.getElementById("live-site");
+      var label = document.getElementById("live-theme");
+      var css = new URL("palette-themes.css?v=20261230", window.location.href).href;
+      label.textContent = codes[theme] + " · " + names[theme];
+      document.title = "宏矿官网 · " + names[theme] + "（配色预览）";
+      function applyTheme() {
+        var doc = frame.contentDocument;
+        if (!doc || !doc.documentElement || !doc.head) return;
+        if (!doc.getElementById("hk-palette-theme")) {
+          var link = doc.createElement("link");
+          link.id = "hk-palette-theme";
+          link.rel = "stylesheet";
+          link.href = css;
+          doc.head.appendChild(link);
+        }
+        if (theme === "current") {
+          doc.documentElement.removeAttribute("data-hk-palette");
+        } else {
+          doc.documentElement.setAttribute("data-hk-palette", theme);
+        }
+      }
+      frame.addEventListener("load", applyTheme);
+      applyTheme();
+    })();
+  </script>
+</body>
+</html>
