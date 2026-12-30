@@ -162,6 +162,7 @@ p, h1, h2, h3, ul, ol { margin-top: 0; }
 .brand-text { display: flex; flex-direction: column; line-height: 1.25; }
 .brand-text strong { color: var(--navy-900); font-size: 23px; font-weight: 800; letter-spacing: 0.08em; }
 .brand-text small { margin-top: 5px; color: #5d6f7c; font-size: 11px; letter-spacing: 0.13em; }
+html[lang="zh-CN"] .brand-text-single strong { font-size: clamp(14px, 1.25vw, 18px); letter-spacing: 0.025em; line-height: 1.3; white-space: nowrap; }
 .primary-nav { display: flex; align-items: center; gap: 27px; margin-left: auto; }
 .primary-nav a { position: relative; padding: 31px 0 29px; color: #3b4c58; font-size: 14px; font-weight: 600; white-space: nowrap; }
 .primary-nav a::after { position: absolute; right: 0; bottom: 19px; left: 0; height: 2px; background: var(--blue-600); content: ""; transform: scaleX(0); transition: transform 180ms ease; }
@@ -351,6 +352,7 @@ html[lang="en"] .product-body h3 { font-size: 15px; }
 .contact-card-brands span + span::before { margin-right: 8px; color: rgba(255,255,255,0.5); content: "·"; }
 .contact-card-brands em { display: inline-flex; min-height: 20px; align-items: center; margin-left: 3px; padding: 1px 8px; border-radius: 999px; color: var(--brand-red-dark); background: var(--white); font-size: 10px; font-style: normal; font-weight: 800; letter-spacing: 0.04em; }
 .contact-card-sign h3 { position: relative; z-index: 1; margin: 0; color: var(--white); font-size: 31px; font-weight: 800; letter-spacing: 0.09em; line-height: 1.3; }
+.contact-card-sign h3.contact-card-company { font-size: clamp(18px, 1.68vw, 24px); letter-spacing: 0.04em; white-space: nowrap; }
 .contact-card-body { padding: 25px 32px 30px; }
 .contact-person { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-bottom: 16px; border-bottom: 1px solid var(--line); }
 .contact-person div { display: flex; flex-direction: column; gap: 1px; }
@@ -527,6 +529,8 @@ dialog::backdrop { background: rgba(4,17,29,0.78); backdrop-filter: blur(4px); }
 }
 
 @media (max-width: 560px) {
+  html[lang="zh-CN"] .site-header .brand > .brand-mark { display: none; }
+  html[lang="zh-CN"] .brand-text-single strong { font-size: 14px; letter-spacing: 0.02em; }
   .product-grid { grid-template-columns: 1fr; }
   .product-body h3 { min-height: 0; }
   .hero-actions .button { width: 100%; }
@@ -555,6 +559,8 @@ dialog::backdrop { background: rgba(4,17,29,0.78); backdrop-filter: blur(4px); }
   .filter-button { font-size: 11px; }
   .contact-phone.primary { font-size: 23px; }
   .contact-phone.secondary { font-size: 16px; }
+  html[lang="zh-CN"] .brand-text-single strong { font-size: 12.5px; }
+  .contact-card-sign h3.contact-card-company { font-size: 15.5px; letter-spacing: 0.02em; }
 }
 
 @media (prefers-reduced-motion: reduce) {
